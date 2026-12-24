@@ -1,0 +1,10 @@
+{
+  "name": "rubrikhub-notif",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  // Toutes les 5 minutes, de 8h à 14h environ (heure de Paris, été comme hiver)
+  "triggers": { "crons": ["*/5 7-12 * * *"] }
+}

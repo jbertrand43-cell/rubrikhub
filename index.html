@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="4">
+<meta name="version" content="5">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -43,7 +43,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .pays{background:var(--j);padding:40px 14px;font-size:36px;line-height:1;font-weight:800}
 .fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
-.cloche{margin-top:20px}
+.cloche{margin-top:20px}.partage{margin-top:8px}
 .version{margin:10px 8px 0;font-size:13px;font-weight:600}
 .note{margin:0 4px 14px;font-size:15px;font-weight:600}
 .retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--n);color:#fff}
@@ -182,7 +182,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), btn('gros cloche', () => vers('notif'), (lisN() || {}).fini ? 'Notifications activées' : 'M’avertir chaque matin'), $('p', 'version', 'Version ' + VERSION));
+  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + VERSION));
   return out;
 }
 
@@ -278,36 +278,36 @@ function blagues() {
   fil.append($('section', 'f5', $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
   return [$('div', 'plein', $('div', 'barre dessus', btn('retour bord', () => vers('home'), 'Retour')), fil)];
 }
-// Notification du matin : la clé est créée sur le téléphone, puis confiée au dépôt GitHub par son propriétaire
-const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-const lisN = () => { try { return JSON.parse(localStorage.getItem('rubrikhub-notif') || 'null'); } catch (e) { return null; } };
-const noteN = v => { try { localStorage.setItem('rubrikhub-notif', JSON.stringify(v)); } catch (e) {} };
-let paire = null;
-const faitPaire = async () => { const k = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']); return { raw: await crypto.subtle.exportKey('raw', k.publicKey), priv: (await crypto.subtle.exportKey('jwk', k.privateKey)).d }; };
-async function active() {
+// Notification du matin : le téléphone s'inscrit auprès du petit serveur (dossier serveur/)
+let SERVEUR = '', cleServeur = null, occupe = false;
+const de64 = t => Uint8Array.from(atob(t.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const abonneOk = () => { try { return localStorage.getItem('rubrikhub-abonne') === '1'; } catch (e) { return false; } };
+const noteAbo = v => { try { v ? localStorage.setItem('rubrikhub-abonne', '1') : localStorage.removeItem('rubrikhub-abonne'); } catch (e) {} };
+const poste = async (p, sub) => { const x = await fetch(SERVEUR + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sub }) }); if (!x.ok) throw new Error(x.status); };
+const prepare = async () => { if (!cleServeur) cleServeur = (await (await fetch(SERVEUR + '/cle')).json()).cle; };
+const un = f => async () => { if (occupe) return; occupe = true; try { await f(); } finally { occupe = false; } };
+const abonne = un(async () => {
   try {
     if (await Notification.requestPermission() !== 'granted') { rendre(); return dire('Les notifications sont refusées pour l’instant.'); }
-    const reg = await navigator.serviceWorker.ready, p = paire || await faitPaire(), av = await reg.pushManager.getSubscription();
-    if (av) await av.unsubscribe();
-    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: new Uint8Array(p.raw) });
-    noteN({ code: btoa(JSON.stringify({ pub: b64(p.raw), priv: p.priv, sub: sub.toJSON() })), fini: false }); rendre();
-  } catch (e) { dire('L’activation a échoué. Appuie encore une fois sur le bouton.'); }
-}
+    await prepare();
+    const reg = await navigator.serviceWorker.ready, av = await reg.pushManager.getSubscription(); if (av) await av.unsubscribe();
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: de64(cleServeur) });
+    await poste('/abonne', sub.toJSON()); noteAbo(true); rendre(); dire('C’est réglé. À demain matin !');
+  } catch (e) { dire('L’activation a échoué. Réessaie dans un instant.'); }
+});
+const essai = un(async () => { try { const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (!sub) { noteAbo(false); return rendre(); } await poste('/essai', sub.toJSON()); dire('Message envoyé : il arrive dans quelques secondes.'); } catch (e) { dire(e.message === '429' ? 'Attends 30 secondes entre deux essais.' : 'L’essai a échoué. Désactive puis réactive les notifications.'); } });
+const quitte = un(async () => { try { const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (sub) { await poste('/desabonne', sub.toJSON()); await sub.unsubscribe(); } noteAbo(false); rendre(); dire('Tu ne recevras plus de notifications.'); } catch (e) { dire('Ça n’a pas marché. Réessaie dans un instant.'); } });
 function notif() {
-  const n = lisN(), app1 = navigator.standalone || matchMedia('(display-mode: standalone)').matches, ok = 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator;
+  const app1 = navigator.standalone || matchMedia('(display-mode: standalone)').matches, ok = 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator;
   const c = $('div', 'carte', $('h1', '', 'L’édition du matin, en notification'));
-  if (!app1 || !ok) c.append($('p', '', 'Ouvre Rubrik’Hub avec son icône, sur ton écran d’accueil. Les notifications ne marchent pas depuis Safari.'));
+  if (!app1 || !ok) c.append($('p', '', 'Ajoute d’abord Rubrik’Hub à ton écran d’accueil, puis ouvre-la avec son icône :'), $('ol', 'pas', $('li', '', 'Dans Safari, appuie sur Partager.'), $('li', '', 'Choisis « Sur l’écran d’accueil », puis Ajouter.'), $('li', '', 'Ouvre l’icône et reviens ici.')));
+  else if (!SERVEUR) c.append($('p', '', 'Les notifications arrivent très bientôt. Encore un peu de patience !'));
   else if (Notification.permission === 'denied') c.append($('p', '', 'Les notifications sont bloquées. Va dans Réglages, Notifications, Rubrik’Hub, et autorise-les.'));
-  else if (!n) { if (!paire) faitPaire().then(p => paire = p); c.append($('p', '', 'Tu recevras un message dès que la nouvelle édition est en ligne, vers 10h.'), btn('gros', active, 'Activer les notifications')); }
-  else {
-    const li = (...k) => $('li', '', ...k), a = $('a', '', 'Ouvrir la page des secrets GitHub'); a.href = 'https://github.com/jbertrand43-cell/rubrikhub/settings/secrets/actions/new'; a.target = '_blank'; a.rel = 'noopener';
-    const copie = btn('gros', async () => { try { await navigator.clipboard.writeText(n.code); dire('Code copié.'); } catch (e) { dire('La copie a échoué. Réessaie.'); } }, 'Copier le code');
-    if (n.fini) c.append($('p', '', 'C’est réglé : tu seras averti chaque matin.'), btn('gros', () => navigator.serviceWorker.ready.then(g => g.showNotification('Rubrik’Hub', { body: 'Voilà à quoi ressemblera ton message du matin.', icon: 'icone-192.png' })), 'Voir un exemple'), btn('gros clair', () => { noteN({ ...n, fini: false }); rendre(); }, 'Revoir le code'));
-    else c.append($('p', '', 'Ton iPhone est prêt. Il reste à donner ce code à GitHub, une seule fois :'), copie, $('ol', 'pas', li(a, ' et connecte-toi.'), li('Dans Name, écris NOTIFS.'), li('Dans Secret, colle le code.'), li('Appuie sur Add secret.')), $('p', 'l', 'Ce code est privé : ne l’envoie à personne, même pas dans une conversation avec une IA.'), btn('gros clair', () => { noteN({ ...n, fini: true }); rendre(); }, 'C’est fait'));
-    c.append(btn('gros clair', active, 'Recommencer l’activation'));
-  }
+  else if (abonneOk() && Notification.permission === 'granted') c.append($('p', '', 'C’est activé : tu seras averti dès que l’édition est en ligne, vers 10h.'), btn('gros', essai, 'Envoyer un essai'), btn('gros clair', quitte, 'Désactiver'));
+  else { prepare().catch(() => {}); c.append($('p', '', 'Reçois un message dès que la nouvelle édition est en ligne, vers 10h. Un seul appui, sans compte.'), btn('gros', abonne, 'Activer les notifications'), $('p', 'l', 'Seule l’adresse technique de notification de ton téléphone est enregistrée. Tu peux arrêter quand tu veux.')); }
   return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
 }
+const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: location.origin + location.pathname }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
 function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : accueil()).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
@@ -360,6 +360,7 @@ async function charge() {
   vu = Date.now(); if (S.vue === 'home') maj();
   try {
     const [e, v, b] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json'), lire('blagues.json').catch(() => [])]);
+    lire('serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); }).catch(() => {});
     S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
     S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
     if (S.vue === 'home') rendre();
