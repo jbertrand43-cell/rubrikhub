@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="5">
+<meta name="version" content="6">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -80,7 +80,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .gestes{display:flex;gap:10px;padding:14px 12px calc(16px + env(safe-area-inset-bottom))}
 .gestes button{flex:1;min-height:58px;border:0;border-radius:29px;font-size:17px;font-weight:700;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px}
 .gestes .aimer{background:var(--n);color:#fff}
-.vide{margin:auto;padding:24px;text-align:center;font-size:24px;line-height:1.25;font-weight:800;display:grid;gap:18px;justify-items:center}
+.vide{margin:auto;padding:24px;text-wrap:balance;height:100%;align-content:center;text-align:center;font-size:24px;line-height:1.25;font-weight:800;display:grid;gap:18px;justify-items:center}
 .vide p{font-size:16px;font-weight:600}
 .fil{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .fil>section{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:20px;padding:calc(92px + env(safe-area-inset-top)) 26px 0;position:relative;overflow:hidden;color:var(--n)}
@@ -104,7 +104,9 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .gros{width:100%;min-height:54px;border:0;border-radius:27px;background:var(--n);color:#fff;font-size:17px;font-weight:700;padding:0 16px}.gros.clair{background:#fff;color:var(--n);border:2px solid var(--n)}
 .pas{margin:0;padding-left:22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
 .fil .f0{background:#F9D74F}.fil .f1{background:#A9DDF3}.fil .f2{background:#FFB98A}.fil .f3{background:#B9E8C0}.fil .f4{background:#D9CCF5}.fil .f5{background:var(--n);color:#fff}
-.fil .f5 .voir{background:var(--j);color:var(--n)}
+.fil .f5 .voir{background:var(--j);color:var(--n)}.fil .f5 .voir.creux{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.issues{display:grid;gap:12px;margin-top:12px}.fil .issues .voir{align-self:auto;width:100%;min-height:60px;text-align:left}.issues small{display:block;font-size:13px;font-weight:600}
+.vide .retour{margin:0;width:100%}.vide .clair{background:#fff;color:var(--n)}
 .dessus{position:absolute;z-index:3;left:0;top:0}
 #msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
 #msg:empty{display:none}
@@ -152,6 +154,7 @@ const nom = x => TRI[x.k] || x.rub || '';
 const ordre = () => { const n = items().filter(x => !TRI[x.k]); const p = k => n.find(x => x.k === k); const tete = [p('hl'), p('date')].filter(Boolean); return { tete, reste: n.filter(x => !tete.includes(x)) }; };
 const suite = () => { const { tete, reste } = ordre(); return [...tete, choix('svs'), choix('blague'), ...reste, choix('carnet')].filter(Boolean); };
 
+const apres = k => { const l = suite(), i = l.findIndex(x => x.k === k); return i >= 0 ? l[i + 1] || null : null; };
 const haut = () => window.scrollTo(0, 0);
 const PLEIN = { carnet: 'swipe', blague: 'blagues' };
 const ouvre = (x, de) => { if (!de && PLEIN[x.k]) return vers(PLEIN[x.k]); S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
@@ -228,7 +231,7 @@ function swipe() {
     annule.style.visibility = S.dernier ? 'visible' : 'hidden';
     compte.textContent = l.length ? `${total - l.length + 1} sur ${total}` : '';
     gestes.style.display = l.length ? '' : 'none';
-    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('fav'), 'Voir mes coups de cœur'))); return; }
+    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('home'), 'Toutes les rubriques'), btn('retour clair', () => vers('fav'), 'Mes coups de cœur'))); return; }
     paquet.replaceChildren(...l.slice(0, 2).reverse().map(carte));
     l.slice(0, 4).forEach(x => x.photo || cherche(x));
     glisse(paquet.lastChild, l[0]);
@@ -275,7 +278,9 @@ function blagues() {
     const voir = btn('voir', () => { voir.replaceWith($('p', 'chute', x.texte[0])); if (x.surprise) sc.append(dessin(x.surprise, 'top')); S.vus.add(x.id); try { garde(); } catch (e) {} }, 'La chute !');
     peint(); s.append(sc, $('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
   });
-  fil.append($('section', 'f5', $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
+  fil.append($('section', 'f5', $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), $('div', 'issues',
+    apres('blague') ? btn('voir', () => ouvre(apres('blague')), $('small', '', 'Rubrique suivante'), nom(apres('blague'))) : null,
+    btn('voir creux', () => vers('home'), 'Toutes les rubriques'), btn('voir creux', () => vers('fav'), 'Mes blagues préférées'))));
   return [$('div', 'plein', $('div', 'barre dessus', btn('retour bord', () => vers('home'), 'Retour')), fil)];
 }
 // Notification du matin : le téléphone s'inscrit auprès du petit serveur (dossier serveur/)
