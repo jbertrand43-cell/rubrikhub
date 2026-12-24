@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="version" content="3">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -42,6 +43,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .pays{background:var(--j);padding:40px 14px;font-size:36px;line-height:1;font-weight:800}
 .fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
+.version{margin:10px 8px 0;font-size:13px;font-weight:600}
 .note{margin:0 4px 14px;font-size:15px;font-weight:600}
 .retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--n);color:#fff}
 .carte{background:#fff;border-radius:30px;padding:26px 22px;display:grid;gap:18px}
@@ -65,7 +67,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .li b{font-size:16px;line-height:1.3;font-weight:700;color:var(--n)}
 .plein{position:fixed;inset:0;margin:auto;max-width:480px;background:var(--j);display:flex;flex-direction:column;overflow:hidden}
 .barre{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 12px 10px}
-.compte{font-size:16px;font-weight:700}.barre button{margin:0;padding:0 18px}.barre .clair{background:#fff;color:var(--n)}
+.compte{font-size:16px;font-weight:700}.barre button{margin:0;padding:0 18px}.barre .bord{box-shadow:0 0 0 2px #fff}.barre .clair{background:#fff;color:var(--n)}
 .paquet{position:relative;flex:1;margin:0 12px}
 .dest{position:absolute;inset:0;border:0;padding:0;border-radius:30px;overflow:hidden;background:var(--n);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;display:flex;flex-direction:column;text-align:left}
 .dest .im{flex:1;min-height:0;background:#FDEFB8;color:var(--n);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;position:relative}
@@ -166,7 +168,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'));
+  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), $('p', 'version', 'Version ' + VERSION));
   return out;
 }
 
@@ -230,7 +232,7 @@ function swipe() {
   function retour() { const x = S.dernier; if (!x || !libre) return; S.aimes.delete(x.id); S.passes.delete(x.id); S.dernier = null; try { garde(); } catch (e) {} l = [x, ...l.filter(y => y.id !== x.id)]; dessine(); }
   function glisse(c, x) {
     let x0 = null, y0, dx = 0, dy = 0, t0;
-    c.onpointerdown = e => { if (!libre || x0 !== null) return; x0 = e.clientX; y0 = e.clientY; dx = dy = 0; t0 = Date.now(); c.setPointerCapture(e.pointerId); c.style.transition = 'none'; };
+    c.onpointerdown = e => { if (!libre || x0 !== null) return; x0 = e.clientX; y0 = e.clientY; dx = dy = 0; t0 = Date.now(); try { c.setPointerCapture(e.pointerId); } catch (_) {} c.style.transition = 'none'; };
     c.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; dy = e.clientY - y0; c.style.transform = `translate(${dx}px, ${dy * .25}px) rotate(${dx / 18}deg)`; c.querySelector('.g').style.opacity = Math.max(0, Math.min(1, dx / 90)); c.querySelector('.d').style.opacity = Math.max(0, Math.min(1, -dx / 90)); };
     const fin = annuler => { if (x0 === null) return; x0 = null; const vite = Math.abs(dx) > 40 && Math.abs(dx) / (Date.now() - t0) > .5;
       if (!annuler && (Math.abs(dx) > 100 || vite)) return part(x, c, dx > 0);
@@ -256,7 +258,7 @@ function blagues() {
     peint(); s.append($('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
   });
   fil.append($('section', 'f' + l.length % 3, $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
-  return [$('div', 'plein', $('div', 'barre dessus', btn('retour clair', () => vers('home'), 'Retour')), fil)];
+  return [$('div', 'plein', $('div', 'barre dessus', btn('retour bord', () => vers('home'), 'Retour')), fil)];
 }
 function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : accueil()).filter(Boolean)); }
 
@@ -297,9 +299,17 @@ async function cherche(x) {
 }
 
 const lire = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); };
+// Si une version plus récente de l'appli est en ligne, on la charge
+const VERSION = document.querySelector('meta[name=version]').content;
+async function maj() {
+  try {
+    const t = await (await fetch('./', { cache: 'reload' })).text(), v = (t.match(/name="version" content="(\d+)"/) || [])[1];
+    if (v && +v > +VERSION && sessionStorage.getItem('maj') !== v) { sessionStorage.setItem('maj', v); location.reload(); }
+  } catch (e) {}
+}
 let vu = 0;
 async function charge() {
-  vu = Date.now();
+  vu = Date.now(); if (S.vue === 'home') maj();
   try {
     const [e, v, b] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json'), lire('blagues.json').catch(() => [])]);
     S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
@@ -310,7 +320,7 @@ async function charge() {
 rendre(); charge();
 // Quand on rouvre l'appli, elle va chercher la nouvelle édition
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - vu > 6e4) charge(); });
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
 }
 </script>
 </body>
