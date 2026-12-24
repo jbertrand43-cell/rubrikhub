@@ -75,7 +75,12 @@
     "Parce que sinon, ils tombent dans le bateau."
    ],
    "src": null,
-   "url": null
+   "url": null,
+   "dessin": [
+    "1f93f",
+    "1f6a4"
+   ],
+   "surprise": "1f4a6"
   },
   {
    "id": "2026-12-24-blague2",
@@ -87,7 +92,12 @@
     "Tagada, tagada, tagada."
    ],
    "src": null,
-   "url": null
+   "url": null,
+   "dessin": [
+    "1f353",
+    "1f40e"
+   ],
+   "surprise": "1f36c"
   },
   {
    "id": "2026-12-24-blague3",
@@ -99,7 +109,12 @@
     "Ne pas être au courant."
    ],
    "src": null,
-   "url": null
+   "url": null,
+   "dessin": [
+    "1f4a1",
+    "1f50c"
+   ],
+   "surprise": "26a1"
   },
   {
    "id": "2026-12-24-ia",

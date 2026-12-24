@@ -6,5 +6,8 @@ Journal du matin personnel et positif, à lire en 3 minutes. Projet privé, sans
 - `editions/derniere.json` : l'édition affichée (chaque jour est aussi gardé sous `editions/AAAA-MM-JJ.json`)
 - `voyages.json` : les destinations du carnet
 - `blagues.json` : la réserve de blagues
+- `outils/` et `.github/` : la notification du matin
+
+Illustrations des blagues : Fluent Emoji de Microsoft (licence MIT).
 
 Les « J'aime » restent sur le téléphone et ne sont jamais envoyés ici.

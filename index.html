@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="3">
+<meta name="version" content="4">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -43,6 +43,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .pays{background:var(--j);padding:40px 14px;font-size:36px;line-height:1;font-weight:800}
 .fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
+.cloche{margin-top:20px}
 .version{margin:10px 8px 0;font-size:13px;font-weight:600}
 .note{margin:0 4px 14px;font-size:15px;font-weight:600}
 .retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--n);color:#fff}
@@ -82,15 +83,28 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .vide{margin:auto;padding:24px;text-align:center;font-size:24px;line-height:1.25;font-weight:800;display:grid;gap:18px;justify-items:center}
 .vide p{font-size:16px;font-weight:600}
 .fil{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
-.fil>section{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:90px 26px 110px;position:relative}
+.fil>section{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:20px;padding:calc(92px + env(safe-area-inset-top)) 26px 0;position:relative;overflow:hidden;color:var(--n)}
+.fil>section>*{position:relative;z-index:2}
+.fil .scene{position:absolute;z-index:0;inset:0;pointer-events:none}
+.scene i{position:absolute;left:-25%;width:150%;height:34%;bottom:-9%;border-radius:50% 50% 0 0;background:#111;opacity:.13}
+.scene img{position:absolute;display:block}
+.scene .fond{width:135%;left:-34%;top:4%;opacity:.13;transform:rotate(-14deg)}
+.scene .un{width:58%;left:1%;bottom:15%;animation:flotte 3.6s ease-in-out infinite}
+.scene .deux{width:39%;right:3%;bottom:27%;animation:flotte 3s ease-in-out -1.2s infinite}
+.scene .top{width:34%;left:40%;bottom:5%;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes flotte{50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes pop{from{transform:scale(0) rotate(-30deg)}}
 .fil h2{font-size:33px;line-height:1.15;font-weight:800;text-wrap:balance}
 .fil .chute{font-size:26px;line-height:1.25;font-weight:700}
 .fil .voir{align-self:flex-start;min-height:56px;padding:0 26px;border:0;border-radius:28px;font-size:18px;font-weight:700;background:var(--n);color:#fff}
-.fil .aime{position:absolute;right:20px;bottom:calc(28px + env(safe-area-inset-bottom));width:64px;height:64px;border:0;border-radius:50%;background:#fff;color:var(--n);display:grid;place-items:center}
+.fil .aime{position:absolute!important;right:20px;bottom:calc(28px + env(safe-area-inset-bottom));width:64px;height:64px;border:0;border-radius:50%;background:var(--n);color:#fff;display:grid;place-items:center}
 .fil .aime svg{width:30px;height:30px}
-.fil .suite{position:absolute;left:26px;bottom:calc(48px + env(safe-area-inset-bottom));font-size:15px;font-weight:600}
-.fil .f0{background:var(--j)}.fil .f1{background:#fff}.fil .f2{background:var(--n);color:#fff}
-.fil .f0 .aime,.fil .f1 .aime{background:var(--n)}.fil .f2 .voir{background:var(--j);color:var(--n)}
+.fil .suite{position:absolute;left:20px;bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;font-weight:700;background:#fff;border-radius:16px;padding:6px 14px}
+.code{font:12px/1.4 ui-monospace,monospace;background:#FDEFB8;border-radius:14px;padding:12px;max-height:74px;overflow:hidden;overflow-wrap:anywhere}
+.gros{width:100%;min-height:54px;border:0;border-radius:27px;background:var(--n);color:#fff;font-size:17px;font-weight:700;padding:0 16px}.gros.clair{background:#fff;color:var(--n);border:2px solid var(--n)}
+.pas{margin:0;padding-left:22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
+.fil .f0{background:#F9D74F}.fil .f1{background:#A9DDF3}.fil .f2{background:#FFB98A}.fil .f3{background:#B9E8C0}.fil .f4{background:#D9CCF5}.fil .f5{background:var(--n);color:#fff}
+.fil .f5 .voir{background:var(--j);color:var(--n)}
 .dessus{position:absolute;z-index:3;left:0;top:0}
 #msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
 #msg:empty{display:none}
@@ -168,7 +182,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), $('p', 'version', 'Version ' + VERSION));
+  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), btn('gros cloche', () => vers('notif'), (lisN() || {}).fini ? 'Notifications activées' : 'M’avertir chaque matin'), $('p', 'version', 'Version ' + VERSION));
   return out;
 }
 
@@ -248,19 +262,53 @@ function swipe() {
   return [$('div', 'plein', $('div', 'barre', btn('retour', () => vers('home'), 'Retour'), compte, annule), paquet, gestes)];
 }
 
+// Illustrations : Fluent Emoji de Microsoft (licence MIT)
+const dessin = (c, cl) => { if (!/^[0-9a-f-]+$/.test(c)) return ''; const i = $('img', cl); i.alt = ''; i.onerror = () => i.remove(); i.src = 'https://cdn.jsdelivr.net/npm/@lobehub/fluent-emoji-3d@1.1.0/assets/' + c + '.webp'; return i; };
+const scene = x => { const d = Array.isArray(x.dessin) && x.dessin.length ? x.dessin : ['1f602', '1f389'], s = $('div', 'scene', dessin(d[0], 'fond'), $('i')); if (d[1]) s.append(dessin(d[1], 'deux')); s.append(dessin(d[0], 'un')); return s; };
+
 // Blagues : une par écran, on fait défiler vers le haut
 function blagues() {
   const l = duJour('blague'), fil = $('div', 'fil'); fil.tabIndex = 0;
   l.forEach((x, i) => {
-    const s = $('section', 'f' + i % 3), aim = btn('aime', () => { aime(x, true); peint(); }), fond = i % 3 === 2 ? '#111' : '#F9D74F';
+    const s = $('section', 'f' + i % 5), aim = btn('aime', () => { aime(x, true); peint(); }), fond = '#F9D74F', sc = scene(x);
     const peint = () => { const ok = S.aimes.has(x.id); aim.replaceChildren(coeur(ok ? fond : 'none', fond)); aim.setAttribute('aria-pressed', ok); aim.setAttribute('aria-label', 'J’aime cette blague'); };
-    const voir = btn('voir', () => { voir.replaceWith($('p', 'chute', x.texte[0])); S.vus.add(x.id); try { garde(); } catch (e) {} }, 'La chute !');
-    peint(); s.append($('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
+    const voir = btn('voir', () => { voir.replaceWith($('p', 'chute', x.texte[0])); if (x.surprise) sc.append(dessin(x.surprise, 'top')); S.vus.add(x.id); try { garde(); } catch (e) {} }, 'La chute !');
+    peint(); s.append(sc, $('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
   });
-  fil.append($('section', 'f' + l.length % 3, $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
+  fil.append($('section', 'f5', $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
   return [$('div', 'plein', $('div', 'barre dessus', btn('retour bord', () => vers('home'), 'Retour')), fil)];
 }
-function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : accueil()).filter(Boolean)); }
+// Notification du matin : la clé est créée sur le téléphone, puis confiée au dépôt GitHub par son propriétaire
+const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const lisN = () => { try { return JSON.parse(localStorage.getItem('rubrikhub-notif') || 'null'); } catch (e) { return null; } };
+const noteN = v => { try { localStorage.setItem('rubrikhub-notif', JSON.stringify(v)); } catch (e) {} };
+let paire = null;
+const faitPaire = async () => { const k = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']); return { raw: await crypto.subtle.exportKey('raw', k.publicKey), priv: (await crypto.subtle.exportKey('jwk', k.privateKey)).d }; };
+async function active() {
+  try {
+    if (await Notification.requestPermission() !== 'granted') { rendre(); return dire('Les notifications sont refusées pour l’instant.'); }
+    const reg = await navigator.serviceWorker.ready, p = paire || await faitPaire(), av = await reg.pushManager.getSubscription();
+    if (av) await av.unsubscribe();
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: new Uint8Array(p.raw) });
+    noteN({ code: btoa(JSON.stringify({ pub: b64(p.raw), priv: p.priv, sub: sub.toJSON() })), fini: false }); rendre();
+  } catch (e) { dire('L’activation a échoué. Appuie encore une fois sur le bouton.'); }
+}
+function notif() {
+  const n = lisN(), app1 = navigator.standalone || matchMedia('(display-mode: standalone)').matches, ok = 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator;
+  const c = $('div', 'carte', $('h1', '', 'L’édition du matin, en notification'));
+  if (!app1 || !ok) c.append($('p', '', 'Ouvre Rubrik’Hub avec son icône, sur ton écran d’accueil. Les notifications ne marchent pas depuis Safari.'));
+  else if (Notification.permission === 'denied') c.append($('p', '', 'Les notifications sont bloquées. Va dans Réglages, Notifications, Rubrik’Hub, et autorise-les.'));
+  else if (!n) { if (!paire) faitPaire().then(p => paire = p); c.append($('p', '', 'Tu recevras un message dès que la nouvelle édition est en ligne, vers 10h.'), btn('gros', active, 'Activer les notifications')); }
+  else {
+    const li = (...k) => $('li', '', ...k), a = $('a', '', 'Ouvrir la page des secrets GitHub'); a.href = 'https://github.com/jbertrand43-cell/rubrikhub/settings/secrets/actions/new'; a.target = '_blank'; a.rel = 'noopener';
+    const copie = btn('gros', async () => { try { await navigator.clipboard.writeText(n.code); dire('Code copié.'); } catch (e) { dire('La copie a échoué. Réessaie.'); } }, 'Copier le code');
+    if (n.fini) c.append($('p', '', 'C’est réglé : tu seras averti chaque matin.'), btn('gros', () => navigator.serviceWorker.ready.then(g => g.showNotification('Rubrik’Hub', { body: 'Voilà à quoi ressemblera ton message du matin.', icon: 'icone-192.png' })), 'Voir un exemple'), btn('gros clair', () => { noteN({ ...n, fini: false }); rendre(); }, 'Revoir le code'));
+    else c.append($('p', '', 'Ton iPhone est prêt. Il reste à donner ce code à GitHub, une seule fois :'), copie, $('ol', 'pas', li(a, ' et connecte-toi.'), li('Dans Name, écris NOTIFS.'), li('Dans Secret, colle le code.'), li('Appuie sur Add secret.')), $('p', 'l', 'Ce code est privé : ne l’envoie à personne, même pas dans une conversation avec une IA.'), btn('gros clair', () => { noteN({ ...n, fini: true }); rendre(); }, 'C’est fait'));
+    c.append(btn('gros clair', active, 'Recommencer l’activation'));
+  }
+  return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
+}
+function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : accueil()).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
 async function aime(x, sans) {

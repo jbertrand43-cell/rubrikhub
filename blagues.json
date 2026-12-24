@@ -5,7 +5,12 @@
   "texte": [
    "Youhouuu, ça décoiffe !"
   ],
-  "court": "Youhou !"
+  "court": "Youhou !",
+  "dessin": [
+   "1f422",
+   "1f40c"
+  ],
+  "surprise": "1f4a8"
  },
  {
   "id": "b-002",
@@ -13,7 +18,12 @@
   "texte": [
    "Raconter des salades."
   ],
-  "court": "Salades"
+  "court": "Salades",
+  "dessin": [
+   "1f33b",
+   "1fab4"
+  ],
+  "surprise": "1f957"
  },
  {
   "id": "b-003",
@@ -21,7 +31,12 @@
   "texte": [
    "Il Lacoste."
   ],
-  "court": "Croco"
+  "court": "Croco",
+  "dessin": [
+   "1f40a",
+   "1f339"
+  ],
+  "surprise": "1f455"
  },
  {
   "id": "b-004",
@@ -29,7 +44,12 @@
   "texte": [
    "La pêche."
   ],
-  "court": "À la pêche"
+  "court": "À la pêche",
+  "dessin": [
+   "1f420",
+   "1f41f"
+  ],
+  "surprise": "1f351"
  },
  {
   "id": "b-005",
@@ -37,7 +57,12 @@
   "texte": [
    "Ils n’ont pas les tripes."
   ],
-  "court": "Tout maigre"
+  "court": "Tout maigre",
+  "dessin": [
+   "1f480",
+   "1f94a"
+  ],
+  "surprise": "1f9b4"
  },
  {
   "id": "b-006",
@@ -45,7 +70,12 @@
   "texte": [
    "« J’ai papier ! »"
   ],
-  "court": "J’ai papier"
+  "court": "J’ai papier",
+  "dessin": [
+   "1f5a8-fe0f",
+   "1f30a"
+  ],
+  "surprise": "1f4c4"
  },
  {
   "id": "b-007",
@@ -53,7 +83,12 @@
   "texte": [
    "Parce que sa femme est chouette."
   ],
-  "court": "Chouette !"
+  "court": "Chouette !",
+  "dessin": [
+   "1f989",
+   "1f319"
+  ],
+  "surprise": "1f495"
  },
  {
   "id": "b-008",
@@ -61,7 +96,12 @@
   "texte": [
    "« Sympa, ta ceinture ! »"
   ],
-  "court": "Zéro pointé"
+  "court": "Zéro pointé",
+  "dessin": [
+   "1f522",
+   "1f3b1"
+  ],
+  "surprise": "1f456"
  },
  {
   "id": "b-009",
@@ -69,7 +109,12 @@
   "texte": [
    "Il avait attrapé un virus."
   ],
-  "court": "Atchoum !"
+  "court": "Atchoum !",
+  "dessin": [
+   "1f4bb",
+   "1fa7a"
+  ],
+  "surprise": "1f9a0"
  },
  {
   "id": "b-010",
@@ -77,7 +122,12 @@
   "texte": [
    "Le cricket."
   ],
-  "court": "Cri-cri"
+  "court": "Cri-cri",
+  "dessin": [
+   "1f41e",
+   "1f41c"
+  ],
+  "surprise": "1f997"
  },
  {
   "id": "b-011",
@@ -85,7 +135,12 @@
   "texte": [
    "« Plus un zeste ! »"
   ],
-  "court": "Haut les mains"
+  "court": "Haut les mains",
+  "dessin": [
+   "1f34b",
+   "1f3e6"
+  ],
+  "surprise": "1f4b0"
  },
  {
   "id": "b-012",
@@ -93,7 +148,12 @@
   "texte": [
    "On lui donne une tasse de lait, et il la boit."
   ],
-  "court": "Miaou ?"
+  "court": "Miaou ?",
+  "dessin": [
+   "1f431",
+   "1f95b"
+  ],
+  "surprise": "1f436"
  },
  {
   "id": "b-013",
@@ -101,7 +161,12 @@
   "texte": [
    "Du lait concentré."
   ],
-  "court": "Meuh !"
+  "court": "Meuh !",
+  "dessin": [
+   "1f404",
+   "1f4a4"
+  ],
+  "surprise": "1f95b"
  },
  {
   "id": "b-014",
@@ -109,7 +174,12 @@
   "texte": [
    "Avoir un antivol."
   ],
-  "court": "Décollage"
+  "court": "Décollage",
+  "dessin": [
+   "1f6eb",
+   "2601-fe0f"
+  ],
+  "surprise": "1f512"
  },
  {
   "id": "b-015",
@@ -117,7 +187,12 @@
   "texte": [
    "Il a trop de problèmes."
   ],
-  "court": "Snif"
+  "court": "Snif",
+  "dessin": [
+   "1f4d5",
+   "1f4d0"
+  ],
+  "surprise": "1f622"
  },
  {
   "id": "b-016",
@@ -125,7 +200,12 @@
   "texte": [
    "Un bâton."
   ],
-  "court": "Reviens !"
+  "court": "Reviens !",
+  "dessin": [
+   "1fa83",
+   "1f333"
+  ],
+  "surprise": "1fab5"
  },
  {
   "id": "b-017",
@@ -133,7 +213,12 @@
   "texte": [
    "Être dans le pétrin."
   ],
-  "court": "Tout chaud"
+  "court": "Tout chaud",
+  "dessin": [
+   "1f950",
+   "1f956"
+  ],
+  "surprise": "1f35e"
  },
  {
   "id": "b-018",
@@ -141,7 +226,12 @@
   "texte": [
    "Jonathan."
   ],
-  "court": "Jaune"
+  "court": "Jaune",
+  "dessin": [
+   "1f7e1",
+   "23f3"
+  ],
+  "surprise": "1f937"
  },
  {
   "id": "b-019",
@@ -149,7 +239,12 @@
   "texte": [
    "Un petit pois dans un ascenseur."
   ],
-  "court": "Tout vert"
+  "court": "Tout vert",
+  "dessin": [
+   "1f7e2",
+   "1f6d7"
+  ],
+  "surprise": "1fadb"
  },
  {
   "id": "b-020",
@@ -157,7 +252,12 @@
   "texte": [
    "Perdre le nord."
   ],
-  "court": "Perdu !"
+  "court": "Perdu !",
+  "dessin": [
+   "1f5fa-fe0f",
+   "1f30d"
+  ],
+  "surprise": "1f9ed"
  },
  {
   "id": "b-021",
@@ -165,7 +265,12 @@
   "texte": [
    "« On se retrouve au coin ! »"
   ],
-  "court": "Au coin"
+  "court": "Au coin",
+  "dessin": [
+   "1f9f1",
+   "1f9f1"
+  ],
+  "surprise": "1f4ac"
  },
  {
   "id": "b-022",
@@ -173,7 +278,12 @@
   "texte": [
    "Parce qu’elles ont oublié les paroles."
   ],
-  "court": "Bzzz"
+  "court": "Bzzz",
+  "dessin": [
+   "1f41d",
+   "1f338"
+  ],
+  "surprise": "1f3b5"
  },
  {
   "id": "b-023",
@@ -181,7 +291,12 @@
   "texte": [
    "Couper les cheveux en quatre."
   ],
-  "court": "Coupez !"
+  "court": "Coupez !",
+  "dessin": [
+   "1f488",
+   "2702-fe0f"
+  ],
+  "surprise": "1f487"
  },
  {
   "id": "b-024",
@@ -189,6 +304,11 @@
   "texte": [
    "Il URL."
   ],
-  "court": "Bouh !"
+  "court": "Bouh !",
+  "dessin": [
+   "1f913",
+   "1f47b"
+  ],
+  "surprise": "1f310"
  }
 ]
