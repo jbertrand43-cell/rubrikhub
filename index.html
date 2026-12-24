@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="7">
+<meta name="version" content="10">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -120,6 +120,13 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .jours .lu{background:var(--j)}.jours svg{width:15px;height:15px}
 .vide1{width:13px;height:13px;border:2px solid #767676;border-radius:4px;display:block}
 .legende{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px;font-weight:600}.legende span{display:flex;align-items:center;gap:7px}.legende svg{width:16px;height:16px}
+.installer{margin:0 0 14px;display:flex;align-items:center;justify-content:center;gap:10px}.installer svg{width:22px;height:22px}
+.etapes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.etapes li{background:#fff;border-radius:30px;padding:18px;display:grid;gap:12px}
+.etapes .txt{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.etapes .txt>b{width:44px;height:44px;border-radius:50%;background:var(--n);color:var(--j);display:grid;place-items:center;font-size:20px;font-weight:800}
+.etapes h2{font-size:18px;line-height:1.25;font-weight:700}.etapes p{font-size:15px;line-height:1.4;color:var(--g)}
+.etapes svg.dess{display:block;width:100%;height:auto;border-radius:20px;background:#FDEFB8}
 .merci{position:fixed;inset:0;margin:auto;max-width:480px;overflow:auto;background:var(--j);display:flex;flex-direction:column;padding:calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom))}
 .merci>div{margin:auto 0;display:grid;gap:16px}.merci svg.grand{width:132px;height:132px}.merci h1{font-size:40px;line-height:1.05;font-weight:800;text-wrap:balance}.merci p{font-size:19px;line-height:1.4;font-weight:600}
 .merci .gros{margin-top:4px}
@@ -196,7 +203,7 @@ function vide(k) { return btn('t c1', () => vers('fav'), $('span', 'l', TRI[k]),
 
 function accueil() {
   const d = S.ed ? jour(S.ed.date) : new Date();
-  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', 'RUBRIK’HUB !'), $('p', '', S.arch ? 'Édition du ' + d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`))), S.arch ? btn('retour', aujourdhui, 'Revenir à aujourd’hui') : null];
+  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', 'RUBRIK’HUB !'), $('p', '', S.arch ? 'Édition du ' + d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`))), S.arch ? btn('retour', aujourdhui, 'Revenir à aujourd’hui') : null, EN_APP ? null : btn('gros installer', () => vers('installe'), svg(`<svg viewBox="0 0 24 24" aria-hidden="true">${PLUS(0, 0, '#F9D74F')}</svg>`), 'Installer l’app')];
   if (!S.ed) { out.push($('p', 'note', S.pret.ed ? 'Ta première édition arrive bientôt.' : 'Ouverture de l’édition…')); return out; }
   if (!S.arch && S.ed.date !== auj()) { const h = new Date(); out.push($('p', 'note', h.getHours() < 10 ? 'La prochaine édition arrive vers 10h.' : 'L’édition du jour n’est pas encore arrivée. Voici la précédente.')); }
   const { tete, reste } = ordre(), hl = tete.find(x => x.k === 'hl'), dt = tete.find(x => x.k === 'date'), v = choix('carnet');
@@ -210,7 +217,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + VERSION));
+  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + VERSION.replace(/(\d)$/, '.$1')));
   return out;
 }
 
@@ -311,6 +318,36 @@ function blagues() {
 const COCHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5L9.5 18L20 6.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function aujourdhui() { S.arch = false; S.ed = S.auj; vers('home'); }
 
+// Installer l'app : schémas dessinés pour Rubrik'Hub, d'après le guide de l'iPhone
+const EN_APP = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+let invite = null; addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; });
+const PART = (x, y, c) => `<g transform="translate(${x} ${y})" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V2M7.5 6L12 1.5L16.5 6M7 10H4.5V22H19.5V10H17"/></g>`;
+const PLUS = (x, y, c) => `<g transform="translate(${x} ${y})" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M12 7.5V16.5M7.5 12H16.5"/></g>`;
+const MINI = (x, y, t) => `<svg x="${x}" y="${y}" width="${t}" height="${t}" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="230" fill="#F9D74F"/><rect x="144" y="144" width="736" height="736" rx="124" fill="#111"/><g fill="#fff"><rect x="200" y="200" width="408" height="192" rx="40"/><rect x="200" y="416" width="192" height="192" rx="40"/><rect x="416" y="416" width="192" height="192" rx="40"/><rect x="632" y="416" width="192" height="192" rx="40"/><rect x="200" y="632" width="192" height="192" rx="40"/><rect x="416" y="632" width="408" height="192" rx="40"/></g><circle cx="728" cy="296" r="96" fill="#F9D74F"/></svg>`;
+const TXT = (x, y, t, p = '') => `<text x="${x}" y="${y}" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#111" ${p}>${t}</text>`;
+const cadre = (bas, dedans) => svg(`<svg class="dess" viewBox="0 0 320 176" aria-hidden="true"><path d="${bas ? 'M44 -10V146Q44 164 62 164H258Q276 164 276 146V-10Z' : 'M44 190V30Q44 12 62 12H258Q276 12 276 30V190Z'}" fill="#fff" stroke="#111" stroke-width="5"/>${dedans}</svg>`);
+const LIGNE = (y, w) => `<rect x="112" y="${y}" width="${w}" height="8" rx="4" fill="#d5d5d5"/><rect x="74" y="${y - 6}" width="20" height="20" rx="6" fill="#d5d5d5"/>`;
+const SCHEMAS = [
+  () => cadre(true, `<rect x="62" y="0" width="196" height="24" fill="#F9D74F"/><rect x="62" y="118" width="150" height="32" rx="16" fill="#ececec"/>${TXT(137, 138, 'rubrikhub', 'text-anchor="middle"')}<circle cx="238" cy="134" r="19" fill="#F9D74F" stroke="#111" stroke-width="3"/><g fill="#111"><circle cx="230" cy="134" r="2.6"/><circle cx="238" cy="134" r="2.6"/><circle cx="246" cy="134" r="2.6"/></g><path d="M226 108L238 108L238 100" fill="none"/><rect x="120" y="42" width="138" height="58" rx="16" fill="#fff" stroke="#111" stroke-width="2.5"/><rect x="127" y="49" width="124" height="44" rx="11" fill="#F9D74F"/>${PART(137, 58, '#111')}${TXT(170, 76, 'Partager')}`),
+  () => cadre(true, `${LIGNE(22, 90)}${LIGNE(54, 118)}<rect x="60" y="76" width="200" height="40" rx="13" fill="#F9D74F" stroke="#111" stroke-width="3"/>${PLUS(71, 84, '#111')}${TXT(106, 101, 'Sur l’écran d’accueil')}${LIGNE(136, 76)}`),
+  () => cadre(false, `<rect x="196" y="26" width="66" height="30" rx="15" fill="#F9D74F" stroke="#111" stroke-width="3"/>${TXT(229, 45.5, 'Ajouter', 'text-anchor="middle"')}${MINI(64, 70, 44)}${TXT(120, 97, 'Rubrik’Hub')}<rect x="60" y="126" width="200" height="1.5" fill="#d5d5d5"/>${TXT(64, 153, 'Ouvrir comme app web', 'font-size="12"')}<rect x="218" y="138" width="42" height="24" rx="12" fill="#111"/><circle cx="248" cy="150" r="9" fill="#F9D74F"/>`),
+  () => cadre(false, `${[0, 1, 2, 3].map(i => `<rect x="${66 + i * 50}" y="34" width="38" height="38" rx="10" fill="#d5d5d5"/>`).join('')}<rect x="66" y="92" width="38" height="38" rx="10" fill="#d5d5d5"/>${MINI(116, 86, 50)}<rect x="110" y="80" width="62" height="62" rx="18" fill="none" stroke="#111" stroke-width="3"/>${TXT(141, 160, 'Rubrik’Hub', 'text-anchor="middle"')}<rect x="184" y="92" width="38" height="38" rx="10" fill="#d5d5d5"/>`)];
+const copieLien = async () => { try { await navigator.clipboard.writeText(location.origin + location.pathname); dire('Lien copié.'); } catch (e) { dire('La copie a échoué. Copie l’adresse depuis la barre de Safari.'); } };
+function installe() {
+  const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /Android/.test(ua), dansAppli = ios && !/Safari\//.test(ua) || /FBAN|FBAV|Instagram|Snapchat|TikTok/i.test(ua);
+  const li = (i, t, p) => $('li', '', $('div', 'txt', $('b', '', String(i + 1)), $('div', '', $('h2', '', t), p ? $('p', '', p) : null)), SCHEMAS[i]());
+  const out = [btn('retour', () => vers('home'), 'Retour'), $('div', 'fav', $('h1', '', 'Installer l’app'))];
+  if (dansAppli) out.push($('div', 'carte', $('p', '', 'Tu es dans le navigateur d’une autre appli. Copie le lien, puis colle-le dans Safari pour installer Rubrik’Hub.'), btn('gros', copieLien, 'Copier le lien')));
+  else if (android) out.push($('div', 'carte', $('p', '', 'Sur Android, ouvre le menu de ton navigateur, puis choisis « Ajouter à l’écran d’accueil » ou « Installer l’application ».'), invite ? btn('gros', () => { invite.prompt(); invite = null; }, 'Installer maintenant') : null));
+  else if (!ios) out.push($('p', 'note', 'À faire sur ton iPhone : ouvre ce lien dans Safari.'), btn('gros clair installer', copieLien, 'Copier le lien'));
+  if (!android) out.push($('ol', 'etapes',
+    li(0, 'Dans Safari, ouvre le menu, puis touche Partager', 'Le menu est à côté de l’adresse. Si tu vois déjà le carré avec une flèche, touche-le directement.'),
+    li(1, 'Choisis « Sur l’écran d’accueil »', 'Fais défiler la liste. S’il n’y est pas, touche « Modifier les actions » tout en bas.'),
+    li(2, 'Laisse « Ouvrir comme app web » activé, puis touche Ajouter'),
+    li(3, 'Ouvre Rubrik’Hub avec sa nouvelle icône', 'Ensuite, active les notifications en bas de l’accueil.')));
+  return out;
+}
+
 // Le mot de la fin
 function merci() {
   const m = manque(), x = m.length ? premier(m[0]) : null;
@@ -380,7 +417,7 @@ const quitte = un(async () => { try { const sub = await (await navigator.service
 function notif() {
   const app1 = navigator.standalone || matchMedia('(display-mode: standalone)').matches, ok = 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator;
   const c = $('div', 'carte', $('h1', '', 'L’édition du matin, en notification'));
-  if (!app1 || !ok) c.append($('p', '', 'Ajoute d’abord Rubrik’Hub à ton écran d’accueil, puis ouvre-la avec son icône :'), $('ol', 'pas', $('li', '', 'Dans Safari, appuie sur Partager.'), $('li', '', 'Choisis « Sur l’écran d’accueil », puis Ajouter.'), $('li', '', 'Ouvre l’icône et reviens ici.')));
+  if (!app1 || !ok) c.append($('p', '', 'Les notifications ne marchent qu’une fois l’app installée. Ajoute Rubrik’Hub à ton écran d’accueil, puis ouvre-la avec son icône.'), btn('gros', () => vers('installe'), 'Voir comment l’installer'));
   else if (!SERVEUR) c.append($('p', '', 'Les notifications arrivent très bientôt. Encore un peu de patience !'));
   else if (Notification.permission === 'denied') c.append($('p', '', 'Les notifications sont bloquées. Va dans Réglages, Notifications, Rubrik’Hub, et autorise-les.'));
   else if (abonneOk() && Notification.permission === 'granted') c.append($('p', '', 'C’est activé : tu seras averti dès que l’édition est en ligne, vers 10h.'), btn('gros', essai, 'Envoyer un essai'), btn('gros clair', quitte, 'Désactiver'));
@@ -388,7 +425,7 @@ function notif() {
   return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
 }
 const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: location.origin + location.pathname }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
-function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'cal' ? calendrier() : accueil()).concat(['home', 'cal', 'fav'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
+function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : accueil()).concat(['home', 'cal', 'fav'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
 async function aime(x, sans) {
