@@ -1,6 +1,7 @@
 {
-  "name": "rubrikhub-notif",
-  "main": "src/index.js",
+  // Serveur de notifications (Cloudflare Workers), déployé à chaque envoi sur main
+  "name": "rubrikhub",
+  "main": "serveur/src/index.js",
   "compatibility_date": "2026-09-01",
   "workers_dev": true,
   "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
