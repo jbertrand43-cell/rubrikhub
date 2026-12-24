@@ -1,0 +1,106 @@
+[
+ {
+  "id": "v-bled",
+  "k": "carnet",
+  "titre": "Le lac de Bled, en Slovénie",
+  "court": "Slovénie",
+  "cherche": "Lake Bled island",
+  "texte": [
+   "Un lac au pied des Alpes, avec une petite île et son église au milieu. On la rejoint en barque.",
+   "À faire aussi : le tour du lac à pied et le château perché sur sa falaise."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-matera",
+  "k": "carnet",
+  "titre": "Matera, en Italie",
+  "court": "Italie",
+  "cherche": "Sassi di Matera panorama",
+  "texte": [
+   "Une ville du sud creusée dans la roche, avec ses maisons et ses églises troglodytes, les Sassi.",
+   "À faire aussi : les voir s’allumer le soir depuis l’autre côté du ravin."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-chefchaouen",
+  "k": "carnet",
+  "titre": "Chefchaouen, au Maroc",
+  "court": "Maroc",
+  "cherche": "Chefchaouen blue street",
+  "texte": [
+   "La ville bleue du Rif : des ruelles, des portes et des escaliers peints dans toutes les nuances de bleu.",
+   "À faire aussi : grimper sur les hauteurs pour la vue au coucher du soleil."
+  ],
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Chefchaouen_-_blue_city_in_Morocco.jpg/1280px-Chefchaouen_-_blue_city_in_Morocco.jpg",
+  "credit": "Ekaterina Kvelidze, CC BY-SA 4.0, Wikimedia Commons"
+ },
+ {
+  "id": "v-meteores",
+  "k": "carnet",
+  "titre": "Les Météores, en Grèce",
+  "court": "Grèce",
+  "cherche": "Meteora monasteries",
+  "texte": [
+   "Des monastères posés au sommet d’immenses piliers de roche, au-dessus de la plaine de Thessalie.",
+   "À faire aussi : la marche entre les monastères, tôt le matin, avant les cars."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-lofoten",
+  "k": "carnet",
+  "titre": "Les îles Lofoten, en Norvège",
+  "court": "Norvège",
+  "cherche": "Reine Lofoten",
+  "texte": [
+   "Des montagnes qui plongent dans la mer et des cabanes de pêcheurs rouges, au-delà du cercle polaire.",
+   "Aurores boréales en hiver, soleil de minuit en été."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-hallstatt",
+  "k": "carnet",
+  "titre": "Hallstatt, en Autriche",
+  "court": "Autriche",
+  "cherche": "Hallstatt village lake",
+  "texte": [
+   "Un village serré entre un lac et la montagne, célèbre pour ses très anciennes mines de sel.",
+   "Très fréquenté en journée : mieux vaut y dormir ou venir tôt."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-sintra",
+  "k": "carnet",
+  "titre": "Sintra, au Portugal",
+  "court": "Portugal",
+  "cherche": "Sintra Pena Palace",
+  "texte": [
+   "Des palais colorés et des jardins étonnants dans des collines boisées, tout près de Lisbonne.",
+   "À faire aussi : descendre le puits de la Quinta da Regaleira."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-mostar",
+  "k": "carnet",
+  "titre": "Mostar, en Bosnie-Herzégovine",
+  "court": "Bosnie",
+  "cherche": "Mostar Stari Most",
+  "texte": [
+   "Un pont de pierre ottoman au-dessus de la Neretva, détruit en 1993 puis reconstruit à l’identique.",
+   "À faire aussi : regarder les plongeurs sauter du pont en été."
+  ],
+  "photo": null,
+  "credit": null
+ }
+]

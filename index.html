@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Rubrik’Hub</title>
+<meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F9D74F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubrik’Hub">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--j:#F9D74F;--n:#111;--g:#555}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--j);color:var(--n);font:500 17px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{max-width:480px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 12px calc(40px + env(safe-area-inset-bottom))}
+h1,h2,p{margin:0}
+button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #1a5fd0;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.tete{display:flex;align-items:center;gap:12px;padding:0 4px 18px}
+.tete h1{font-size:25px;line-height:1.1;font-weight:800;white-space:nowrap}
+.tete p{font-size:14px;line-height:1.25;font-weight:600;margin-top:4px}
+.coeur{margin-left:auto;flex:none;min-width:48px;height:48px;padding:0 13px;border:0;border-radius:24px;background:var(--n);color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px}
+.cube{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px;border-radius:30px;background:var(--n)}
+.t{background:#fff;border:0;border-radius:20px;padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:112px;overflow:hidden}
+.t:active{background:#fff3c2}
+.t.c1{padding:12px}.c2{grid-column:span 2}.c3{grid-column:span 3}
+.l{font-size:13px;line-height:1.2;font-weight:600;color:var(--g)}
+.h{font-size:18px;line-height:1.2;font-weight:700;overflow-wrap:break-word}
+.c1 .h{font-size:17px}
+.k{font-size:23px;line-height:1.05;font-weight:800;letter-spacing:-.4px}
+.rond{aspect-ratio:1;align-self:center;border-radius:50%;background:var(--j);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-weight:700;font-size:14px}
+.rond b{font-size:38px;font-weight:800}
+.t.v{padding:0;gap:0}.t.v>div:last-child{padding:14px;display:grid;gap:6px}
+.t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.pays{background:var(--j);padding:40px 14px;font-size:36px;line-height:1;font-weight:800}
+.fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
+.note{margin:0 4px 14px;font-size:15px;font-weight:600}
+.retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--n);color:#fff}
+.carte{background:#fff;border-radius:30px;padding:26px 22px;display:grid;gap:18px}
+.carte h1{font-size:29px;line-height:1.15;font-weight:800}
+.carte a{color:var(--n);font-size:16px;font-weight:700;padding:10px 0}
+.photo{border-radius:20px;overflow:hidden}
+.credit{font-size:13px;color:var(--g);margin-top:-10px}
+.sans{background:#FDEFB8;border-radius:20px;padding:22px 18px;display:grid;gap:12px;font-size:16px}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.act button{font-size:16px;font-weight:700;min-height:52px;padding:0 12px;border:2px solid var(--n);border-radius:26px;background:#fff;flex:1 1 130px;display:flex;align-items:center;justify-content:center;gap:8px}
+.act .oui{background:var(--j)}
+.suiv{width:100%;margin:12px 0 0;padding:18px 22px;border:0;border-radius:24px;background:#fff;text-align:left;display:grid;gap:4px;font-weight:700}
+.fav h1{margin:8px 8px 18px;font-size:31px;line-height:1.1;font-weight:800}
+.pile{display:grid;gap:8px;padding:10px;border-radius:30px;background:var(--n)}
+.pile section{background:#fff;border-radius:20px;padding:16px 16px 8px}
+.pile h2{font-size:19px;line-height:1.2;font-weight:800;margin-bottom:6px}
+.pile section>p{font-size:15px;line-height:1.4;color:var(--g);margin-bottom:10px}
+.li{width:100%;min-height:48px;text-align:left;background:none;border:0;border-top:1px solid #ddd;padding:12px 0;display:flex;gap:12px;align-items:center}
+.li img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+.li span{display:grid;gap:4px;font-size:14px;line-height:1.4;color:var(--g)}
+.li b{font-size:16px;line-height:1.3;font-weight:700;color:var(--n)}
+#msg{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
+#msg:empty{display:none}
+</style>
+</head>
+<body>
+<main id="app"><div class="tete"><h1>RUBRIK’HUB !</h1></div><p class="note">Ouverture de l’édition…</p></main>
+<div id="msg" role="status"></div>
+<script>
+{
+const $ = (t, c, ...k) => { const e = document.createElement(t); if (c) e.className = c; e.append(...k.flat().filter(x => x != null && x !== false)); return e; };
+const btn = (c, f, ...k) => { const b = $('button', c, ...k); b.type = 'button'; b.onclick = f; return b; };
+const svg = s => { const d = document.createElement('div'); d.innerHTML = s; return d.firstChild; };
+const LOGO = '<svg viewBox="144 144 736 736" width="56" height="56" style="flex:none" aria-hidden="true"><rect x="144" y="144" width="736" height="736" rx="124" fill="#111"/><g fill="#fff"><rect x="200" y="200" width="408" height="192" rx="40"/><rect x="200" y="416" width="192" height="192" rx="40"/><rect x="416" y="416" width="192" height="192" rx="40"/><rect x="632" y="416" width="192" height="192" rx="40"/><rect x="200" y="632" width="192" height="192" rx="40"/><rect x="416" y="632" width="408" height="192" rx="40"/></g><circle cx="728" cy="296" r="96" fill="#F9D74F"/></svg>';
+const coeur = (f, s) => svg(`<svg viewBox="0 0 24 24" width="22" height="22" style="flex:none" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12 2.8 8.7A4.9 4.9 0 0 1 12 6.4A4.9 4.9 0 0 1 21.2 8.7C21.2 12 19 15.5 12 20.5Z" fill="${f}" stroke="${s}" stroke-width="2.2" stroke-linejoin="round"/></svg>`);
+// Rubriques où l'on trie : une idée à la fois, "J'aime" ou "Je passe mon tour"
+const TRI = { svs: 'Le saviez-vous ?', blague: 'La blague du jour', carnet: 'Carnet de découvertes' };
+const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], aimes: new Map(), passes: new Set(), pret: {} };
+const app = document.getElementById('app');
+let tmsg; const dire = m => { document.getElementById('msg').textContent = m; clearTimeout(tmsg); tmsg = setTimeout(() => document.getElementById('msg').textContent = '', 5000); };
+const jour = s => { const [a, m, j] = String(s).split('-').map(Number); return new Date(a, m - 1, j); };
+const auj = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const https = u => typeof u === 'string' && u.startsWith('https://');
+const blob = u => https(u) || /^photos\/[\w.-]+$/.test(u || '') ? u : null;
+
+const items = () => S.ed && Array.isArray(S.ed.items) ? S.ed.items.filter(x => x && x.id && x.titre) : [];
+const pile = k => (k === 'carnet' ? S.voy : items().filter(x => x.k === k)).filter(x => !S.passes.has(x.id));
+// Idée du jour : change chaque jour, saute ce qui est déjà aimé ou passé
+const choix = k => { const p = pile(k), n = p.filter(x => !S.aimes.has(x.id)); if (!n.length) return p[0] || null; return k === 'carnet' ? n[Math.floor(jour(S.ed ? S.ed.date : auj()) / 864e5) % n.length] : n[0]; };
+const trouve = id => S.voy.find(x => x.id === id) || items().find(x => x.id === id) || (S.aimes.get(id) || {}).item;
+const nom = x => TRI[x.k] || x.rub || '';
+const ordre = () => { const n = items().filter(x => !TRI[x.k]); const p = k => n.find(x => x.k === k); const tete = [p('hl'), p('date')].filter(Boolean); return { tete, reste: n.filter(x => !tete.includes(x)) }; };
+const suite = () => { const { tete, reste } = ordre(); return [...tete, choix('svs'), choix('blague'), ...reste, choix('carnet')].filter(Boolean); };
+
+const haut = () => window.scrollTo(0, 0);
+const ouvre = (x, de) => { S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
+const vers = v => { S.vue = v; rendre(); haut(); };
+const image = x => { const u = blob(x.photo); if (!u) return null; const i = $('img'); i.src = u; i.alt = 'Photo : ' + x.titre; i.loading = 'lazy'; i.onerror = () => i.replaceWith($('div', 'pays', x.court || '')); return i; };
+
+function tuile(x, l, gros) {
+  if (!x) return null;
+  return btn('t c' + l, () => ouvre(x), $('span', 'l', nom(x)), $('span', gros ? 'k' : 'h', l === 1 ? (x.court || x.titre) : x.titre));
+}
+function vide(k) { return btn('t c1', () => vers('fav'), $('span', 'l', TRI[k]), $('span', 'h', 'Tout est vu !')); }
+
+function accueil() {
+  const nb = S.aimes.size, d = S.ed ? jour(S.ed.date) : new Date();
+  const c = btn('coeur', () => vers('fav'), coeur('#F9D74F', '#F9D74F'), nb ? String(nb) : null);
+  c.setAttribute('aria-label', 'Mes coups de cœur' + (nb ? ' : ' + nb : ''));
+  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', 'RUBRIK’HUB !'), $('p', '', `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`)), c)];
+  if (!S.ed) { out.push($('p', 'note', S.pret.ed ? 'Ta première édition arrive bientôt.' : 'Ouverture de l’édition…')); return out; }
+  if (S.ed.date !== auj()) { const h = new Date(); out.push($('p', 'note', h.getHours() < 10 ? 'La prochaine édition arrive vers 10h.' : 'L’édition du jour n’est pas encore arrivée. Voici la précédente.')); }
+  const { tete, reste } = ordre(), hl = tete.find(x => x.k === 'hl'), dt = tete.find(x => x.k === 'date'), v = choix('carnet');
+  const g = $('div', 'cube');
+  g.append(...[tuile(hl, 2), $('div', 'rond' + (hl ? '' : ' c3'), $('b', '', String(d.getDate())), d.toLocaleDateString('fr-FR', { month: 'short' })),
+    tuile(dt, 1, true), tuile(choix('svs'), dt ? 1 : 2, true) || vide('svs'), tuile(choix('blague'), 1, true) || vide('blague')].filter(Boolean));
+  for (let i = 0; i < reste.length; i += 2) {
+    if (i + 1 === reste.length) g.append(tuile(reste[i], 3));
+    else { const a = i % 4 === 0; g.append(tuile(reste[i], a ? 1 : 2), tuile(reste[i + 1], a ? 2 : 1)); }
+  }
+  if (v && !v.photo) cherche(v);
+  if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', TRI.carnet), $('span', 'h', v.titre))));
+  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'));
+  return out;
+}
+
+function article() {
+  const x = trouve(S.id); if (!x) { S.vue = 'home'; return accueil(); }
+  const tri = !!TRI[x.k], ok = S.aimes.has(x.id), c = $('article', 'carte');
+  if (x.k === 'carnet') {
+    const i = image(x);
+    if (i) { c.append($('div', 'photo', i)); if (x.credit) c.append($('p', 'credit', 'Photo : ' + x.credit)); }
+    else {
+      c.append($('div', 'sans', 'La photo n’est pas encore disponible.')); cherche(x);
+    }
+  }
+  c.append($('p', 'l', nom(x)), $('h1', '', x.titre), ...(Array.isArray(x.texte) ? x.texte : []).map(p => $('p', '', String(p))));
+  if (https(x.url)) { const a = $('a', '', 'Lire la source : ' + (x.src || 'site web')); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
+  const j = btn(ok ? 'oui' : '', () => aime(x), coeur(ok ? '#111' : 'none', '#111'), tri ? 'J’aime' : ok ? 'Gardé' : 'Garder'); j.setAttribute('aria-pressed', ok);
+  c.append($('div', 'act', tri ? btn('', () => passe(x), 'Je passe mon tour') : null, j));
+  const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[(i + 1) % l.length];
+  return [btn('retour', () => vers(S.de), S.de === 'fav' ? 'Retour aux coups de cœur' : 'Retour à l’édition'), c,
+    n && S.de !== 'fav' ? btn('suiv', () => ouvre(n), $('span', 'l', 'Rubrique suivante'), nom(n)) : null];
+}
+
+function favoris() {
+  const l = [...S.aimes.values()].sort((a, b) => (b.le || 0) - (a.le || 0)).map(a => trouve(a.id) || a.item).filter(Boolean);
+  const g = (t, f, m) => { const s = $('section', '', $('h2', '', t)), z = l.filter(f); if (!z.length) s.append($('p', '', m));
+    z.forEach(x => s.append(btn('li', () => ouvre(x, 'fav'), x.k === 'carnet' ? image(x) : null, $('span', '', $('b', '', x.titre), x.k === 'carnet' ? (x.court || '') : TRI[x.k] ? (x.texte || [])[0] || '' : nom(x))))); return s; };
+  return [$('div', 'fav', btn('retour', () => vers('home'), 'Retour à l’édition'), $('h1', '', 'Mes coups de cœur'), $('div', 'pile',
+    g('Voyages', x => x.k === 'carnet', 'Aime une destination pour la retrouver ici.'),
+    g('Anecdotes à ressortir', x => x.k === 'svs', 'Aucune anecdote pour l’instant.'),
+    g('Blagues à replacer', x => x.k === 'blague', 'Aucune blague pour l’instant.'),
+    g('Articles gardés', x => !TRI[x.k], 'Aucun article pour l’instant.')))];
+}
+function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : accueil()).filter(Boolean)); }
+
+const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
+async function aime(x) {
+  const ok = S.aimes.has(x.id), avant = S.aimes.get(x.id);
+  const v = { id: x.id, le: Date.now(), item: JSON.parse(JSON.stringify(x)) };
+  if (ok) S.aimes.delete(x.id); else S.aimes.set(x.id, v);
+  rendre();
+  try { garde(); } catch (e) { if (ok) S.aimes.set(x.id, avant); else S.aimes.delete(x.id); rendre(); rate(); }
+}
+async function passe(x) {
+  S.passes.add(x.id); const av = S.aimes.get(x.id); S.aimes.delete(x.id);
+  const n = choix(x.k); if (n) ouvre(n); else { dire('Tout est vu dans cette rubrique. À demain !'); vers('home'); }
+  try { garde(); }
+  catch (e) { S.passes.delete(x.id); if (av) S.aimes.set(x.id, av); rendre(); rate(); }
+}
+// Tes choix restent sur ton téléphone
+const garde = () => localStorage.setItem('rubrikhub', JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes] }));
+try { const m = JSON.parse(localStorage.getItem('rubrikhub') || '{}'); S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); } catch (e) {}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+
+// Photo libre cherchée sur Wikimedia Commons quand une destination n'en a pas
+const cours = new Set();
+let photos = {}; try { photos = JSON.parse(localStorage.getItem('rubrikhub-photos') || '{}'); } catch (e) {}
+async function cherche(x) {
+  if (cours.has(x.id) || !x.cherche) return; cours.add(x.id);
+  try {
+    const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', generator: 'search', gsrnamespace: 6, gsrlimit: 12, gsrsearch: x.cherche + ' filetype:bitmap', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: 1280 });
+    const d = await (await fetch('https://commons.wikimedia.org/w/api.php?' + q)).json();
+    const l = Object.values(d.query.pages).sort((a, b) => a.index - b.index).map(p => p.imageinfo[0]).filter(i => i.mime === 'image/jpeg' && i.width >= 1200 && i.width > i.height * 1.15 && i.width < i.height * 2.2);
+    if (!l.length) return;
+    const m = l[0].extmetadata || {}, txt = k => new DOMParser().parseFromString((m[k] || {}).value || '', 'text/html').body.textContent.trim().slice(0, 60);
+    photos[x.id] = { photo: l[0].thumburl, credit: [txt('Artist'), txt('LicenseShortName'), 'Wikimedia Commons'].filter(Boolean).join(', ') };
+    try { localStorage.setItem('rubrikhub-photos', JSON.stringify(photos)); } catch (e) {}
+    S.voy = S.voy.map(v => v.photo ? v : { ...v, ...photos[v.id] }); rendre();
+  } catch (e) {}
+}
+
+const lire = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); };
+let vu = 0;
+async function charge() {
+  vu = Date.now();
+  try {
+    const [e, v] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json')]);
+    const neuf = !S.ed || S.ed.date !== e.date; S.ed = e;
+    S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
+    if (neuf || S.vue === 'home') rendre();
+  } catch (e) { if (!S.ed) { const n = app.querySelector('.note'); if (n) n.textContent = 'L’édition n’a pas pu être chargée. Vérifie ta connexion, puis rouvre l’appli.'; } }
+}
+rendre(); charge();
+// Quand on rouvre l'appli, elle va chercher la nouvelle édition
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - vu > 6e4) charge(); });
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

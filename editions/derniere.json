@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "2026-12-24-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "Neige !",
+   "titre": "La neige est de retour au Mézenc",
+   "texte": [
+    "Elle est tombée samedi 19 décembre sur le massif, après de simples saupoudrages les semaines d’avant.",
+    "De quoi ravir les vacanciers, déjà arrivés du côté des Estables."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/la-neige-sinvite-au-mezenc-pour-le-plus-grand-plaisir-des-vacanciers"
+  },
+  {
+   "id": "2026-12-24-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1979",
+   "titre": "24 décembre 1979 : Ariane décolle",
+   "texte": [
+    "La toute première fusée Ariane s’élance de Kourou, en Guyane, à 14h14 heure locale.",
+    "Un premier essai avait échoué le 15 décembre. L’Europe gagne ce jour-là son propre accès à l’espace."
+   ],
+   "src": "Cité de l’espace",
+   "url": "https://www.cite-espace.com/actualites-spatiales/ariane-celebre-40-annees-dindependance-europeenne/"
+  },
+  {
+   "id": "2026-12-24-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Au carré",
+   "titre": "Le wombat fait des crottes en forme de cube",
+   "texte": [
+    "Ce marsupial australien est le seul animal connu à le faire.",
+    "Le secret est dans son intestin : certaines zones sont souples, d’autres rigides. Il peut en produire jusqu’à 100 par jour."
+   ],
+   "src": "Smithsonian Magazine (en anglais)",
+   "url": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
+  },
+  {
+   "id": "2026-12-24-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "3 cœurs",
+   "titre": "La pieuvre a trois cœurs et le sang bleu",
+   "texte": [
+    "Deux cœurs alimentent les branchies, le troisième s’occupe du reste du corps.",
+    "La couleur bleue vient du cuivre, qui remplace le fer de notre sang."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pieuvre"
+  },
+  {
+   "id": "2026-12-24-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "243 jours",
+   "titre": "Sur Vénus, un tour sur soi-même dure plus qu’une année",
+   "texte": [
+    "La planète met environ 243 jours terrestres à tourner sur elle-même, mais seulement 225 à faire le tour du Soleil."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(plan%C3%A8te)"
+  },
+  {
+   "id": "2026-12-24-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Plouf !",
+   "titre": "Pourquoi les plongeurs plongent-ils toujours en arrière ?",
+   "texte": [
+    "Parce que sinon, ils tombent dans le bateau."
+   ],
+   "src": null,
+   "url": null
+  },
+  {
+   "id": "2026-12-24-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Au trot",
+   "titre": "Que fait une fraise sur un cheval ?",
+   "texte": [
+    "Tagada, tagada, tagada."
+   ],
+   "src": null,
+   "url": null
+  },
+  {
+   "id": "2026-12-24-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Coup de jus",
+   "titre": "Quel est le comble pour un électricien ?",
+   "texte": [
+    "Ne pas être au courant."
+   ],
+   "src": null,
+   "url": null
+  },
+  {
+   "id": "2026-12-24-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Le prof de poche",
+   "titre": "Le prof de poche",
+   "texte": [
+    "À copier dans ton IA préférée :",
+    "« Explique-moi ce sujet en cinq phrases simples, puis pose-moi trois questions pour vérifier que j’ai compris. »",
+    "Répondre aux questions aide à mieux retenir que relire."
+   ],
+   "src": null,
+   "url": null
+  },
+  {
+   "id": "2026-12-24-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Baleine",
+   "titre": "Le rorqual boréal revient de loin",
+   "texte": [
+    "Grâce aux années de protection, les effectifs de cette grande baleine ont triplé dans certaines zones.",
+    "Un nouveau rapport la retire donc de la catégorie « en danger »."
+   ],
+   "src": "Whale and Dolphin Conservation (en anglais)",
+   "url": "https://uk.whales.org/2026/12/22/years-of-protection-help-whale-species-come-back-from-brink/"
+  },
+  {
+   "id": "2026-12-24-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "Starship",
+   "titre": "Une fusée entière rattrapée au vol, une première",
+   "texte": [
+    "Le 22 décembre, la tour de SpaceX au Texas a rattrapé le vaisseau Starship à son retour de l’espace, au lendemain du premier étage.",
+    "Réutiliser toute la fusée pourrait rendre les lancements bien moins chers."
+   ],
+   "src": "SpaceX France",
+   "url": "https://www.spacexfrance.com/spacex-rattrape-vaisseau-starship-premiere-double-capture-historique/"
+  },
+  {
+   "id": "2026-12-24-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Concert samedi",
+   "titre": "Les Paddiz’s en concert gratuit au Puy",
+   "texte": [
+    "Samedi 26 décembre à 18h30, place du Breuil.",
+    "C’est la dernière nocturne de la saison au Village de Noël."
+   ],
+   "src": "AgendaCulturel",
+   "url": "https://43.agendaculturel.fr/festival/village-de-noel-du-puy-en-velay.html"
+  },
+  {
+   "id": "2026-12-24-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Laylow",
+   "titre": "« Intense », le retour de Laylow",
+   "texte": [
+    "Le rappeur a sorti le 4 décembre un album de 18 titres, son premier en cinq ans."
+   ],
+   "src": "Rap2France",
+   "url": "https://www.rap2france.com/sorties-rap-fr/2026/semaine-49"
+  },
+  {
+   "id": "2026-12-24-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Identité",
+   "titre": "Bientôt tes papiers dans une seule appli européenne",
+   "texte": [
+    "Le 24 décembre 2026 est l’échéance fixée par l’Europe pour proposer un portefeuille d’identité numérique.",
+    "Le but : pouvoir prouver son identité en ligne partout dans l’Union."
+   ],
+   "src": "Le Monde Informatique",
+   "url": "https://www.lemondeinformatique.fr/"
+  },
+  {
+   "id": "2026-12-24-radar",
+   "k": "radar",
+   "rub": "Mon radar : rap français",
+   "court": "VEN1",
+   "titre": "VEN1 décroche son premier disque de platine",
+   "texte": [
+    "Son premier projet, « Nichen », a été certifié le 21 décembre pour plus de 100 000 ventes."
+   ],
+   "src": "Rap2France",
+   "url": "https://www.rap2france.com/"
+  }
+ ]
+}
