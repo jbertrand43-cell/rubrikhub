@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="6">
+<meta name="version" content="7">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -20,7 +20,7 @@
 :root{color-scheme:light;--j:#F9D74F;--n:#111;--g:#555}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--j);color:var(--n);font:500 17px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
-main{max-width:480px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 12px calc(40px + env(safe-area-inset-bottom))}
+main{max-width:480px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 12px calc(120px + env(safe-area-inset-bottom))}
 h1,h2,p{margin:0}
 button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid #1a5fd0;outline-offset:2px}
@@ -28,7 +28,6 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .tete{display:flex;align-items:center;gap:12px;padding:0 4px 18px}
 .tete h1{font-size:25px;line-height:1.1;font-weight:800;white-space:nowrap}
 .tete p{font-size:14px;line-height:1.25;font-weight:600;margin-top:4px}
-.coeur{margin-left:auto;flex:none;min-width:48px;height:48px;padding:0 13px;border:0;border-radius:24px;background:var(--n);color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:7px}
 .cube{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px;border-radius:30px;background:var(--n)}
 .t{background:#fff;border:0;border-radius:20px;padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:112px;overflow:hidden}
 .t:active{background:#fff3c2}
@@ -108,7 +107,23 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .issues{display:grid;gap:12px;margin-top:12px}.fil .issues .voir{align-self:auto;width:100%;min-height:60px;text-align:left}.issues small{display:block;font-size:13px;font-weight:600}
 .vide .retour{margin:0;width:100%}.vide .clair{background:#fff;color:var(--n)}
 .dessus{position:absolute;z-index:3;left:0;top:0}
-#msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
+.onglets{position:fixed;z-index:4;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:456px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:6px;border-radius:32px;background:var(--n);box-shadow:0 0 0 3px var(--j)}
+.onglets button{min-height:54px;border:0;border-radius:27px;background:none;color:#fff;font-size:12.5px;font-weight:700;display:grid;justify-items:center;align-content:center;gap:3px;padding:0 4px}
+.onglets [aria-current]{background:var(--j);color:var(--n)}.onglets svg{width:21px;height:21px}
+.mois{background:#fff;border-radius:30px;padding:18px 14px 20px}
+.mois header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.mois h2{font-size:20px;font-weight:800}.mois h2::first-letter{text-transform:uppercase}
+.mois header button{width:48px;height:48px;border:0;border-radius:50%;background:var(--n);color:#fff;font-size:22px;font-weight:700;line-height:1}.mois header button:disabled{background:#e4e4e4;color:#767676}
+.jours{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px 4px;text-align:center}
+.jours>span{font-size:13px;font-weight:600;color:var(--g)}
+.jours>i{font-style:normal;height:46px;display:grid;place-items:center;font-size:16px;color:#767676}
+.jours button{justify-self:center;width:44px;height:46px;border:2px solid var(--n);border-radius:14px;background:#fff;color:var(--n);font-size:15px;font-weight:700;line-height:1;padding:0;display:grid;place-content:center;justify-items:center;gap:3px}
+.jours .lu{background:var(--j)}.jours svg{width:15px;height:15px}
+.vide1{width:13px;height:13px;border:2px solid #767676;border-radius:4px;display:block}
+.legende{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px;font-weight:600}.legende span{display:flex;align-items:center;gap:7px}.legende svg{width:16px;height:16px}
+.merci{position:fixed;inset:0;margin:auto;max-width:480px;overflow:auto;background:var(--j);display:flex;flex-direction:column;padding:calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom))}
+.merci>div{margin:auto 0;display:grid;gap:16px}.merci svg.grand{width:132px;height:132px}.merci h1{font-size:40px;line-height:1.05;font-weight:800;text-wrap:balance}.merci p{font-size:19px;line-height:1.4;font-weight:600}
+.merci .gros{margin-top:4px}
+#msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
 #msg:empty{display:none}
 </style>
 </head>
@@ -124,7 +139,7 @@ const LOGO = '<svg viewBox="144 144 736 736" width="56" height="56" style="flex:
 const coeur = (f, s) => svg(`<svg viewBox="0 0 24 24" width="22" height="22" style="flex:none" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12 2.8 8.7A4.9 4.9 0 0 1 12 6.4A4.9 4.9 0 0 1 21.2 8.7C21.2 12 19 15.5 12 20.5Z" fill="${f}" stroke="${s}" stroke-width="2.2" stroke-linejoin="round"/></svg>`);
 // Rubriques où l'on trie : une idée à la fois, "J'aime" ou "Je passe mon tour"
 const TRI = { svs: 'Le saviez-vous ?', blague: 'La blague du jour', carnet: 'Carnet de découvertes' };
-const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], bl: [], vus: new Set(), dernier: null, maj: null, sel: {}, aimes: new Map(), passes: new Set(), pret: {} };
+const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], bl: [], vus: new Set(), dernier: null, maj: null, sels: {}, lus: {}, auj: null, arch: false, fete: false, dates: [], mois: null, aimes: new Map(), passes: new Set(), pret: {} };
 const app = document.getElementById('app');
 let tmsg; const dire = m => { document.getElementById('msg').textContent = m; clearTimeout(tmsg); tmsg = setTimeout(() => document.getElementById('msg').textContent = '', 5000); };
 const jour = s => { const [a, m, j] = String(s).split('-').map(Number); return new Date(a, m - 1, j); };
@@ -138,14 +153,15 @@ const pile = k => (k === 'carnet' ? S.voy : k === 'blague' ? [...items().filter(
 const PAR_JOUR = 5;
 function duJour(k) {
   if (!S.ed) return [];
-  if (S.sel.date !== S.ed.date) S.sel = { date: S.ed.date };
+  const sel = S.sels[S.ed.date] || {};
   const src = k === 'carnet' ? S.voy : pile('blague');
-  if (!S.sel[k] && src.length) {
+  if (!sel[k] && S.arch) return k === 'carnet' ? [] : items().filter(x => x.k === k).slice(0, PAR_JOUR);
+  if (!sel[k] && src.length) {
     const n = Math.round(jour(S.ed.date) / 864e5), p = src.filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id)), d = k === 'carnet' && p.length ? n * PAR_JOUR % p.length : 0;
-    S.sel[k] = [...p.slice(d), ...p.slice(0, d)].slice(0, PAR_JOUR).map(x => x.id);
+    sel[k] = [...p.slice(d), ...p.slice(0, d)].slice(0, PAR_JOUR).map(x => x.id); S.sels[S.ed.date] = sel;
     try { garde(); } catch (e) {}
   }
-  return (S.sel[k] || []).map(trouve).filter(Boolean);
+  return (sel[k] || []).map(trouve).filter(Boolean);
 }
 const aTrier = () => duJour('carnet').filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id));
 const choix = k => { if (k === 'carnet') return aTrier()[0] || null; if (k === 'blague') { const l = duJour(k); return l.find(x => !S.vus.has(x.id)) || l[0] || null; } const p = pile(k); return p.find(x => !S.aimes.has(x.id)) || p[0] || null; };
@@ -155,25 +171,34 @@ const ordre = () => { const n = items().filter(x => !TRI[x.k]); const p = k => n
 const suite = () => { const { tete, reste } = ordre(); return [...tete, choix('svs'), choix('blague'), ...reste, choix('carnet')].filter(Boolean); };
 
 const apres = k => { const l = suite(), i = l.findIndex(x => x.k === k); return i >= 0 ? l[i + 1] || null : null; };
+// Lecture : une édition est cochée quand toutes ses rubriques ont été ouvertes (1 = lue, sinon la liste des rubriques ouvertes)
+const rubriques = () => { const { tete, reste } = ordre(); return [...tete.map(x => x.k), ...['svs', 'blague'].filter(k => k === 'blague' ? duJour(k).length : pile(k).length), ...reste.map(x => x.k), ...(duJour('carnet').length ? ['carnet'] : [])]; };
+const ouverte = k => { const l = S.ed && S.lus[S.ed.date]; return l === 1 || Array.isArray(l) && l.includes(k); };
+const manque = () => rubriques().filter(k => !ouverte(k));
+function marque(k) {
+  if (!S.ed || ouverte(k)) return;
+  S.lus[S.ed.date] = [...(S.lus[S.ed.date] || []), k];
+  if (S.voy.length && !manque().length) { S.lus[S.ed.date] = 1; S.fete = true; }
+  try { garde(); } catch (e) {}
+}
+const premier = k => suite().find(x => x.k === k);
 const haut = () => window.scrollTo(0, 0);
 const PLEIN = { carnet: 'swipe', blague: 'blagues' };
-const ouvre = (x, de) => { if (!de && PLEIN[x.k]) return vers(PLEIN[x.k]); S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
-const vers = v => { S.vue = v; S.maj = null; if (v !== 'swipe') S.dernier = null; rendre(); haut(); };
+const ouvre = (x, de) => { if (!de && PLEIN[x.k]) return vers(PLEIN[x.k]); if (!de || de === 'home') marque(x.k); S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
+const vers = v => { if (v === 'blagues') marque('blague'); if (v === 'swipe') marque('carnet'); if (v === 'home' && S.fete && S.vue !== 'cal' && S.vue !== 'fav') v = 'fin'; if (v === 'fin') S.fete = false; S.vue = v; S.maj = null; if (v !== 'swipe') S.dernier = null; rendre(); haut(); };
 const image = x => { const u = blob(x.photo); if (!u) return null; const i = $('img'); i.src = u; i.alt = 'Photo : ' + x.titre; i.loading = 'lazy'; i.onerror = () => i.replaceWith($('div', 'pays', x.court || '')); return i; };
 
 function tuile(x, l, gros) {
   if (!x) return null;
-  return btn('t c' + l, () => ouvre(x), $('span', 'l', nom(x)), $('span', gros ? 'k' : 'h', l === 1 ? (x.court || x.titre) : x.titre));
+  return btn('t c' + l, () => ouvre(x), $('span', 'l', nom(x) + (ouverte(x.k) ? ' ✓' : '')), $('span', gros ? 'k' : 'h', l === 1 ? (x.court || x.titre) : x.titre));
 }
 function vide(k) { return btn('t c1', () => vers('fav'), $('span', 'l', TRI[k]), $('span', 'h', 'Tout est vu !')); }
 
 function accueil() {
-  const nb = S.aimes.size, d = S.ed ? jour(S.ed.date) : new Date();
-  const c = btn('coeur', () => vers('fav'), coeur('#F9D74F', '#F9D74F'), nb ? String(nb) : null);
-  c.setAttribute('aria-label', 'Mes coups de cœur' + (nb ? ' : ' + nb : ''));
-  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', 'RUBRIK’HUB !'), $('p', '', `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`)), c)];
+  const d = S.ed ? jour(S.ed.date) : new Date();
+  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', 'RUBRIK’HUB !'), $('p', '', S.arch ? 'Édition du ' + d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`))), S.arch ? btn('retour', aujourdhui, 'Revenir à aujourd’hui') : null];
   if (!S.ed) { out.push($('p', 'note', S.pret.ed ? 'Ta première édition arrive bientôt.' : 'Ouverture de l’édition…')); return out; }
-  if (S.ed.date !== auj()) { const h = new Date(); out.push($('p', 'note', h.getHours() < 10 ? 'La prochaine édition arrive vers 10h.' : 'L’édition du jour n’est pas encore arrivée. Voici la précédente.')); }
+  if (!S.arch && S.ed.date !== auj()) { const h = new Date(); out.push($('p', 'note', h.getHours() < 10 ? 'La prochaine édition arrive vers 10h.' : 'L’édition du jour n’est pas encore arrivée. Voici la précédente.')); }
   const { tete, reste } = ordre(), hl = tete.find(x => x.k === 'hl'), dt = tete.find(x => x.k === 'date'), v = choix('carnet');
   const g = $('div', 'cube');
   g.append(...[tuile(hl, 2), $('div', 'rond' + (hl ? '' : ' c3'), $('b', '', String(d.getDate())), d.toLocaleDateString('fr-FR', { month: 'short' })),
@@ -184,8 +209,8 @@ function accueil() {
   }
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
-  else if (S.voy.length) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + VERSION));
+  else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
+  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + VERSION));
   return out;
 }
 
@@ -203,16 +228,16 @@ function article() {
   if (https(x.url)) { const a = $('a', '', 'Lire la source : ' + (x.src || 'site web')); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
   const j = btn(ok ? 'oui' : '', () => aime(x), coeur(ok ? '#111' : 'none', '#111'), tri ? 'J’aime' : ok ? 'Gardé' : 'Garder'); j.setAttribute('aria-pressed', ok);
   c.append($('div', 'act', tri ? btn('', () => passe(x), 'Je passe mon tour') : null, j));
-  const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[(i + 1) % l.length];
+  const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[i + 1];
   return [btn('retour', () => vers(S.de), S.de === 'swipe' ? 'Retour aux cartes' : S.de === 'fav' ? 'Retour aux coups de cœur' : 'Retour à l’édition'), c,
-    n && S.de === 'home' ? btn('suiv', () => ouvre(n), $('span', 'l', 'Rubrique suivante'), nom(n)) : null];
+    n && S.de === 'home' ? btn('suiv', () => ouvre(n), $('span', 'l', 'Rubrique suivante'), nom(n)) : S.de === 'home' ? btn('suiv', () => vers('fin'), $('span', 'l', 'C’était la dernière rubrique'), 'Terminer') : null];
 }
 
 function favoris() {
   const l = [...S.aimes.values()].sort((a, b) => (b.le || 0) - (a.le || 0)).map(a => trouve(a.id) || a.item).filter(Boolean);
   const g = (t, f, m) => { const s = $('section', '', $('h2', '', t)), z = l.filter(f); if (!z.length) s.append($('p', '', m));
     z.forEach(x => s.append(btn('li', () => ouvre(x, 'fav'), x.k === 'carnet' ? image(x) : null, $('span', '', $('b', '', x.titre), x.k === 'carnet' ? (x.court || '') : TRI[x.k] ? (x.texte || [])[0] || '' : nom(x))))); return s; };
-  return [$('div', 'fav', btn('retour', () => vers('home'), 'Retour à l’édition'), $('h1', '', 'Mes coups de cœur'), $('div', 'pile',
+  return [$('div', 'fav', $('h1', '', 'Mes coups de cœur'), $('div', 'pile',
     g('Voyages', x => x.k === 'carnet', 'Aime une destination pour la retrouver ici.'),
     g('Anecdotes à ressortir', x => x.k === 'svs', 'Aucune anecdote pour l’instant.'),
     g('Blagues à replacer', x => x.k === 'blague', 'Aucune blague pour l’instant.'),
@@ -231,7 +256,7 @@ function swipe() {
     annule.style.visibility = S.dernier ? 'visible' : 'hidden';
     compte.textContent = l.length ? `${total - l.length + 1} sur ${total}` : '';
     gestes.style.display = l.length ? '' : 'none';
-    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('home'), 'Toutes les rubriques'), btn('retour clair', () => vers('fav'), 'Mes coups de cœur'))); return; }
+    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('fin'), 'Terminer'), btn('retour clair', () => vers('fav'), 'Mes coups de cœur'))); return; }
     paquet.replaceChildren(...l.slice(0, 2).reverse().map(carte));
     l.slice(0, 4).forEach(x => x.photo || cherche(x));
     glisse(paquet.lastChild, l[0]);
@@ -283,6 +308,56 @@ function blagues() {
     btn('voir creux', () => vers('home'), 'Toutes les rubriques'), btn('voir creux', () => vers('fav'), 'Mes blagues préférées'))));
   return [$('div', 'plein', $('div', 'barre dessus', btn('retour bord', () => vers('home'), 'Retour')), fil)];
 }
+const COCHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5L9.5 18L20 6.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function aujourdhui() { S.arch = false; S.ed = S.auj; vers('home'); }
+
+// Le mot de la fin
+function merci() {
+  const m = manque(), x = m.length ? premier(m[0]) : null;
+  return [$('div', 'merci', $('div', '', svg('<svg class="grand" viewBox="0 0 132 132" aria-hidden="true"><circle cx="66" cy="66" r="66" fill="#111"/><path d="M38 68L58 88L96 46" fill="none" stroke="#F9D74F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>'),
+    $('h1', '', 'Merci pour ta lecture\u00a0!'), $('p', '', S.arch ? 'À bientôt pour une autre édition.' : 'On se retrouve demain matin, vers 10h.'),
+    x ? btn('gros', () => ouvre(x), m.length === 1 ? 'Il te reste une rubrique à lire' : `Il te reste ${m.length} rubriques à lire`) : null,
+    btn(x ? 'gros clair' : 'gros', () => vers('home'), S.arch ? 'Revoir cette rubrique' : 'Revoir ta rubrique du jour'),
+    S.arch ? btn('gros clair', aujourdhui, 'Revenir à aujourd’hui') : null, btn('gros clair', () => vers('cal'), 'Rubriques précédentes')))];
+}
+
+// Rubriques précédentes : un calendrier, coché quand l'édition a été lue en entier
+const DEBUT = '2026-12-24', iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+async function listeDates() {
+  try {
+    const l = (await lire('https://api.github.com/repos/jbertrand43-cell/rubrikhub/contents/editions')).map(f => (f.name.match(/^(\d{4}-\d\d-\d\d)\.json$/) || [])[1]).filter(Boolean);
+    if (l.length) { S.dates = l; try { localStorage.setItem('rubrikhub-dates', JSON.stringify(l)); } catch (e) {} }
+  } catch (e) { try { S.dates = JSON.parse(localStorage.getItem('rubrikhub-dates') || '[]'); } catch (_) {} }
+  if (!S.dates.length && S.auj) for (let d = jour(DEBUT); iso(d) <= S.auj.date; d.setDate(d.getDate() + 1)) S.dates.push(iso(d));
+  if (S.auj && !S.dates.includes(S.auj.date)) S.dates.push(S.auj.date);
+  if (S.vue === 'cal') rendre();
+}
+async function ouvreJour(d) {
+  if (S.auj && d === S.auj.date) return aujourdhui();
+  try { const e = await lire(`editions/${d}.json`); S.ed = e; S.arch = true; S.fete = false; vers('home'); } catch (e) { dire('Cette édition n’est pas disponible pour l’instant.'); }
+}
+let datesVues = 0;
+function calendrier() {
+  if (Date.now() - datesVues > 3e5) { datesVues = Date.now(); listeDates(); }
+  const l = S.dates, fin = S.auj ? S.auj.date : auj(), m = S.mois || fin.slice(0, 7), [a, mo] = m.split('-').map(Number), d1 = new Date(a, mo - 1, 1), nb = new Date(a, mo, 0).getDate();
+  const va = n => () => { S.mois = iso(new Date(a, mo - 1 + n, 1)).slice(0, 7); rendre(); };
+  const av = btn('', va(-1), '‹'), ap = btn('', va(1), '›'); av.setAttribute('aria-label', 'Mois précédent'); ap.setAttribute('aria-label', 'Mois suivant'); av.disabled = m <= DEBUT.slice(0, 7); ap.disabled = m >= fin.slice(0, 7);
+  const g = $('div', 'jours', ['L', 'M', 'M', 'J', 'V', 'S', 'D'].map(x => $('span', '', x)), Array.from({ length: (d1.getDay() + 6) % 7 }, () => $('i')));
+  for (let j = 1; j <= nb; j++) {
+    const d = `${m}-${String(j).padStart(2, '0')}`;
+    if (!l.includes(d)) { g.append($('i', '', String(j))); continue; }
+    const lu = S.lus[d] === 1, b = btn(lu ? 'lu' : '', () => ouvreJour(d), String(j), lu ? svg(COCHE) : $('span', 'vide1'));
+    b.setAttribute('aria-label', jour(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }) + (lu ? ', lue' : ', pas encore lue')); g.append(b);
+  }
+  const lues = l.filter(d => S.lus[d] === 1).length;
+  return [$('div', 'fav', $('h1', '', 'Rubriques précédentes')), $('p', 'note', l.length ? `${lues} lue${lues > 1 ? 's' : ''} sur ${l.length}` : 'Chargement du calendrier…'),
+    $('div', 'mois', $('header', '', av, $('h2', '', d1.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })), ap), g,
+      $('div', 'legende', $('span', '', svg(COCHE), 'Lue en entier'), $('span', '', $('b', 'vide1'), 'Pas encore lue')))];
+}
+const ICONES = { home: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="12" height="9" rx="2.5"/><circle cx="19" cy="6.5" r="3.6"/><rect x="2" y="13" width="9" height="9" rx="2.5"/><rect x="13" y="13" width="9" height="9" rx="2.5"/></svg>', cal: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 2.5V7M16 2.5V7M8.5 14L11 16.5L15.5 11.5"/></svg>' };
+const onglets = () => { const n = S.aimes.size, o = (v, ic, t, f) => { const b = btn('', f || (() => vers(v)), ic, t); if (S.vue === v && !(v === 'home' && S.arch)) b.setAttribute('aria-current', 'page'); return b; };
+  const e = $('nav', 'onglets', o('home', svg(ICONES.home), 'Aujourd’hui', aujourdhui), o('cal', svg(ICONES.cal), 'Précédentes'), o('fav', coeur('currentColor', 'currentColor'), n ? `J’aime (${n})` : 'J’aime')); e.setAttribute('aria-label', 'Navigation'); return e; };
+
 // Notification du matin : le téléphone s'inscrit auprès du petit serveur (dossier serveur/)
 let SERVEUR = '', cleServeur = null, occupe = false;
 const de64 = t => Uint8Array.from(atob(t.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
@@ -313,7 +388,7 @@ function notif() {
   return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
 }
 const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: location.origin + location.pathname }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
-function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : accueil()).filter(Boolean)); }
+function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'cal' ? calendrier() : accueil()).concat(['home', 'cal', 'fav'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
 async function aime(x, sans) {
@@ -330,8 +405,8 @@ async function passe(x) {
   catch (e) { S.passes.delete(x.id); if (av) S.aimes.set(x.id, av); rendre(); rate(); }
 }
 // Tes choix restent sur ton téléphone
-const garde = () => localStorage.setItem('rubrikhub', JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes], vus: [...S.vus].slice(-600), sel: S.sel }));
-try { const m = JSON.parse(localStorage.getItem('rubrikhub') || '{}'); S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); S.vus = new Set(m.vus || []); S.sel = m.sel || {}; } catch (e) {}
+const garde = () => localStorage.setItem('rubrikhub', JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes], vus: [...S.vus].slice(-600), sels: Object.fromEntries(Object.entries(S.sels).sort().slice(-60)), lus: S.lus }));
+try { const m = JSON.parse(localStorage.getItem('rubrikhub') || '{}'); S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); S.vus = new Set(m.vus || []); S.sels = m.sels || (m.sel && m.sel.date ? { [m.sel.date]: { carnet: m.sel.carnet, blague: m.sel.blague } } : {}); S.lus = m.lus || {}; } catch (e) {}
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 // Photo libre cherchée sur Wikimedia Commons quand une destination n'en a pas
@@ -366,7 +441,7 @@ async function charge() {
   try {
     const [e, v, b] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json'), lire('blagues.json').catch(() => [])]);
     lire('serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); }).catch(() => {});
-    S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
+    S.auj = e; if (!S.arch) S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
     S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
     if (S.vue === 'home') rendre();
   } catch (e) { if (!S.ed) { const n = app.querySelector('.note'); if (n) n.textContent = 'L’édition n’a pas pu être chargée. Vérifie ta connexion, puis rouvre l’appli.'; } }
