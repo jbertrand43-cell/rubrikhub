@@ -63,7 +63,34 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .li img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
 .li span{display:grid;gap:4px;font-size:14px;line-height:1.4;color:var(--g)}
 .li b{font-size:16px;line-height:1.3;font-weight:700;color:var(--n)}
-#msg{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
+.plein{position:fixed;inset:0;margin:auto;max-width:480px;background:var(--j);display:flex;flex-direction:column;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 12px 10px}
+.compte{font-size:16px;font-weight:700}.barre button{margin:0;padding:0 18px}.barre .clair{background:#fff;color:var(--n)}
+.paquet{position:relative;flex:1;margin:0 12px}
+.dest{position:absolute;inset:0;border:0;padding:0;border-radius:30px;overflow:hidden;background:var(--n);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;display:flex;flex-direction:column;text-align:left}
+.dest .im{flex:1;min-height:0;background:#FDEFB8;color:var(--n);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;position:relative}
+.dest img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.dest .bas{padding:16px 20px 18px;display:grid;gap:6px}.dest h2{font-size:25px;line-height:1.15;font-weight:800}
+.dest .bas p{font-size:15px;line-height:1.4}.dest small{font-size:11px;line-height:1.3;color:#bbb}
+.tampon{position:absolute;top:22px;z-index:2;background:var(--j);color:var(--n);font-size:22px;font-weight:800;padding:8px 16px;border-radius:16px;opacity:0;pointer-events:none}
+.tampon.g{left:20px;transform:rotate(-8deg)}.tampon.d{right:20px;transform:rotate(8deg);background:#fff}
+.gestes{display:flex;gap:10px;padding:14px 12px calc(16px + env(safe-area-inset-bottom))}
+.gestes button{flex:1;min-height:58px;border:0;border-radius:29px;font-size:17px;font-weight:700;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px}
+.gestes .aimer{background:var(--n);color:#fff}
+.vide{margin:auto;padding:24px;text-align:center;font-size:24px;line-height:1.25;font-weight:800;display:grid;gap:18px;justify-items:center}
+.vide p{font-size:16px;font-weight:600}
+.fil{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.fil>section{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:90px 26px 110px;position:relative}
+.fil h2{font-size:33px;line-height:1.15;font-weight:800;text-wrap:balance}
+.fil .chute{font-size:26px;line-height:1.25;font-weight:700}
+.fil .voir{align-self:flex-start;min-height:56px;padding:0 26px;border:0;border-radius:28px;font-size:18px;font-weight:700;background:var(--n);color:#fff}
+.fil .aime{position:absolute;right:20px;bottom:calc(28px + env(safe-area-inset-bottom));width:64px;height:64px;border:0;border-radius:50%;background:#fff;color:var(--n);display:grid;place-items:center}
+.fil .aime svg{width:30px;height:30px}
+.fil .suite{position:absolute;left:26px;bottom:calc(48px + env(safe-area-inset-bottom));font-size:15px;font-weight:600}
+.fil .f0{background:var(--j)}.fil .f1{background:#fff}.fil .f2{background:var(--n);color:#fff}
+.fil .f0 .aime,.fil .f1 .aime{background:var(--n)}.fil .f2 .voir{background:var(--j);color:var(--n)}
+.dessus{position:absolute;z-index:3;left:0;top:0}
+#msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
 #msg:empty{display:none}
 </style>
 </head>
@@ -79,7 +106,7 @@ const LOGO = '<svg viewBox="144 144 736 736" width="56" height="56" style="flex:
 const coeur = (f, s) => svg(`<svg viewBox="0 0 24 24" width="22" height="22" style="flex:none" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12 2.8 8.7A4.9 4.9 0 0 1 12 6.4A4.9 4.9 0 0 1 21.2 8.7C21.2 12 19 15.5 12 20.5Z" fill="${f}" stroke="${s}" stroke-width="2.2" stroke-linejoin="round"/></svg>`);
 // Rubriques où l'on trie : une idée à la fois, "J'aime" ou "Je passe mon tour"
 const TRI = { svs: 'Le saviez-vous ?', blague: 'La blague du jour', carnet: 'Carnet de découvertes' };
-const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], aimes: new Map(), passes: new Set(), pret: {} };
+const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], bl: [], vus: new Set(), dernier: null, maj: null, sel: {}, aimes: new Map(), passes: new Set(), pret: {} };
 const app = document.getElementById('app');
 let tmsg; const dire = m => { document.getElementById('msg').textContent = m; clearTimeout(tmsg); tmsg = setTimeout(() => document.getElementById('msg').textContent = '', 5000); };
 const jour = s => { const [a, m, j] = String(s).split('-').map(Number); return new Date(a, m - 1, j); };
@@ -88,17 +115,31 @@ const https = u => typeof u === 'string' && u.startsWith('https://');
 const blob = u => https(u) || /^photos\/[\w.-]+$/.test(u || '') ? u : null;
 
 const items = () => S.ed && Array.isArray(S.ed.items) ? S.ed.items.filter(x => x && x.id && x.titre) : [];
-const pile = k => (k === 'carnet' ? S.voy : items().filter(x => x.k === k)).filter(x => !S.passes.has(x.id));
-// Idée du jour : change chaque jour, saute ce qui est déjà aimé ou passé
-const choix = k => { const p = pile(k), n = p.filter(x => !S.aimes.has(x.id)); if (!n.length) return p[0] || null; return k === 'carnet' ? n[Math.floor(jour(S.ed ? S.ed.date : auj()) / 864e5) % n.length] : n[0]; };
-const trouve = id => S.voy.find(x => x.id === id) || items().find(x => x.id === id) || (S.aimes.get(id) || {}).item;
+const pile = k => (k === 'carnet' ? S.voy : k === 'blague' ? [...items().filter(x => x.k === k), ...S.bl.filter(x => !S.vus.has(x.id))] : items().filter(x => x.k === k)).filter(x => !S.passes.has(x.id));
+// 5 lieux et 5 blagues par édition : le choix est fait une fois, puis gardé
+const PAR_JOUR = 5;
+function duJour(k) {
+  if (!S.ed) return [];
+  if (S.sel.date !== S.ed.date) S.sel = { date: S.ed.date };
+  const src = k === 'carnet' ? S.voy : pile('blague');
+  if (!S.sel[k] && src.length) {
+    const n = Math.round(jour(S.ed.date) / 864e5), p = src.filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id)), d = k === 'carnet' && p.length ? n * PAR_JOUR % p.length : 0;
+    S.sel[k] = [...p.slice(d), ...p.slice(0, d)].slice(0, PAR_JOUR).map(x => x.id);
+    try { garde(); } catch (e) {}
+  }
+  return (S.sel[k] || []).map(trouve).filter(Boolean);
+}
+const aTrier = () => duJour('carnet').filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id));
+const choix = k => { if (k === 'carnet') return aTrier()[0] || null; if (k === 'blague') { const l = duJour(k); return l.find(x => !S.vus.has(x.id)) || l[0] || null; } const p = pile(k); return p.find(x => !S.aimes.has(x.id)) || p[0] || null; };
+const trouve = id => S.voy.find(x => x.id === id) || S.bl.find(x => x.id === id) || items().find(x => x.id === id) || (S.aimes.get(id) || {}).item;
 const nom = x => TRI[x.k] || x.rub || '';
 const ordre = () => { const n = items().filter(x => !TRI[x.k]); const p = k => n.find(x => x.k === k); const tete = [p('hl'), p('date')].filter(Boolean); return { tete, reste: n.filter(x => !tete.includes(x)) }; };
 const suite = () => { const { tete, reste } = ordre(); return [...tete, choix('svs'), choix('blague'), ...reste, choix('carnet')].filter(Boolean); };
 
 const haut = () => window.scrollTo(0, 0);
-const ouvre = (x, de) => { S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
-const vers = v => { S.vue = v; rendre(); haut(); };
+const PLEIN = { carnet: 'swipe', blague: 'blagues' };
+const ouvre = (x, de) => { if (!de && PLEIN[x.k]) return vers(PLEIN[x.k]); S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
+const vers = v => { S.vue = v; S.maj = null; if (v !== 'swipe') S.dernier = null; rendre(); haut(); };
 const image = x => { const u = blob(x.photo); if (!u) return null; const i = $('img'); i.src = u; i.alt = 'Photo : ' + x.titre; i.loading = 'lazy'; i.onerror = () => i.replaceWith($('div', 'pays', x.court || '')); return i; };
 
 function tuile(x, l, gros) {
@@ -123,7 +164,8 @@ function accueil() {
     else { const a = i % 4 === 0; g.append(tuile(reste[i], a ? 1 : 2), tuile(reste[i + 1], a ? 2 : 1)); }
   }
   if (v && !v.photo) cherche(v);
-  if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', TRI.carnet), $('span', 'h', v.titre))));
+  if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
+  else if (S.voy.length) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
   out.push(g, $('p', 'fin', 'C’est tout pour aujourd’hui.', $('br'), 'À demain matin !'));
   return out;
 }
@@ -143,8 +185,8 @@ function article() {
   const j = btn(ok ? 'oui' : '', () => aime(x), coeur(ok ? '#111' : 'none', '#111'), tri ? 'J’aime' : ok ? 'Gardé' : 'Garder'); j.setAttribute('aria-pressed', ok);
   c.append($('div', 'act', tri ? btn('', () => passe(x), 'Je passe mon tour') : null, j));
   const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[(i + 1) % l.length];
-  return [btn('retour', () => vers(S.de), S.de === 'fav' ? 'Retour aux coups de cœur' : 'Retour à l’édition'), c,
-    n && S.de !== 'fav' ? btn('suiv', () => ouvre(n), $('span', 'l', 'Rubrique suivante'), nom(n)) : null];
+  return [btn('retour', () => vers(S.de), S.de === 'swipe' ? 'Retour aux cartes' : S.de === 'fav' ? 'Retour aux coups de cœur' : 'Retour à l’édition'), c,
+    n && S.de === 'home' ? btn('suiv', () => ouvre(n), $('span', 'l', 'Rubrique suivante'), nom(n)) : null];
 }
 
 function favoris() {
@@ -157,14 +199,73 @@ function favoris() {
     g('Blagues à replacer', x => x.k === 'blague', 'Aucune blague pour l’instant.'),
     g('Articles gardés', x => !TRI[x.k], 'Aucun article pour l’instant.')))];
 }
-function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : accueil()).filter(Boolean)); }
+// Carnet : une pile de cartes, à droite "J'aime", à gauche "Je passe mon tour"
+function swipe() {
+  const total = duJour('carnet').length; let l = aTrier(), libre = true; const compte = $('b', 'compte');
+  const paquet = $('div', 'paquet'), gestes = $('div', 'gestes'), annule = btn('retour clair', retour, 'Annuler');
+  const carte = x => {
+    const im = $('div', 'im', image(x) || x.court || ''), c = $('div', 'dest', $('span', 'tampon g', 'J’aime !'), $('span', 'tampon d', 'Je passe'), im,
+      $('div', 'bas', $('h2', '', x.titre), $('p', '', (x.texte || [])[0] || ''), x.credit ? $('small', '', 'Photo : ' + x.credit) : null));
+    c.dataset.id = x.id; return c;
+  };
+  function dessine() {
+    annule.style.visibility = S.dernier ? 'visible' : 'hidden';
+    compte.textContent = l.length ? `${total - l.length + 1} sur ${total}` : '';
+    gestes.style.display = l.length ? '' : 'none';
+    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('fav'), 'Voir mes coups de cœur'))); return; }
+    paquet.replaceChildren(...l.slice(0, 2).reverse().map(carte));
+    l.slice(0, 4).forEach(x => x.photo || cherche(x));
+    glisse(paquet.lastChild, l[0]);
+  }
+  function part(x, c, oui) {
+    if (!libre) return; libre = false;
+    const doux = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (doux) { c.style.transition = 'transform .28s ease-in'; c.style.transform = `translate(${oui ? 130 : -130}%, 0) rotate(${oui ? 18 : -18}deg)`; c.querySelector(oui ? '.g' : '.d').style.opacity = 1; }
+    setTimeout(() => {
+      if (oui) S.aimes.set(x.id, { id: x.id, le: Date.now(), item: JSON.parse(JSON.stringify(x)) }); else S.passes.add(x.id);
+      try { garde(); S.dernier = x; l.shift(); } catch (e) { S.aimes.delete(x.id); S.passes.delete(x.id); rate(); }
+      libre = true; dessine();
+    }, doux ? 260 : 0);
+  }
+  function retour() { const x = S.dernier; if (!x || !libre) return; S.aimes.delete(x.id); S.passes.delete(x.id); S.dernier = null; try { garde(); } catch (e) {} l = [x, ...l.filter(y => y.id !== x.id)]; dessine(); }
+  function glisse(c, x) {
+    let x0 = null, y0, dx = 0, dy = 0, t0;
+    c.onpointerdown = e => { if (!libre || x0 !== null) return; x0 = e.clientX; y0 = e.clientY; dx = dy = 0; t0 = Date.now(); c.setPointerCapture(e.pointerId); c.style.transition = 'none'; };
+    c.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; dy = e.clientY - y0; c.style.transform = `translate(${dx}px, ${dy * .25}px) rotate(${dx / 18}deg)`; c.querySelector('.g').style.opacity = Math.max(0, Math.min(1, dx / 90)); c.querySelector('.d').style.opacity = Math.max(0, Math.min(1, -dx / 90)); };
+    const fin = annuler => { if (x0 === null) return; x0 = null; const vite = Math.abs(dx) > 40 && Math.abs(dx) / (Date.now() - t0) > .5;
+      if (!annuler && (Math.abs(dx) > 100 || vite)) return part(x, c, dx > 0);
+      if (!annuler && Math.hypot(dx, dy) < 8) return ouvre(x, 'swipe');
+      c.style.transition = 'transform .2s'; c.style.transform = ''; c.querySelectorAll('.tampon').forEach(t => t.style.opacity = 0); };
+    c.onpointerup = () => fin(false); c.onpointercancel = () => fin(true);
+  }
+  const bouton = oui => () => l[0] && part(l[0], paquet.lastChild, oui);
+  gestes.append(btn('', bouton(false), 'Je passe'), btn('aimer', bouton(true), coeur('#F9D74F', '#F9D74F'), 'J’aime'));
+  // Une photo vient d'arriver : on la pose sans toucher au geste en cours
+  S.maj = id => { const n = S.voy.find(v => v.id === id); l = l.map(x => x.id === id ? n : x); const c = [...paquet.children].find(e => e.dataset.id === id); if (c && !c.querySelector('img')) { const i = image(n); if (i) c.querySelector('.im').replaceChildren(i); c.querySelector('.bas').append($('small', '', 'Photo : ' + n.credit)); } };
+  dessine();
+  return [$('div', 'plein', $('div', 'barre', btn('retour', () => vers('home'), 'Retour'), compte, annule), paquet, gestes)];
+}
+
+// Blagues : une par écran, on fait défiler vers le haut
+function blagues() {
+  const l = duJour('blague'), fil = $('div', 'fil'); fil.tabIndex = 0;
+  l.forEach((x, i) => {
+    const s = $('section', 'f' + i % 3), aim = btn('aime', () => { aime(x, true); peint(); }), fond = i % 3 === 2 ? '#111' : '#F9D74F';
+    const peint = () => { const ok = S.aimes.has(x.id); aim.replaceChildren(coeur(ok ? fond : 'none', fond)); aim.setAttribute('aria-pressed', ok); aim.setAttribute('aria-label', 'J’aime cette blague'); };
+    const voir = btn('voir', () => { voir.replaceWith($('p', 'chute', x.texte[0])); S.vus.add(x.id); try { garde(); } catch (e) {} }, 'La chute !');
+    peint(); s.append($('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
+  });
+  fil.append($('section', 'f' + l.length % 3, $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), btn('voir', () => vers('fav'), 'Mes blagues préférées')));
+  return [$('div', 'plein', $('div', 'barre dessus', btn('retour clair', () => vers('home'), 'Retour')), fil)];
+}
+function rendre() { app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : accueil()).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
-async function aime(x) {
+async function aime(x, sans) {
   const ok = S.aimes.has(x.id), avant = S.aimes.get(x.id);
   const v = { id: x.id, le: Date.now(), item: JSON.parse(JSON.stringify(x)) };
   if (ok) S.aimes.delete(x.id); else S.aimes.set(x.id, v);
-  rendre();
+  if (!sans) rendre();
   try { garde(); } catch (e) { if (ok) S.aimes.set(x.id, avant); else S.aimes.delete(x.id); rendre(); rate(); }
 }
 async function passe(x) {
@@ -174,8 +275,8 @@ async function passe(x) {
   catch (e) { S.passes.delete(x.id); if (av) S.aimes.set(x.id, av); rendre(); rate(); }
 }
 // Tes choix restent sur ton téléphone
-const garde = () => localStorage.setItem('rubrikhub', JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes] }));
-try { const m = JSON.parse(localStorage.getItem('rubrikhub') || '{}'); S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); } catch (e) {}
+const garde = () => localStorage.setItem('rubrikhub', JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes], vus: [...S.vus].slice(-600), sel: S.sel }));
+try { const m = JSON.parse(localStorage.getItem('rubrikhub') || '{}'); S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); S.vus = new Set(m.vus || []); S.sel = m.sel || {}; } catch (e) {}
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 // Photo libre cherchée sur Wikimedia Commons quand une destination n'en a pas
@@ -191,7 +292,7 @@ async function cherche(x) {
     const m = l[0].extmetadata || {}, txt = k => new DOMParser().parseFromString((m[k] || {}).value || '', 'text/html').body.textContent.trim().slice(0, 60);
     photos[x.id] = { photo: l[0].thumburl, credit: [txt('Artist'), txt('LicenseShortName'), 'Wikimedia Commons'].filter(Boolean).join(', ') };
     try { localStorage.setItem('rubrikhub-photos', JSON.stringify(photos)); } catch (e) {}
-    S.voy = S.voy.map(v => v.photo ? v : { ...v, ...photos[v.id] }); rendre();
+    S.voy = S.voy.map(v => v.photo ? v : { ...v, ...photos[v.id] }); if (S.vue === 'swipe') { if (S.maj) S.maj(x.id); } else if (S.vue !== 'blagues') rendre();
   } catch (e) {}
 }
 
@@ -200,10 +301,10 @@ let vu = 0;
 async function charge() {
   vu = Date.now();
   try {
-    const [e, v] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json')]);
-    const neuf = !S.ed || S.ed.date !== e.date; S.ed = e;
+    const [e, v, b] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json'), lire('blagues.json').catch(() => [])]);
+    S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
     S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
-    if (neuf || S.vue === 'home') rendre();
+    if (S.vue === 'home') rendre();
   } catch (e) { if (!S.ed) { const n = app.querySelector('.note'); if (n) n.textContent = 'L’édition n’a pas pu être chargée. Vérifie ta connexion, puis rouvre l’appli.'; } }
 }
 rendre(); charge();

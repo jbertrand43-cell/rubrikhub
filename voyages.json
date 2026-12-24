@@ -102,5 +102,330 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-giethoorn",
+  "k": "carnet",
+  "titre": "Giethoorn, aux Pays-Bas",
+  "court": "Pays-Bas",
+  "cherche": "Giethoorn canal",
+  "texte": [
+   "Un village presque sans routes, où l’on circule en barque entre des chaumières et des petits ponts.",
+   "À faire aussi : louer une barque électrique et flâner sur les canaux."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-bruges",
+  "k": "carnet",
+  "titre": "Bruges, en Belgique",
+  "court": "Belgique",
+  "cherche": "Bruges canal Rozenhoedkaai",
+  "texte": [
+   "Des canaux, des pignons en escalier et des places médiévales dans un centre que l’on traverse à pied.",
+   "À faire aussi : monter au beffroi et goûter une gaufre."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-cinque-terre",
+  "k": "carnet",
+  "titre": "Les Cinque Terre, en Italie",
+  "court": "Italie",
+  "cherche": "Manarola Cinque Terre",
+  "texte": [
+   "Cinq villages colorés accrochés aux falaises de Ligurie, reliés par le train et des sentiers.",
+   "À faire aussi : marcher d’un village à l’autre au-dessus de la mer."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-dubrovnik",
+  "k": "carnet",
+  "titre": "Dubrovnik, en Croatie",
+  "court": "Croatie",
+  "cherche": "Dubrovnik old town walls",
+  "texte": [
+   "Une vieille ville de pierre claire entourée de remparts, posée au bord de l’Adriatique.",
+   "À faire aussi : faire le tour des remparts tôt le matin."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-kotor",
+  "k": "carnet",
+  "titre": "Les bouches de Kotor, au Monténégro",
+  "court": "Monténégro",
+  "cherche": "Bay of Kotor",
+  "texte": [
+   "Une baie étroite entourée de hautes montagnes, avec une cité médiévale au fond.",
+   "À faire aussi : grimper à la forteresse pour voir toute la baie."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-edimbourg",
+  "k": "carnet",
+  "titre": "Édimbourg, en Écosse",
+  "court": "Écosse",
+  "cherche": "Edinburgh Castle skyline",
+  "texte": [
+   "Un château perché sur un rocher volcanique, des ruelles sombres et des pubs chaleureux.",
+   "À faire aussi : monter à Arthur’s Seat pour la vue."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-skye",
+  "k": "carnet",
+  "titre": "L’île de Skye, en Écosse",
+  "court": "Écosse",
+  "cherche": "Old Man of Storr Skye",
+  "texte": [
+   "Des falaises, des pitons rocheux et une lumière qui change sans arrêt.",
+   "À faire aussi : la marche jusqu’à l’Old Man of Storr."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-chaussee-geants",
+  "k": "carnet",
+  "titre": "La Chaussée des Géants, en Irlande du Nord",
+  "court": "Irlande Nord",
+  "cherche": "Giant's Causeway columns",
+  "texte": [
+   "Environ 40 000 colonnes de basalte, nées d’un ancien épisode volcanique, qui descendent dans la mer.",
+   "À faire aussi : longer la côte par le sentier des falaises."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-tallinn",
+  "k": "carnet",
+  "titre": "Tallinn, en Estonie",
+  "court": "Estonie",
+  "cherche": "Tallinn old town view",
+  "texte": [
+   "Une capitale aux allures de conte, avec ses tours pointues et ses murailles médiévales.",
+   "À faire aussi : admirer les toits depuis les belvédères de Toompea."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-gdansk",
+  "k": "carnet",
+  "titre": "Gdańsk, en Pologne",
+  "court": "Pologne",
+  "cherche": "Gdansk Motlawa waterfront",
+  "texte": [
+   "De hautes façades colorées au bord de l’eau, dans un ancien grand port de la Baltique.",
+   "À faire aussi : une balade le long de la Motława au coucher du soleil."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-cesky-krumlov",
+  "k": "carnet",
+  "titre": "Český Krumlov, en Tchéquie",
+  "court": "Tchéquie",
+  "cherche": "Cesky Krumlov castle view",
+  "texte": [
+   "Un village médiéval lové dans une boucle de la Vltava, dominé par son château.",
+   "À faire aussi : descendre la rivière en canoë l’été."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-rothenburg",
+  "k": "carnet",
+  "titre": "Rothenburg, en Allemagne",
+  "court": "Allemagne",
+  "cherche": "Rothenburg ob der Tauber Plonlein",
+  "texte": [
+   "Des maisons à colombages et des remparts si bien gardés qu’on se croirait dans un décor.",
+   "À faire aussi : suivre le veilleur de nuit pour une visite du soir."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-alberobello",
+  "k": "carnet",
+  "titre": "Alberobello, en Italie",
+  "court": "Italie",
+  "cherche": "Alberobello trulli",
+  "texte": [
+   "Un village des Pouilles connu pour ses trulli, des maisons blanches au toit de pierre conique.",
+   "À faire aussi : dormir une nuit dans un trullo."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-ronda",
+  "k": "carnet",
+  "titre": "Ronda, en Espagne",
+  "court": "Espagne",
+  "cherche": "Ronda Puente Nuevo",
+  "texte": [
+   "Une ville andalouse coupée en deux par une gorge profonde, que franchit un pont spectaculaire.",
+   "À faire aussi : descendre au fond de la gorge pour voir le pont d’en bas."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-seville",
+  "k": "carnet",
+  "titre": "Séville, en Espagne",
+  "court": "Espagne",
+  "cherche": "Plaza de Espana Seville",
+  "texte": [
+   "Des orangers, des patios, du flamenco et la grande Plaza de España décorée de céramiques.",
+   "À faire aussi : visiter l’Alcázar et ses jardins."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-porto",
+  "k": "carnet",
+  "titre": "Porto, au Portugal",
+  "court": "Portugal",
+  "cherche": "Porto Ribeira Dom Luis bridge",
+  "texte": [
+   "Des façades couvertes d’azulejos qui descendent jusqu’au Douro et au grand pont métallique.",
+   "À faire aussi : traverser le pont Dom-Luís à pied au coucher du soleil."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-madere",
+  "k": "carnet",
+  "titre": "Madère, au Portugal",
+  "court": "Portugal",
+  "cherche": "Madeira Pico do Arieiro",
+  "texte": [
+   "Une île verte et escarpée en plein Atlantique, au climat doux toute l’année.",
+   "À faire aussi : marcher le long des levadas, ses anciens canaux d’irrigation."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-santorin",
+  "k": "carnet",
+  "titre": "Santorin, en Grèce",
+  "court": "Grèce",
+  "cherche": "Oia Santorini",
+  "texte": [
+   "Des villages blancs posés au bord d’une immense caldeira volcanique.",
+   "À faire aussi : venir hors saison, l’été étant très fréquenté."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-bergen",
+  "k": "carnet",
+  "titre": "Bergen, en Norvège",
+  "court": "Norvège",
+  "cherche": "Bryggen Bergen",
+  "texte": [
+   "Un port aux maisons de bois colorées, point de départ vers les fjords.",
+   "À faire aussi : prendre le funiculaire Fløibanen."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-jokulsarlon",
+  "k": "carnet",
+  "titre": "La lagune de Jökulsárlón, en Islande",
+  "court": "Islande",
+  "cherche": "Jokulsarlon glacier lagoon",
+  "texte": [
+   "Des icebergs bleutés dérivent d’un glacier vers l’océan.",
+   "À faire aussi : voir les blocs de glace échoués sur le sable noir voisin."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-plitvice",
+  "k": "carnet",
+  "titre": "Les lacs de Plitvice, en Croatie",
+  "court": "Croatie",
+  "cherche": "Plitvice Lakes waterfalls",
+  "texte": [
+   "Seize lacs turquoise reliés par des cascades, que l’on longe sur des passerelles en bois.",
+   "À faire aussi : arriver dès l’ouverture pour éviter la foule."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-lauterbrunnen",
+  "k": "carnet",
+  "titre": "Lauterbrunnen, en Suisse",
+  "court": "Suisse",
+  "cherche": "Lauterbrunnen valley Staubbach",
+  "texte": [
+   "Une vallée encaissée où les cascades tombent directement des falaises.",
+   "À faire aussi : visiter les chutes du Trümmelbach, à l’intérieur de la montagne."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-kyoto",
+  "k": "carnet",
+  "titre": "Kyoto, au Japon",
+  "court": "Japon",
+  "cherche": "Fushimi Inari torii",
+  "texte": [
+   "Des temples, des jardins et des milliers de portiques rouges qui grimpent dans la forêt.",
+   "À faire aussi : parcourir Fushimi Inari tôt le matin."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-cappadoce",
+  "k": "carnet",
+  "titre": "La Cappadoce, en Turquie",
+  "court": "Turquie",
+  "cherche": "Cappadocia hot air balloons",
+  "texte": [
+   "Des cheminées de fées, des églises creusées dans la roche et des montgolfières à l’aube.",
+   "À faire aussi : visiter une ancienne cité souterraine."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-petra",
+  "k": "carnet",
+  "titre": "Pétra, en Jordanie",
+  "court": "Jordanie",
+  "cherche": "Petra Treasury",
+  "texte": [
+   "Une cité antique taillée dans une roche rose, au bout d’un long défilé étroit.",
+   "À faire aussi : monter jusqu’au Monastère."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
