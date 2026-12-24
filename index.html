@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="13">
+<meta name="version" content="14">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -188,15 +188,16 @@ const suite = () => { const { tete, reste } = ordre(); return [...tete, choix('s
 
 const apres = k => { const l = suite(), i = l.findIndex(x => x.k === k); return i >= 0 ? l[i + 1] || null : null; };
 // Lecture : une édition est cochée quand toutes ses rubriques ont été ouvertes (1 = lue, sinon la liste des rubriques ouvertes)
-const rubriques = () => { const { tete, reste } = ordre(); return [...tete.map(x => x.k), ...['svs', 'blague'].filter(k => k === 'blague' ? duJour(k).length : pile(k).length), ...reste.map(x => x.k), ...(duJour('carnet').length ? ['carnet'] : [])]; };
+const rubriques = () => { const { tete, reste } = ordre(); return [...tete.map(x => x.k), ...['svs', 'blague'].filter(k => k === 'blague' ? duJour(k).length : pile(k).length), ...reste.map(x => x.k)]; }; // le carnet est un bonus : il ne bloque pas la validation
 const ouverte = k => { const l = S.ed && S.lus[S.ed.date]; return l === 1 || Array.isArray(l) && l.includes(k); };
 const manque = () => rubriques().filter(k => !ouverte(k));
 function marque(k) {
   if (!S.ed || ouverte(k)) return;
   S.lus[S.ed.date] = [...(S.lus[S.ed.date] || []), k];
-  if (S.voy.length && !manque().length) { S.lus[S.ed.date] = 1; }
   try { garde(); } catch (e) {}
+  valide();
 }
+function valide() { if (S.ed && S.lus[S.ed.date] !== 1 && rubriques().length && !manque().length) { S.lus[S.ed.date] = 1; try { garde(); } catch (e) {} } }
 const premier = k => suite().find(x => x.k === k);
 const haut = () => window.scrollTo(0, 0);
 const PLEIN = { carnet: 'swipe', blague: 'blagues' };
@@ -460,7 +461,7 @@ function notif() {
   return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
 }
 const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: location.origin + location.pathname }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
-function rendre() { app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : accueil()).concat(['home', 'cal', 'fav'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
+function rendre() { valide(); app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : accueil()).concat(['home', 'cal', 'fav'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton iPhone et réessaie.');
 async function aime(x, sans) {
