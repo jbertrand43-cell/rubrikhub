@@ -427,5 +427,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-rocamadour",
+  "k": "carnet",
+  "titre": "Rocamadour, en France",
+  "court": "France",
+  "cherche": "Rocamadour village cliff",
+  "texte": [
+   "Un village du Lot accroché à la falaise, avec ses sanctuaires perchés au-dessus d’un canyon.",
+   "À faire aussi : descendre dans le gouffre de Padirac, tout près."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-sighisoara",
+  "k": "carnet",
+  "titre": "Sighișoara, en Roumanie",
+  "court": "Roumanie",
+  "cherche": "Sighisoara Clock Tower",
+  "texte": [
+   "Une citadelle médiévale encore habitée, avec ses maisons colorées et sa tour de l’Horloge.",
+   "À faire aussi : grimper l’escalier couvert jusqu’à l’église de la colline."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-la-valette",
+  "k": "carnet",
+  "titre": "La Valette, à Malte",
+  "court": "Malte",
+  "cherche": "Valletta skyline Malta",
+  "texte": [
+   "Une petite capitale fortifiée en pierre dorée, posée entre deux ports naturels.",
+   "À faire aussi : traverser le Grand Port en bateau vers les Trois Cités."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-gasadalur",
+  "k": "carnet",
+  "titre": "Gásadalur, aux îles Féroé",
+  "court": "Îles Féroé",
+  "cherche": "Gasadalur Mulafossur waterfall",
+  "texte": [
+   "Un minuscule village face à l’Atlantique, où la cascade Múlafossur se jette dans la mer.",
+   "À faire aussi : prendre le bateau vers les macareux de Mykines, en été."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-uyuni",
+  "k": "carnet",
+  "titre": "Le salar d’Uyuni, en Bolivie",
+  "court": "Bolivie",
+  "cherche": "Salar de Uyuni reflection",
+  "texte": [
+   "Le plus grand désert de sel du monde. Après la pluie, il devient un immense miroir.",
+   "À faire aussi : voir les cactus géants de l’île Incahuasi."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
