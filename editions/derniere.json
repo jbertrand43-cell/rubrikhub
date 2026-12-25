@@ -1,210 +1,234 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "items": [
   {
-   "id": "2026-12-24-hl",
+   "id": "2026-12-25-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "Neige !",
-   "titre": "La neige est de retour au Mézenc",
+   "court": "Tout brille",
+   "titre": "Près de Bains, un hameau s’illumine entre voisins",
    "texte": [
-    "Elle est tombée samedi 19 décembre sur le massif, après de simples saupoudrages les semaines d’avant.",
-    "De quoi ravir les vacanciers, déjà arrivés du côté des Estables."
+    "À Lesbineyres, une cinquantaine d’habitants, chacun décore sa maison et ses abords. Résultat : des centaines de guirlandes.",
+    "Ça s’allume chaque soir vers 17h30, et tu peux aller voir jusqu’au 3 janvier inclus."
    ],
    "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/la-neige-sinvite-au-mezenc-pour-le-plus-grand-plaisir-des-vacanciers"
+   "url": "https://www.zoomdici.fr/actualite/dans-ce-hameau-de-50-ames-la-magie-de-noel-se-partage-entre-voisins"
   },
   {
-   "id": "2026-12-24-date",
+   "id": "2026-12-25-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1979",
-   "titre": "24 décembre 1979 : Ariane décolle",
+   "court": "1914",
+   "titre": "25 décembre 1914 : la trêve de Noël",
    "texte": [
-    "La toute première fusée Ariane s’élance de Kourou, en Guyane, à 14h14 heure locale.",
-    "Un premier essai avait échoué le 15 décembre. L’Europe gagne ce jour-là son propre accès à l’espace."
-   ],
-   "src": "Cité de l’espace",
-   "url": "https://www.cite-espace.com/actualites-spatiales/ariane-celebre-40-annees-dindependance-europeenne/"
-  },
-  {
-   "id": "2026-12-24-svs1",
-   "k": "svs",
-   "rub": "Le saviez-vous ?",
-   "court": "Au carré",
-   "titre": "Le wombat fait des crottes en forme de cube",
-   "texte": [
-    "Ce marsupial australien est le seul animal connu à le faire.",
-    "Le secret est dans son intestin : certaines zones sont souples, d’autres rigides. Il peut en produire jusqu’à 100 par jour."
-   ],
-   "src": "Smithsonian Magazine (en anglais)",
-   "url": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
-  },
-  {
-   "id": "2026-12-24-svs2",
-   "k": "svs",
-   "rub": "Le saviez-vous ?",
-   "court": "3 cœurs",
-   "titre": "La pieuvre a trois cœurs et le sang bleu",
-   "texte": [
-    "Deux cœurs alimentent les branchies, le troisième s’occupe du reste du corps.",
-    "La couleur bleue vient du cuivre, qui remplace le fer de notre sang."
+    "En pleine Première Guerre mondiale, des soldats ennemis cessent le feu sur le front de l’Ouest.",
+    "Ils chantent, échangent des cigares et du rhum. Quelques parties de ballon sont même racontées dans leurs lettres."
    ],
    "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Pieuvre"
+   "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_No%C3%ABl"
   },
   {
-   "id": "2026-12-24-svs3",
+   "id": "2026-12-25-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "243 jours",
-   "titre": "Sur Vénus, un tour sur soi-même dure plus qu’une année",
+   "court": "Œil bleu",
+   "titre": "Les yeux du renne changent de couleur en hiver",
    "texte": [
-    "La planète met environ 243 jours terrestres à tourner sur elle-même, mais seulement 225 à faire le tour du Soleil."
+    "Marron doré l’été, ils deviennent bleu profond l’hiver, quand la lumière se fait rare près du pôle.",
+    "Autre surprise : les femelles portent aussi des bois."
    ],
    "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(plan%C3%A8te)"
+   "url": "https://fr.wikipedia.org/wiki/Renne"
   },
   {
-   "id": "2026-12-24-blague1",
+   "id": "2026-12-25-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "22 km",
+   "titre": "Le plus haut volcan de Mars écrase l’Everest",
+   "texte": [
+    "Olympus Mons domine ses plaines d’environ 22 kilomètres, pour 648 kilomètres de large.",
+    "Sa pente moyenne n’est pourtant que de 5 degrés : une très, très longue balade."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Olympus_Mons"
+  },
+  {
+   "id": "2026-12-25-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Bye la mort",
+   "titre": "Une méduse sait retomber en enfance",
+   "texte": [
+    "Blessée ou affamée, Turritopsis dohrnii, 1 cm environ, peut redevenir un polype, son stade de jeunesse, puis recommencer.",
+    "Immortelle en théorie seulement : la plupart finissent mangées ou malades."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii"
+  },
+  {
+   "id": "2026-12-25-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Plouf !",
-   "titre": "Pourquoi les plongeurs plongent-ils toujours en arrière ?",
+   "court": "En retard",
+   "titre": "Que dit un sapin de Noël qui arrive en retard au réveillon ?",
    "texte": [
-    "Parce que sinon, ils tombent dans le bateau."
+    "« Je vais encore me faire enguirlander ! »"
    ],
-   "src": null,
-   "url": null,
    "dessin": [
-    "1f93f",
-    "1f6a4"
+    "1f384",
+    "23f0"
+   ],
+   "surprise": "1f38a"
+  },
+  {
+   "id": "2026-12-25-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Il fait froid",
+   "titre": "Que dit un bonhomme de neige à un autre bonhomme de neige ?",
+   "texte": [
+    "« Tu ne trouves pas que ça sent la carotte ? »"
+   ],
+   "dessin": [
+    "26c4",
+    "2603-fe0f"
+   ],
+   "surprise": "1f955"
+  },
+  {
+   "id": "2026-12-25-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Coin-coin",
+   "titre": "Pourquoi les canards sont-ils toujours à l’heure ?",
+   "texte": [
+    "Parce qu’ils sont dans l’étang."
+   ],
+   "dessin": [
+    "1f986",
+    "231a"
    ],
    "surprise": "1f4a6"
   },
   {
-   "id": "2026-12-24-blague2",
+   "id": "2026-12-25-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Au trot",
-   "titre": "Que fait une fraise sur un cheval ?",
+   "court": "Même pas soif",
+   "titre": "Quel animal n’a plus jamais soif ?",
    "texte": [
-    "Tagada, tagada, tagada."
+    "Le zébu. Parce que quand zébu, z’ai plus soif !"
    ],
-   "src": null,
-   "url": null,
    "dessin": [
-    "1f353",
-    "1f40e"
+    "1f3dc-fe0f",
+    "1f964"
    ],
-   "surprise": "1f36c"
+   "surprise": "1f402"
   },
   {
-   "id": "2026-12-24-blague3",
+   "id": "2026-12-25-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Coup de jus",
-   "titre": "Quel est le comble pour un électricien ?",
+   "court": "Devinette",
+   "titre": "Qu’est-ce qu’un canif ?",
    "texte": [
-    "Ne pas être au courant."
+    "Un petit fien."
    ],
-   "src": null,
-   "url": null,
    "dessin": [
-    "1f4a1",
-    "1f50c"
+    "1f914",
+    "2753"
    ],
-   "surprise": "26a1"
+   "surprise": "1f436"
   },
   {
-   "id": "2026-12-24-ia",
+   "id": "2026-12-25-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Le prof de poche",
-   "titre": "Le prof de poche",
+   "court": "Merci !",
+   "titre": "Des mercis de Noël qui te ressemblent",
    "texte": [
     "À copier dans ton IA préférée :",
-    "« Explique-moi ce sujet en cinq phrases simples, puis pose-moi trois questions pour vérifier que j’ai compris. »",
-    "Répondre aux questions aide à mieux retenir que relire."
-   ],
-   "src": null,
-   "url": null
+    "« Aide-moi à remercier [prénom] pour [cadeau]. Pose-moi d’abord deux questions sur notre lien, puis écris trois messages courts, simples, sans formule toute faite. »"
+   ]
   },
   {
-   "id": "2026-12-24-bonne",
+   "id": "2026-12-25-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "Baleine",
-   "titre": "Le rorqual boréal revient de loin",
+   "court": "Moins de plomb",
+   "titre": "En Europe, le plomb recule dans notre sang",
    "texte": [
-    "Grâce aux années de protection, les effectifs de cette grande baleine ont triplé dans certaines zones.",
-    "Un nouveau rapport la retire donc de la catégorie « en danger »."
+    "Son taux moyen a baissé d’environ 60 % depuis 2000, selon l’Agence européenne pour l’environnement.",
+    "C’est l’une des 100 bonnes nouvelles écologiques de 2026 réunies par le média Vert."
    ],
-   "src": "Whale and Dolphin Conservation (en anglais)",
-   "url": "https://uk.whales.org/2026/12/22/years-of-protection-help-whale-species-come-back-from-brink/"
+   "src": "Vert",
+   "url": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/"
   },
   {
-   "id": "2026-12-24-tech",
+   "id": "2026-12-25-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "Starship",
-   "titre": "Une fusée entière rattrapée au vol, une première",
+   "court": "Mistral 5",
+   "titre": "Mistral dévoile deux nouvelles IA à télécharger",
    "texte": [
-    "Le 22 décembre, la tour de SpaceX au Texas a rattrapé le vaisseau Starship à son retour de l’espace, au lendemain du premier étage.",
-    "Réutiliser toute la fusée pourrait rendre les lancements bien moins chers."
+    "Le français a présenté le 17 décembre Mistral 5 Nano et Flash, conçus avec Nvidia.",
+    "Ils lisent textes et images. Leur usage est gratuit, sauf pour les hébergeurs et les grandes entreprises."
    ],
-   "src": "SpaceX France",
-   "url": "https://www.spacexfrance.com/spacex-rattrape-vaisseau-starship-premiere-double-capture-historique/"
+   "src": "The Next Web (en anglais)",
+   "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
   },
   {
-   "id": "2026-12-24-agenda",
+   "id": "2026-12-25-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Concert samedi",
-   "titre": "Les Paddiz’s en concert gratuit au Puy",
+   "court": "On chante",
+   "titre": "Les Goguettes parodient tes tubes au Puy",
    "texte": [
-    "Samedi 26 décembre à 18h30, place du Breuil.",
-    "C’est la dernière nocturne de la saison au Village de Noël."
+    "Mercredi 6 janvier 2027 à 20h30, au Théâtre du Puy-en-Velay, dès 10 €.",
+    "Le quatuor fête dix ans de scène avec ses chansons connues aux paroles détournées."
    ],
    "src": "AgendaCulturel",
-   "url": "https://43.agendaculturel.fr/festival/village-de-noel-du-puy-en-velay.html"
+   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/les-goguettes-en-trio-mais-a-quatre.html"
   },
   {
-   "id": "2026-12-24-culture",
-   "k": "culture",
-   "rub": "La découverte culturelle",
-   "court": "Laylow",
-   "titre": "« Intense », le retour de Laylow",
+   "id": "2026-12-25-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Cui-cui",
+   "titre": "Merlin Bird ID reconnaît les oiseaux à leur chant",
    "texte": [
-    "Le rappeur a sorti le 4 décembre un album de 18 titres, son premier en cinq ans."
+    "Lance l’écoute en balade : l’appli propose le nom de l’oiseau. Elle marche aussi avec une photo.",
+    "Gratuite, en français, créée par l’université Cornell. Il faut iOS 18 au minimum."
    ],
-   "src": "Rap2France",
-   "url": "https://www.rap2france.com/sorties-rap-fr/2026/semaine-49"
+   "src": "App Store",
+   "url": "https://apps.apple.com/fr/app/merlin-bird-id-par-cornell-lab/id773457673"
   },
   {
-   "id": "2026-12-24-suivre",
+   "id": "2026-12-25-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Identité",
-   "titre": "Bientôt tes papiers dans une seule appli européenne",
+   "court": "Sans cage",
+   "titre": "L’Europe veut sortir les poules des cages",
    "texte": [
-    "Le 24 décembre 2026 est l’échéance fixée par l’Europe pour proposer un portefeuille d’identité numérique.",
-    "Le but : pouvoir prouver son identité en ligne partout dans l’Union."
+    "La Commission européenne a proposé le 9 décembre d’interdire les cages d’ici douze ans.",
+    "Environ un tiers des pondeuses y vivent encore. Prochaine étape : le vote du Parlement européen et des États, qui peuvent modifier le texte."
    ],
-   "src": "Le Monde Informatique",
-   "url": "https://www.lemondeinformatique.fr/"
+   "src": "Réussir",
+   "url": "https://www.reussir.fr/articles/oeufs-interdiction-des-cages-generalisation-de-lovosexage-et-mesures-miroirs-que-propose"
   },
   {
-   "id": "2026-12-24-radar",
+   "id": "2026-12-25-radar",
    "k": "radar",
-   "rub": "Mon radar : rap français",
-   "court": "VEN1",
-   "titre": "VEN1 décroche son premier disque de platine",
+   "rub": "Mon radar : cinéma",
+   "court": "Carton plein",
+   "titre": "Avengers et Dune remplissent les salles",
    "texte": [
-    "Son premier projet, « Nichen », a été certifié le 21 décembre pour plus de 100 000 ventes."
+    "Du 16 au 22 décembre, « Avengers : Doomsday » a attiré plus de 2,5 millions de spectateurs en France.",
+    "Sorti la même semaine, le troisième « Dune » suit avec environ 1,26 million."
    ],
-   "src": "Rap2France",
-   "url": "https://www.rap2france.com/"
+   "src": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238691.html"
   }
  ]
 }

@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "2026-12-25-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "Tout brille",
+   "titre": "Près de Bains, un hameau s’illumine entre voisins",
+   "texte": [
+    "À Lesbineyres, une cinquantaine d’habitants, chacun décore sa maison et ses abords. Résultat : des centaines de guirlandes.",
+    "Ça s’allume chaque soir vers 17h30, et tu peux aller voir jusqu’au 3 janvier inclus."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/dans-ce-hameau-de-50-ames-la-magie-de-noel-se-partage-entre-voisins"
+  },
+  {
+   "id": "2026-12-25-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1914",
+   "titre": "25 décembre 1914 : la trêve de Noël",
+   "texte": [
+    "En pleine Première Guerre mondiale, des soldats ennemis cessent le feu sur le front de l’Ouest.",
+    "Ils chantent, échangent des cigares et du rhum. Quelques parties de ballon sont même racontées dans leurs lettres."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_No%C3%ABl"
+  },
+  {
+   "id": "2026-12-25-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Œil bleu",
+   "titre": "Les yeux du renne changent de couleur en hiver",
+   "texte": [
+    "Marron doré l’été, ils deviennent bleu profond l’hiver, quand la lumière se fait rare près du pôle.",
+    "Autre surprise : les femelles portent aussi des bois."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Renne"
+  },
+  {
+   "id": "2026-12-25-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "22 km",
+   "titre": "Le plus haut volcan de Mars écrase l’Everest",
+   "texte": [
+    "Olympus Mons domine ses plaines d’environ 22 kilomètres, pour 648 kilomètres de large.",
+    "Sa pente moyenne n’est pourtant que de 5 degrés : une très, très longue balade."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Olympus_Mons"
+  },
+  {
+   "id": "2026-12-25-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Bye la mort",
+   "titre": "Une méduse sait retomber en enfance",
+   "texte": [
+    "Blessée ou affamée, Turritopsis dohrnii, 1 cm environ, peut redevenir un polype, son stade de jeunesse, puis recommencer.",
+    "Immortelle en théorie seulement : la plupart finissent mangées ou malades."
+   ],
+   "src": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii"
+  },
+  {
+   "id": "2026-12-25-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "En retard",
+   "titre": "Que dit un sapin de Noël qui arrive en retard au réveillon ?",
+   "texte": [
+    "« Je vais encore me faire enguirlander ! »"
+   ],
+   "dessin": [
+    "1f384",
+    "23f0"
+   ],
+   "surprise": "1f38a"
+  },
+  {
+   "id": "2026-12-25-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Il fait froid",
+   "titre": "Que dit un bonhomme de neige à un autre bonhomme de neige ?",
+   "texte": [
+    "« Tu ne trouves pas que ça sent la carotte ? »"
+   ],
+   "dessin": [
+    "26c4",
+    "2603-fe0f"
+   ],
+   "surprise": "1f955"
+  },
+  {
+   "id": "2026-12-25-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Coin-coin",
+   "titre": "Pourquoi les canards sont-ils toujours à l’heure ?",
+   "texte": [
+    "Parce qu’ils sont dans l’étang."
+   ],
+   "dessin": [
+    "1f986",
+    "231a"
+   ],
+   "surprise": "1f4a6"
+  },
+  {
+   "id": "2026-12-25-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Même pas soif",
+   "titre": "Quel animal n’a plus jamais soif ?",
+   "texte": [
+    "Le zébu. Parce que quand zébu, z’ai plus soif !"
+   ],
+   "dessin": [
+    "1f3dc-fe0f",
+    "1f964"
+   ],
+   "surprise": "1f402"
+  },
+  {
+   "id": "2026-12-25-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Devinette",
+   "titre": "Qu’est-ce qu’un canif ?",
+   "texte": [
+    "Un petit fien."
+   ],
+   "dessin": [
+    "1f914",
+    "2753"
+   ],
+   "surprise": "1f436"
+  },
+  {
+   "id": "2026-12-25-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Merci !",
+   "titre": "Des mercis de Noël qui te ressemblent",
+   "texte": [
+    "À copier dans ton IA préférée :",
+    "« Aide-moi à remercier [prénom] pour [cadeau]. Pose-moi d’abord deux questions sur notre lien, puis écris trois messages courts, simples, sans formule toute faite. »"
+   ]
+  },
+  {
+   "id": "2026-12-25-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Moins de plomb",
+   "titre": "En Europe, le plomb recule dans notre sang",
+   "texte": [
+    "Son taux moyen a baissé d’environ 60 % depuis 2000, selon l’Agence européenne pour l’environnement.",
+    "C’est l’une des 100 bonnes nouvelles écologiques de 2026 réunies par le média Vert."
+   ],
+   "src": "Vert",
+   "url": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/"
+  },
+  {
+   "id": "2026-12-25-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "Mistral 5",
+   "titre": "Mistral dévoile deux nouvelles IA à télécharger",
+   "texte": [
+    "Le français a présenté le 17 décembre Mistral 5 Nano et Flash, conçus avec Nvidia.",
+    "Ils lisent textes et images. Leur usage est gratuit, sauf pour les hébergeurs et les grandes entreprises."
+   ],
+   "src": "The Next Web (en anglais)",
+   "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+  },
+  {
+   "id": "2026-12-25-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "On chante",
+   "titre": "Les Goguettes parodient tes tubes au Puy",
+   "texte": [
+    "Mercredi 6 janvier 2027 à 20h30, au Théâtre du Puy-en-Velay, dès 10 €.",
+    "Le quatuor fête dix ans de scène avec ses chansons connues aux paroles détournées."
+   ],
+   "src": "AgendaCulturel",
+   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/les-goguettes-en-trio-mais-a-quatre.html"
+  },
+  {
+   "id": "2026-12-25-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Cui-cui",
+   "titre": "Merlin Bird ID reconnaît les oiseaux à leur chant",
+   "texte": [
+    "Lance l’écoute en balade : l’appli propose le nom de l’oiseau. Elle marche aussi avec une photo.",
+    "Gratuite, en français, créée par l’université Cornell. Il faut iOS 18 au minimum."
+   ],
+   "src": "App Store",
+   "url": "https://apps.apple.com/fr/app/merlin-bird-id-par-cornell-lab/id773457673"
+  },
+  {
+   "id": "2026-12-25-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Sans cage",
+   "titre": "L’Europe veut sortir les poules des cages",
+   "texte": [
+    "La Commission européenne a proposé le 9 décembre d’interdire les cages d’ici douze ans.",
+    "Environ un tiers des pondeuses y vivent encore. Prochaine étape : le vote du Parlement européen et des États, qui peuvent modifier le texte."
+   ],
+   "src": "Réussir",
+   "url": "https://www.reussir.fr/articles/oeufs-interdiction-des-cages-generalisation-de-lovosexage-et-mesures-miroirs-que-propose"
+  },
+  {
+   "id": "2026-12-25-radar",
+   "k": "radar",
+   "rub": "Mon radar : cinéma",
+   "court": "Carton plein",
+   "titre": "Avengers et Dune remplissent les salles",
+   "texte": [
+    "Du 16 au 22 décembre, « Avengers : Doomsday » a attiré plus de 2,5 millions de spectateurs en France.",
+    "Sorti la même semaine, le troisième « Dune » suit avec environ 1,26 million."
+   ],
+   "src": "AlloCiné",
+   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238691.html"
+  }
+ ]
+}
