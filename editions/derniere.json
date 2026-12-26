@@ -15,6 +15,19 @@
    "url": "https://www.zoomdici.fr/actualite/protection-de-lenfance-et-un-4e-d-dor-pour-le-departement"
   },
   {
+   "id": "2026-12-26-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1898",
+   "titre": "26 décembre 1898 : les Curie annoncent le radium",
+   "texte": [
+    "Pierre et Marie Curie révèlent un nouvel élément très radioactif, tiré d’un minerai appelé pechblende.",
+    "Quelques mois plus tôt, ils avaient déjà découvert le polonium, nommé en hommage à la Pologne, pays natal de Marie."
+   ],
+   "src": "Hérodote",
+   "url": "https://www.herodote.net/almanach-ID-2435.php"
+  },
+  {
    "id": "2026-12-26-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
@@ -153,6 +166,19 @@
    "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
   },
   {
+   "id": "2026-12-26-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "ChatGPT voit",
+   "titre": "ChatGPT peut maintenant voir et parler en même temps",
+   "texte": [
+    "Montre-lui un objet ou un menu avec ta caméra : il commente en direct. OpenAI l’a annoncé le 18 décembre.",
+    "La vidéo est réservée aux offres payantes, sur mobile. Il peut encore se tromper, surtout sur les petits textes."
+   ],
+   "src": "Blog du modérateur",
+   "url": "https://www.blogdumoderateur.com/chatgpt-peut-ecouter-voir-repondre-meme-temps-gpt-live-1-2/"
+  },
+  {
    "id": "2026-12-26-agenda",
    "k": "agenda",
    "rub": "L’agenda",
@@ -203,6 +229,19 @@
    ],
    "src": "Infoconcert",
    "url": "https://www.infoconcert.com/actualites/arenes-theatres-antiques-lieux-patrimoniaux-amphitheatres-plein-air-lete-les-concerts-se-vivent-sous-les-etoiles-decouvrez-notre-selection-2027-23373"
+  },
+  {
+   "id": "2026-12-26-cold",
+   "k": "cold",
+   "rub": "Cold case",
+   "court": "Navire vide",
+   "titre": "Mary Celeste : où sont passés les dix passagers ?",
+   "texte": [
+    "Le 4 décembre 1872, un navire est retrouvé à la dérive au large des Açores. Il flotte encore bien, les cabines sont intactes, mais il n’y a plus personne. La chaloupe a disparu.",
+    "La piste jugée la plus crédible : des vapeurs échappées de la cargaison d’alcool auraient fait craindre une explosion, et tout le monde aurait quitté le bord. Une expérience menée en 2006 l’a rendue plausible. Personne n’a jamais été retrouvé."
+   ],
+   "src": "Futura",
+   "url": "https://www.futura-sciences.com/sciences/actualites/series-ete-mary-celeste-elle-devenue-navire-fantome-plus-celebre-histoire-136200/"
   }
  ]
 }
