@@ -1,234 +1,208 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
   {
-   "id": "2026-12-25-hl",
+   "id": "2026-12-26-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "Tout brille",
-   "titre": "Près de Bains, un hameau s’illumine entre voisins",
+   "court": "Récompense",
+   "titre": "À Coubon, une maison qui garde les fratries ensemble",
    "texte": [
-    "À Lesbineyres, une cinquantaine d’habitants, chacun décore sa maison et ses abords. Résultat : des centaines de guirlandes.",
-    "Ça s’allume chaque soir vers 17h30, et tu peux aller voir jusqu’au 3 janvier inclus."
+    "« La Parenthèse » accueille jusqu’à huit enfants placés en urgence, frères et sœurs réunis, pour trois à six mois.",
+    "Ouvert au printemps 2025, le lieu vaut au Département un D d’Or, un prix national. Sept fratries y ont déjà été hébergées."
    ],
    "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/dans-ce-hameau-de-50-ames-la-magie-de-noel-se-partage-entre-voisins"
+   "url": "https://www.zoomdici.fr/actualite/protection-de-lenfance-et-un-4e-d-dor-pour-le-departement"
   },
   {
-   "id": "2026-12-25-date",
-   "k": "date",
-   "rub": "À la même date",
-   "court": "1914",
-   "titre": "25 décembre 1914 : la trêve de Noël",
-   "texte": [
-    "En pleine Première Guerre mondiale, des soldats ennemis cessent le feu sur le front de l’Ouest.",
-    "Ils chantent, échangent des cigares et du rhum. Quelques parties de ballon sont même racontées dans leurs lettres."
-   ],
-   "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_No%C3%ABl"
-  },
-  {
-   "id": "2026-12-25-svs1",
+   "id": "2026-12-26-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Œil bleu",
-   "titre": "Les yeux du renne changent de couleur en hiver",
+   "court": "Poilu",
+   "titre": "Un poisson chevelu porte le nom d’une peluche de la télé",
    "texte": [
-    "Marron doré l’été, ils deviennent bleu profond l’hiver, quand la lumière se fait rare près du pôle.",
-    "Autre surprise : les femelles portent aussi des bois."
+    "Solenostomus snuffleupagus vit sur la Grande Barrière de corail, en Australie. Il a la taille d’une allumette.",
+    "Couvert de fibres orange, il rappelle le Snuffleupagus de « Sesame Street ». Pratique pour se cacher dans les coraux !"
    ],
-   "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Renne"
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
   },
   {
-   "id": "2026-12-25-svs2",
+   "id": "2026-12-26-svs2",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "22 km",
-   "titre": "Le plus haut volcan de Mars écrase l’Everest",
+   "court": "Fan club",
+   "titre": "Quatre punaises doivent leur nom à Taylor Swift",
    "texte": [
-    "Olympus Mons domine ses plaines d’environ 22 kilomètres, pour 648 kilomètres de large.",
-    "Sa pente moyenne n’est pourtant que de 5 degrés : une très, très longue balade."
+    "Une spécialiste des insectes, fan de la chanteuse, a baptisé leur genre Swiftiephylus.",
+    "Ces australiennes sont blondes avec des touches de rouge, comme son rouge à lèvres. Trois ont un nom inspiré d’un de ses albums."
    ],
-   "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Olympus_Mons"
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
   },
   {
-   "id": "2026-12-25-svs3",
+   "id": "2026-12-26-svs3",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Bye la mort",
-   "titre": "Une méduse sait retomber en enfance",
+   "court": "50 cm",
+   "titre": "Un champignon géant a été baptisé « rex »",
    "texte": [
-    "Blessée ou affamée, Turritopsis dohrnii, 1 cm environ, peut redevenir un polype, son stade de jeunesse, puis recommencer.",
-    "Immortelle en théorie seulement : la plupart finissent mangées ou malades."
+    "Dianjunus rex pousse dans les forêts tropicales du sud-ouest de la Chine et peut atteindre 50 cm de haut.",
+    "Des agriculteurs qui en mangeaient ont demandé aux chercheurs s’il était sans danger. La réponse n’est pas encore connue."
    ],
-   "src": "Wikipédia",
-   "url": "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii"
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
   },
   {
-   "id": "2026-12-25-blague1",
+   "id": "2026-12-26-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "En retard",
-   "titre": "Que dit un sapin de Noël qui arrive en retard au réveillon ?",
+   "court": "Ça monte",
+   "titre": "Que dit une tasse dans un ascenseur ?",
    "texte": [
-    "« Je vais encore me faire enguirlander ! »"
+    "« Je veux mon thé ! »"
    ],
    "dessin": [
-    "1f384",
-    "23f0"
+    "2615",
+    "1f6d7"
    ],
-   "surprise": "1f38a"
+   "surprise": "1fad6"
   },
   {
-   "id": "2026-12-25-blague2",
+   "id": "2026-12-26-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Il fait froid",
-   "titre": "Que dit un bonhomme de neige à un autre bonhomme de neige ?",
+   "court": "Costaud",
+   "titre": "Quel est le gâteau le plus dur du monde ?",
    "texte": [
-    "« Tu ne trouves pas que ça sent la carotte ? »"
+    "La bûche."
    ],
    "dessin": [
-    "26c4",
-    "2603-fe0f"
+    "1f370",
+    "1f4aa"
    ],
-   "surprise": "1f955"
+   "surprise": "1fab5"
   },
   {
-   "id": "2026-12-25-blague3",
+   "id": "2026-12-26-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Coin-coin",
-   "titre": "Pourquoi les canards sont-ils toujours à l’heure ?",
+   "court": "À l’eau",
+   "titre": "Que dit une noisette qui tombe dans la piscine ?",
    "texte": [
-    "Parce qu’ils sont dans l’étang."
+    "« Au secours, je me noix ! »"
    ],
    "dessin": [
-    "1f986",
-    "231a"
+    "1f330",
+    "1f30a"
    ],
-   "surprise": "1f4a6"
+   "surprise": "1f6df"
   },
   {
-   "id": "2026-12-25-blague4",
+   "id": "2026-12-26-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Même pas soif",
-   "titre": "Quel animal n’a plus jamais soif ?",
+   "court": "En ligne",
+   "titre": "Quel est l’animal le plus connecté ?",
    "texte": [
-    "Le zébu. Parce que quand zébu, z’ai plus soif !"
+    "Le porc USB."
    ],
    "dessin": [
-    "1f3dc-fe0f",
-    "1f964"
+    "1f4bb",
+    "1f43e"
    ],
-   "surprise": "1f402"
+   "surprise": "1f416"
   },
   {
-   "id": "2026-12-25-blague5",
+   "id": "2026-12-26-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Devinette",
-   "titre": "Qu’est-ce qu’un canif ?",
+   "court": "Bzzz",
+   "titre": "Comment les abeilles s’écrivent-elles ?",
    "texte": [
-    "Un petit fien."
+    "Par e-miel."
    ],
    "dessin": [
-    "1f914",
-    "2753"
+    "1f41d",
+    "1f4ac"
    ],
-   "surprise": "1f436"
+   "surprise": "1f36f"
   },
   {
-   "id": "2026-12-25-ia",
+   "id": "2026-12-26-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Merci !",
-   "titre": "Des mercis de Noël qui te ressemblent",
+   "court": "Zéro gâchis",
+   "titre": "Que faire avec les restes de Noël ?",
    "texte": [
     "À copier dans ton IA préférée :",
-    "« Aide-moi à remercier [prénom] pour [cadeau]. Pose-moi d’abord deux questions sur notre lien, puis écris trois messages courts, simples, sans formule toute faite. »"
+    "« Voici mes restes : [liste]. Propose trois recettes simples de moins de 30 minutes, sans courses en plus. Dis-moi quoi manger en premier et ce que je peux congeler. »"
    ]
   },
   {
-   "id": "2026-12-25-bonne",
+   "id": "2026-12-26-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "Moins de plomb",
-   "titre": "En Europe, le plomb recule dans notre sang",
+   "court": "Mini-félin",
+   "titre": "Un nouveau petit félin découvert dans les Andes",
    "texte": [
-    "Son taux moyen a baissé d’environ 60 % depuis 2000, selon l’Agence européenne pour l’environnement.",
-    "C’est l’une des 100 bonnes nouvelles écologiques de 2026 réunies par le média Vert."
+    "Même adulte, Leopardus tilcayo a la taille d’un chaton de deux mois.",
+    "C’est le premier nouveau félin vivant identifié depuis plus de cent ans. Tout est parti d’un drôle de « chat » confié à un refuge."
    ],
-   "src": "Vert",
-   "url": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/"
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
   },
   {
-   "id": "2026-12-25-tech",
-   "k": "tech",
-   "rub": "La grande actu tech",
-   "court": "Mistral 5",
-   "titre": "Mistral dévoile deux nouvelles IA à télécharger",
-   "texte": [
-    "Le français a présenté le 17 décembre Mistral 5 Nano et Flash, conçus avec Nvidia.",
-    "Ils lisent textes et images. Leur usage est gratuit, sauf pour les hébergeurs et les grandes entreprises."
-   ],
-   "src": "The Next Web (en anglais)",
-   "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
-  },
-  {
-   "id": "2026-12-25-agenda",
+   "id": "2026-12-26-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "On chante",
-   "titre": "Les Goguettes parodient tes tubes au Puy",
+   "court": "Solidaire",
+   "titre": "Sept groupes pour un concert solidaire à Chadrac",
    "texte": [
-    "Mercredi 6 janvier 2027 à 20h30, au Théâtre du Puy-en-Velay, dès 10 €.",
-    "Le quatuor fête dix ans de scène avec ses chansons connues aux paroles détournées."
+    "Samedi 9 janvier 2027 à La Couveuse : concert dès 20h, repas dès 19h sur réservation.",
+    "Tous les bénéfices iront à un collectif qui défend une Sécurité sociale de l’alimentation en Haute-Loire."
    ],
-   "src": "AgendaCulturel",
-   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/les-goguettes-en-trio-mais-a-quatre.html"
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/un-grand-concert-pour-une-immense-cause"
   },
   {
-   "id": "2026-12-25-app",
-   "k": "app",
-   "rub": "L’app iOS du jour",
-   "court": "Cui-cui",
-   "titre": "Merlin Bird ID reconnaît les oiseaux à leur chant",
+   "id": "2026-12-26-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Justice",
+   "titre": "Justice met GTA VI en musique",
    "texte": [
-    "Lance l’écoute en balade : l’appli propose le nom de l’oiseau. Elle marche aussi avec une photo.",
-    "Gratuite, en français, créée par l’université Cornell. Il faut iOS 18 au minimum."
+    "Le duo français signe une bande originale de 50 titres, soit plus de trois heures à écouter.",
+    "The Weeknd, Gesaffelstein et Djo sont de la partie. Parfait pour une longue route, même sans manette."
    ],
-   "src": "App Store",
-   "url": "https://apps.apple.com/fr/app/merlin-bird-id-par-cornell-lab/id773457673"
+   "src": "NR Magazine",
+   "url": "https://www.nrmagazine.com/sorties-musique-du-11-decembre-2026-alpha-wann-justice-black-sabbath"
   },
   {
-   "id": "2026-12-25-suivre",
+   "id": "2026-12-26-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Sans cage",
-   "titre": "L’Europe veut sortir les poules des cages",
+   "court": "Logement",
+   "titre": "Chauffage électrique : ton DPE peut s’améliorer",
    "texte": [
-    "La Commission européenne a proposé le 9 décembre d’interdire les cages d’ici douze ans.",
-    "Environ un tiers des pondeuses y vivent encore. Prochaine étape : le vote du Parlement européen et des États, qui peuvent modifier le texte."
+    "Au 1er janvier 2027, le calcul de l’étiquette énergie devient plus favorable à l’électricité. Certains logements gagneront une classe, aucun ne doit en perdre.",
+    "La mise à jour est gratuite sur le site de l’Ademe."
    ],
-   "src": "Réussir",
-   "url": "https://www.reussir.fr/articles/oeufs-interdiction-des-cages-generalisation-de-lovosexage-et-mesures-miroirs-que-propose"
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
   },
   {
-   "id": "2026-12-25-radar",
+   "id": "2026-12-26-radar",
    "k": "radar",
-   "rub": "Mon radar : cinéma",
-   "court": "Carton plein",
-   "titre": "Avengers et Dune remplissent les salles",
+   "rub": "Mon radar : musique",
+   "court": "Été 2027",
+   "titre": "Jazz à Vienne dévoile de gros noms pour l’été 2027",
    "texte": [
-    "Du 16 au 22 décembre, « Avengers : Doomsday » a attiré plus de 2,5 millions de spectateurs en France.",
-    "Sorti la même semaine, le troisième « Dune » suit avec environ 1,26 million."
+    "Du 25 juin au 10 juillet, le théâtre antique de Vienne, en Isère, accueillera notamment SCH, Vianney, Fontaines D.C. et Tiken Jah Fakoly.",
+    "Le lieu compte environ 8 000 places."
    ],
-   "src": "AlloCiné",
-   "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238691.html"
+   "src": "Infoconcert",
+   "url": "https://www.infoconcert.com/actualites/arenes-theatres-antiques-lieux-patrimoniaux-amphitheatres-plein-air-lete-les-concerts-se-vivent-sous-les-etoiles-decouvrez-notre-selection-2027-23373"
   }
  ]
 }

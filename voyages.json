@@ -492,5 +492,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-colmar",
+  "k": "carnet",
+  "titre": "Colmar, en France",
+  "court": "France",
+  "cherche": "Colmar Petite Venise",
+  "texte": [
+   "Maisons à colombages colorées et canaux de la Petite Venise : une carte postale alsacienne.",
+   "À faire aussi : voir le retable d’Issenheim au musée Unterlinden."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-ohrid",
+  "k": "carnet",
+  "titre": "Ohrid, en Macédoine du Nord",
+  "court": "Macédoine du Nord",
+  "cherche": "Ohrid Church Kaneo lake",
+  "texte": [
+   "Une vieille ville posée au bord d’un des plus anciens lacs d’Europe, avec une petite église perchée sur l’eau.",
+   "À faire aussi : se baigner dans le lac en été."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-trakai",
+  "k": "carnet",
+  "titre": "Trakai, en Lituanie",
+  "court": "Lituanie",
+  "cherche": "Trakai Island Castle",
+  "texte": [
+   "Un château de briques rouges sur une île, au milieu d’un lac, tout près de Vilnius.",
+   "À faire aussi : goûter les kibinai, des chaussons fourrés."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-gjirokaster",
+  "k": "carnet",
+  "titre": "Gjirokastër, en Albanie",
+  "court": "Albanie",
+  "cherche": "Gjirokaster old town",
+  "texte": [
+   "La « ville de pierre » et ses maisons ottomanes aux toits gris, dominées par une grande forteresse.",
+   "À faire aussi : flâner dans le vieux bazar."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-sigiriya",
+  "k": "carnet",
+  "titre": "Sigiriya, au Sri Lanka",
+  "court": "Sri Lanka",
+  "cherche": "Sigiriya rock aerial",
+  "texte": [
+   "Un énorme rocher surgi de la jungle, avec les ruines d’un palais du Ve siècle au sommet.",
+   "À faire aussi : monter au rocher voisin de Pidurangala."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]

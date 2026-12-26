@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "2026-12-26-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "Récompense",
+   "titre": "À Coubon, une maison qui garde les fratries ensemble",
+   "texte": [
+    "« La Parenthèse » accueille jusqu’à huit enfants placés en urgence, frères et sœurs réunis, pour trois à six mois.",
+    "Ouvert au printemps 2025, le lieu vaut au Département un D d’Or, un prix national. Sept fratries y ont déjà été hébergées."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/protection-de-lenfance-et-un-4e-d-dor-pour-le-departement"
+  },
+  {
+   "id": "2026-12-26-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Poilu",
+   "titre": "Un poisson chevelu porte le nom d’une peluche de la télé",
+   "texte": [
+    "Solenostomus snuffleupagus vit sur la Grande Barrière de corail, en Australie. Il a la taille d’une allumette.",
+    "Couvert de fibres orange, il rappelle le Snuffleupagus de « Sesame Street ». Pratique pour se cacher dans les coraux !"
+   ],
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+  },
+  {
+   "id": "2026-12-26-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Fan club",
+   "titre": "Quatre punaises doivent leur nom à Taylor Swift",
+   "texte": [
+    "Une spécialiste des insectes, fan de la chanteuse, a baptisé leur genre Swiftiephylus.",
+    "Ces australiennes sont blondes avec des touches de rouge, comme son rouge à lèvres. Trois ont un nom inspiré d’un de ses albums."
+   ],
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+  },
+  {
+   "id": "2026-12-26-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "50 cm",
+   "titre": "Un champignon géant a été baptisé « rex »",
+   "texte": [
+    "Dianjunus rex pousse dans les forêts tropicales du sud-ouest de la Chine et peut atteindre 50 cm de haut.",
+    "Des agriculteurs qui en mangeaient ont demandé aux chercheurs s’il était sans danger. La réponse n’est pas encore connue."
+   ],
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+  },
+  {
+   "id": "2026-12-26-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Ça monte",
+   "titre": "Que dit une tasse dans un ascenseur ?",
+   "texte": [
+    "« Je veux mon thé ! »"
+   ],
+   "dessin": [
+    "2615",
+    "1f6d7"
+   ],
+   "surprise": "1fad6"
+  },
+  {
+   "id": "2026-12-26-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Costaud",
+   "titre": "Quel est le gâteau le plus dur du monde ?",
+   "texte": [
+    "La bûche."
+   ],
+   "dessin": [
+    "1f370",
+    "1f4aa"
+   ],
+   "surprise": "1fab5"
+  },
+  {
+   "id": "2026-12-26-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "À l’eau",
+   "titre": "Que dit une noisette qui tombe dans la piscine ?",
+   "texte": [
+    "« Au secours, je me noix ! »"
+   ],
+   "dessin": [
+    "1f330",
+    "1f30a"
+   ],
+   "surprise": "1f6df"
+  },
+  {
+   "id": "2026-12-26-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "En ligne",
+   "titre": "Quel est l’animal le plus connecté ?",
+   "texte": [
+    "Le porc USB."
+   ],
+   "dessin": [
+    "1f4bb",
+    "1f43e"
+   ],
+   "surprise": "1f416"
+  },
+  {
+   "id": "2026-12-26-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Bzzz",
+   "titre": "Comment les abeilles s’écrivent-elles ?",
+   "texte": [
+    "Par e-miel."
+   ],
+   "dessin": [
+    "1f41d",
+    "1f4ac"
+   ],
+   "surprise": "1f36f"
+  },
+  {
+   "id": "2026-12-26-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Zéro gâchis",
+   "titre": "Que faire avec les restes de Noël ?",
+   "texte": [
+    "À copier dans ton IA préférée :",
+    "« Voici mes restes : [liste]. Propose trois recettes simples de moins de 30 minutes, sans courses en plus. Dis-moi quoi manger en premier et ce que je peux congeler. »"
+   ]
+  },
+  {
+   "id": "2026-12-26-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Mini-félin",
+   "titre": "Un nouveau petit félin découvert dans les Andes",
+   "texte": [
+    "Même adulte, Leopardus tilcayo a la taille d’un chaton de deux mois.",
+    "C’est le premier nouveau félin vivant identifié depuis plus de cent ans. Tout est parti d’un drôle de « chat » confié à un refuge."
+   ],
+   "src": "Science News (en anglais)",
+   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+  },
+  {
+   "id": "2026-12-26-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Solidaire",
+   "titre": "Sept groupes pour un concert solidaire à Chadrac",
+   "texte": [
+    "Samedi 9 janvier 2027 à La Couveuse : concert dès 20h, repas dès 19h sur réservation.",
+    "Tous les bénéfices iront à un collectif qui défend une Sécurité sociale de l’alimentation en Haute-Loire."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/un-grand-concert-pour-une-immense-cause"
+  },
+  {
+   "id": "2026-12-26-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Justice",
+   "titre": "Justice met GTA VI en musique",
+   "texte": [
+    "Le duo français signe une bande originale de 50 titres, soit plus de trois heures à écouter.",
+    "The Weeknd, Gesaffelstein et Djo sont de la partie. Parfait pour une longue route, même sans manette."
+   ],
+   "src": "NR Magazine",
+   "url": "https://www.nrmagazine.com/sorties-musique-du-11-decembre-2026-alpha-wann-justice-black-sabbath"
+  },
+  {
+   "id": "2026-12-26-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Logement",
+   "titre": "Chauffage électrique : ton DPE peut s’améliorer",
+   "texte": [
+    "Au 1er janvier 2027, le calcul de l’étiquette énergie devient plus favorable à l’électricité. Certains logements gagneront une classe, aucun ne doit en perdre.",
+    "La mise à jour est gratuite sur le site de l’Ademe."
+   ],
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
+  },
+  {
+   "id": "2026-12-26-radar",
+   "k": "radar",
+   "rub": "Mon radar : musique",
+   "court": "Été 2027",
+   "titre": "Jazz à Vienne dévoile de gros noms pour l’été 2027",
+   "texte": [
+    "Du 25 juin au 10 juillet, le théâtre antique de Vienne, en Isère, accueillera notamment SCH, Vianney, Fontaines D.C. et Tiken Jah Fakoly.",
+    "Le lieu compte environ 8 000 places."
+   ],
+   "src": "Infoconcert",
+   "url": "https://www.infoconcert.com/actualites/arenes-theatres-antiques-lieux-patrimoniaux-amphitheatres-plein-air-lete-les-concerts-se-vivent-sous-les-etoiles-decouvrez-notre-selection-2027-23373"
+  }
+ ]
+}
