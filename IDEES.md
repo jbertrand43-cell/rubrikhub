@@ -51,7 +51,8 @@ Principe : proposer assez tôt pour poser ses congés, puis réserver au bon mom
 
 **Contenu de la fiche**
 
-- Destination, durée, meilleure période, budget total par personne
+- Destination, durée, budget total par personne
+- Meilleures périodes, bien visibles en haut de la fiche (voir ci-dessous)
 - Pourquoi c'est un bon plan
 - Transport, avec prix constaté
 - 2 ou 3 logements, avec fourchette par nuit
@@ -60,6 +61,16 @@ Principe : proposer assez tôt pour poser ses congés, puis réserver au bon mom
 - Programme jour par jour ou par étapes
 - L'astuce qui fait économiser, le piège à éviter
 - Papiers, monnaie, liens officiels
+
+**Meilleures périodes**
+
+- Des dates précises (« du 20 mars au 10 avril »), pas seulement une saison
+- Idéal : météo et intérêt du lieu au mieux
+- Bon compromis : moins de monde et moins cher
+- À éviter : fortes pluies, chaleur extrême, foule, fermetures, avec la raison
+- Par région quand le climat change d'un bout à l'autre du pays
+- Événements à viser (floraison, aurores, fêtes), en précisant si la date varie chaque année
+- Dates vérifiées sur une source fiable (office de tourisme, service météo)
 
 **Budgets visés, tout compris** : week-end 200 €, semaine 500 €, 10 jours 800 €, grand voyage 1 500 à 2 000 €.
 
