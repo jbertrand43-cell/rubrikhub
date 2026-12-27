@@ -12,6 +12,7 @@ Rien de tout cela n'est encore dans l'application. Les budgets et les délais so
 | Rigolo (chutes révélées) | 25 | 100 | 300 |
 
 - 2 ou 3 trophées secrets (édition de Noël, lieux aimés dans 10 pays…)
+- Trophée « Globe-trotteur » : débloqué quand un voyage est marqué comme fait
 - Un joker par semaine : un jour raté ne casse pas la série
 - Un trophée gagné reste gagné, même si un « J'aime » est retiré
 - Page « Mes trophées » avec barres de progression et petite animation au déblocage
@@ -75,6 +76,13 @@ Principe : proposer assez tôt pour poser ses congés, puis réserver au bon mom
 **Budgets visés, tout compris** : week-end 200 €, semaine 500 €, 10 jours 800 €, grand voyage 1 500 à 2 000 €.
 
 **Règle sur les prix** : « à partir de… » avec la date du relevé, jamais un prix non vérifié.
+
+**Bouton « Ça me tente »**
+
+- Rappelle les deux dates (congés, puis réservation), seulement pour les voyages choisis
+- Le plus simple : un rappel affiché à l'ouverture de l'appli, les choix restant sur le téléphone
+- En notification : il faudrait que le serveur retienne les voyages choisis, donc à décider
+- Bouton « Voyage fait » ensuite, qui débloque le trophée « Globe-trotteur »
 
 **Lien avec le carnet** : piocher dans les lieux proposés et afficher « Tu avais aimé cet endroit ! ».
 
