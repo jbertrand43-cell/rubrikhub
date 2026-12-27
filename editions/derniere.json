@@ -1,253 +1,234 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "items": [
   {
-   "id": "2026-12-26-hl",
+   "id": "2026-12-27-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "Récompense",
-   "titre": "À Coubon, une maison qui garde les fratries ensemble",
+   "court": "En rythme",
+   "titre": "Après 800 concerts, un batteur donne des cours près de Brioude",
    "texte": [
-    "« La Parenthèse » accueille jusqu’à huit enfants placés en urgence, frères et sœurs réunis, pour trois à six mois.",
-    "Ouvert au printemps 2025, le lieu vaut au Département un D d’Or, un prix national. Sept fratries y ont déjà été hébergées."
+    "Installé à Chavaniac-Lafayette, ce musicien aux 40 ans de carrière enseigne la batterie dès 6 ans, débutants bienvenus.",
+    "Les cours ont lieu chez lui, dans une école de musique de Brioude, ou chez toi dans un rayon de 25 km."
    ],
    "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/protection-de-lenfance-et-un-4e-d-dor-pour-le-departement"
+   "url": "https://www.zoomdici.fr/actualite/brioude-apres-40-ans-de-carriere-il-propose-des-cours-de-batterie"
   },
   {
-   "id": "2026-12-26-date",
+   "id": "2026-12-27-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1898",
-   "titre": "26 décembre 1898 : les Curie annoncent le radium",
+   "court": "1831",
+   "titre": "27 décembre 1831 : Darwin embarque sur le Beagle",
    "texte": [
-    "Pierre et Marie Curie révèlent un nouvel élément très radioactif, tiré d’un minerai appelé pechblende.",
-    "Quelques mois plus tôt, ils avaient déjà découvert le polonium, nommé en hommage à la Pologne, pays natal de Marie."
+    "À 22 ans, Charles Darwin quitte l’Angleterre à bord d’un navire d’exploration.",
+    "Il ne rentre qu’en octobre 1836, presque cinq ans plus tard. Ses observations nourriront sa théorie de l’évolution."
    ],
-   "src": "Hérodote",
-   "url": "https://www.herodote.net/almanach-ID-2435.php"
+   "src": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/"
   },
   {
-   "id": "2026-12-26-svs1",
+   "id": "2026-12-27-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Poilu",
-   "titre": "Un poisson chevelu porte le nom d’une peluche de la télé",
+   "court": "Main dans main",
+   "titre": "Les loutres de mer se tiennent la patte pour dormir",
    "texte": [
-    "Solenostomus snuffleupagus vit sur la Grande Barrière de corail, en Australie. Il a la taille d’une allumette.",
-    "Couvert de fibres orange, il rappelle le Snuffleupagus de « Sesame Street ». Pratique pour se cacher dans les coraux !"
+    "Elles font la sieste sur le dos, à la surface de l’eau.",
+    "En s’accrochant l’une à l’autre, elles évitent de dériver chacune de leur côté et de se perdre."
    ],
-   "src": "Science News (en anglais)",
-   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+   "src": "Daily Geek Show",
+   "url": "https://dailygeekshow.com/loutres-main-dormir/"
   },
   {
-   "id": "2026-12-26-svs2",
+   "id": "2026-12-27-svs2",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Fan club",
-   "titre": "Quatre punaises doivent leur nom à Taylor Swift",
+   "court": "Hic !",
+   "titre": "Un Américain a eu le hoquet pendant 68 ans",
    "texte": [
-    "Une spécialiste des insectes, fan de la chanteuse, a baptisé leur genre Swiftiephylus.",
-    "Ces australiennes sont blondes avec des touches de rouge, comme son rouge à lèvres. Trois ont un nom inspiré d’un de ses albums."
+    "Charles Osborne a hoqueté de 1922 à 1990, entre 20 et 40 fois par minute.",
+    "Cela ne l’a pas empêché de se marier deux fois et d’avoir huit enfants. Un matin, tout s’est arrêté."
    ],
-   "src": "Science News (en anglais)",
-   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+   "src": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877"
   },
   {
-   "id": "2026-12-26-svs3",
+   "id": "2026-12-27-svs3",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "50 cm",
-   "titre": "Un champignon géant a été baptisé « rex »",
+   "court": "Pas pressé",
+   "titre": "Un requin serait adulte seulement vers 150 ans",
    "texte": [
-    "Dianjunus rex pousse dans les forêts tropicales du sud-ouest de la Chine et peut atteindre 50 cm de haut.",
-    "Des agriculteurs qui en mangeaient ont demandé aux chercheurs s’il était sans danger. La réponse n’est pas encore connue."
+    "Le requin du Groenland pourrait vivre jusqu’à 400 ans environ, selon des analyses au carbone 14.",
+    "Il prend son temps en tout : il nage à quelques dizaines de centimètres par seconde."
    ],
-   "src": "Science News (en anglais)",
-   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+   "src": "Figaro Nautisme",
+   "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2025-10-09/33740-le-requin-du-groenland-doyen-silencieux-des-oceans"
   },
   {
-   "id": "2026-12-26-blague1",
+   "id": "2026-12-27-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Ça monte",
-   "titre": "Que dit une tasse dans un ascenseur ?",
+   "court": "Gla gla",
+   "titre": "Qu’est-ce qu’une carotte au milieu d’une flaque d’eau ?",
    "texte": [
-    "« Je veux mon thé ! »"
+    "Un bonhomme de neige au printemps."
    ],
    "dessin": [
-    "2615",
-    "1f6d7"
+    "1f955",
+    "1f4a7"
    ],
-   "surprise": "1fad6"
+   "surprise": "26c4"
   },
   {
-   "id": "2026-12-26-blague2",
+   "id": "2026-12-27-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Costaud",
-   "titre": "Quel est le gâteau le plus dur du monde ?",
+   "court": "Petite toux",
+   "titre": "Quel est le comble pour une souris ?",
    "texte": [
-    "La bûche."
+    "Avoir un chat dans la gorge."
    ],
    "dessin": [
-    "1f370",
-    "1f4aa"
+    "1f42d",
+    "1f9e3"
    ],
-   "surprise": "1fab5"
+   "surprise": "1f431"
   },
   {
-   "id": "2026-12-26-blague3",
+   "id": "2026-12-27-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "À l’eau",
-   "titre": "Que dit une noisette qui tombe dans la piscine ?",
+   "court": "Inquiet",
+   "titre": "Pourquoi le calendrier est-il si inquiet ?",
    "texte": [
-    "« Au secours, je me noix ! »"
+    "Parce que ses jours sont comptés."
    ],
    "dessin": [
-    "1f330",
-    "1f30a"
+    "1f4c5",
+    "1f630"
    ],
-   "surprise": "1f6df"
+   "surprise": "1f522"
   },
   {
-   "id": "2026-12-26-blague4",
+   "id": "2026-12-27-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "En ligne",
-   "titre": "Quel est l’animal le plus connecté ?",
+   "court": "Ça cogne",
+   "titre": "Que dit un oignon qui se cogne ?",
    "texte": [
-    "Le porc USB."
+    "« Ail ! »"
    ],
    "dessin": [
-    "1f4bb",
-    "1f43e"
+    "1f9c5",
+    "1f915"
    ],
-   "surprise": "1f416"
+   "surprise": "1f9c4"
   },
   {
-   "id": "2026-12-26-blague5",
+   "id": "2026-12-27-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Bzzz",
-   "titre": "Comment les abeilles s’écrivent-elles ?",
+   "court": "Santé !",
+   "titre": "Que prend un éléphant quand il entre dans un café ?",
    "texte": [
-    "Par e-miel."
+    "Beaucoup de place."
    ],
    "dessin": [
-    "1f41d",
-    "1f4ac"
+    "1f418",
+    "2615"
    ],
-   "surprise": "1f36f"
+   "surprise": "1f4cf"
   },
   {
-   "id": "2026-12-26-ia",
+   "id": "2026-12-27-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Zéro gâchis",
-   "titre": "Que faire avec les restes de Noël ?",
+   "court": "Cap sur 2027",
+   "titre": "Une bonne résolution que tu vas vraiment tenir",
    "texte": [
     "À copier dans ton IA préférée :",
-    "« Voici mes restes : [liste]. Propose trois recettes simples de moins de 30 minutes, sans courses en plus. Dis-moi quoi manger en premier et ce que je peux congeler. »"
+    "« Mon envie pour 2027 : [objectif]. Pose-moi trois questions sur mon quotidien, puis transforme-la en une action de dix minutes par semaine, avec un plan B pour les semaines chargées. »"
    ]
   },
   {
-   "id": "2026-12-26-bonne",
+   "id": "2026-12-27-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "Mini-félin",
-   "titre": "Un nouveau petit félin découvert dans les Andes",
+   "court": "Grand air",
+   "titre": "La Thaïlande vote une loi pour un air plus propre",
    "texte": [
-    "Même adulte, Leopardus tilcayo a la taille d’un chaton de deux mois.",
-    "C’est le premier nouveau félin vivant identifié depuis plus de cent ans. Tout est parti d’un drôle de « chat » confié à un refuge."
+    "Le 30 novembre, le Sénat a adopté sans voix contre un texte qui reconnaît l’air propre comme un droit.",
+    "Les pollueurs devront payer et un fonds financera les progrès. Mi-décembre, il restait à obtenir l’accord du roi."
    ],
-   "src": "Science News (en anglais)",
-   "url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026"
+   "src": "Denkstrom",
+   "url": "https://denkstrom.org/en/goodnews/thailand-parliament-approves-clean-air-bill/"
   },
   {
-   "id": "2026-12-26-tech",
+   "id": "2026-12-27-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "ChatGPT voit",
-   "titre": "ChatGPT peut maintenant voir et parler en même temps",
+   "court": "Lunettes",
+   "titre": "Les lunettes Meta interdites à la vente aux Pays-Bas",
    "texte": [
-    "Montre-lui un objet ou un menu avec ta caméra : il commente en direct. OpenAI l’a annoncé le 18 décembre.",
-    "La vidéo est réservée aux offres payantes, sur mobile. Il peut encore se tromper, surtout sur les petits textes."
+    "Le 24 décembre, un juge d’Amsterdam a estimé que leur voyant ne prévient pas assez les gens filmés.",
+    "Meta fait appel et doit s’expliquer avant le 17 janvier. En France, aucune interdiction n’est prévue."
    ],
-   "src": "Blog du modérateur",
-   "url": "https://www.blogdumoderateur.com/chatgpt-peut-ecouter-voir-repondre-meme-temps-gpt-live-1-2/"
+   "src": "Clubic",
+   "url": "https://www.clubic.com/actualite-645730-trop-discretes-pour-etre-honnetes-les-lunettes-ray-ban-meta-sont-interdites-a-la-vente-aux-pays-bas.html"
   },
   {
-   "id": "2026-12-26-agenda",
+   "id": "2026-12-27-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Solidaire",
-   "titre": "Sept groupes pour un concert solidaire à Chadrac",
+   "court": "Au théâtre",
+   "titre": "« Amis pour la vie », une comédie au Puy",
    "texte": [
-    "Samedi 9 janvier 2027 à La Couveuse : concert dès 20h, repas dès 19h sur réservation.",
-    "Tous les bénéfices iront à un collectif qui défend une Sécurité sociale de l’alimentation en Haute-Loire."
+    "Vendredi 8 janvier 2027 à 20h30, au Théâtre du Puy-en-Velay, place du Breuil.",
+    "Avec Davy Sardou et Alysson Paradis. Places de 10 à 37 € selon la série."
    ],
-   "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/un-grand-concert-pour-une-immense-cause"
+   "src": "Spectacles en Velay",
+   "url": "https://spectacles-envelay.com/programmation/amis-pour-la-vie/"
   },
   {
-   "id": "2026-12-26-culture",
-   "k": "culture",
-   "rub": "La découverte culturelle",
-   "court": "Justice",
-   "titre": "Justice met GTA VI en musique",
+   "id": "2026-12-27-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Sans réseau",
+   "titre": "Organic Maps te guide même sans réseau",
    "texte": [
-    "Le duo français signe une bande originale de 50 titres, soit plus de trois heures à écouter.",
-    "The Weeknd, Gesaffelstein et Djo sont de la partie. Parfait pour une longue route, même sans manette."
+    "Télécharge ta région, puis pars à pied, à vélo ou en voiture : carte et itinéraires marchent hors ligne.",
+    "Gratuite, sans pub ni collecte de données. Il faut iOS 15 au minimum."
    ],
-   "src": "NR Magazine",
-   "url": "https://www.nrmagazine.com/sorties-musique-du-11-decembre-2026-alpha-wann-justice-black-sabbath"
+   "src": "App Store",
+   "url": "https://apps.apple.com/us/app/organic-maps-offline-map/id1567437057"
   },
   {
-   "id": "2026-12-26-suivre",
+   "id": "2026-12-27-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Logement",
-   "titre": "Chauffage électrique : ton DPE peut s’améliorer",
+   "court": "PFAS",
+   "titre": "Polluants éternels : l’Europe avance vers une restriction",
    "texte": [
-    "Au 1er janvier 2027, le calcul de l’étiquette énergie devient plus favorable à l’électricité. Certains logements gagneront une classe, aucun ne doit en perdre.",
-    "La mise à jour est gratuite sur le site de l’Ademe."
+    "Mi-décembre, les experts de l’agence européenne des produits chimiques ont soutenu une action commune contre les PFAS, avec des exceptions ciblées.",
+    "Prochaine étape : la décision de la Commission et des États. Aucune date n’est fixée."
    ],
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
+   "src": "European Coatings",
+   "url": "https://www.european-coatings.com/news/legislation/echa-delivers-scientific-opinions-on-pfas-restriction-proposal-to-european-commission/"
   },
   {
-   "id": "2026-12-26-radar",
+   "id": "2026-12-27-radar",
    "k": "radar",
-   "rub": "Mon radar : musique",
-   "court": "Été 2027",
-   "titre": "Jazz à Vienne dévoile de gros noms pour l’été 2027",
+   "rub": "Mon radar : voyages",
+   "court": "Côté fenêtre",
+   "titre": "Trois trains où le voyage vaut la destination",
    "texte": [
-    "Du 25 juin au 10 juillet, le théâtre antique de Vienne, en Isère, accueillera notamment SCH, Vianney, Fontaines D.C. et Tiken Jah Fakoly.",
-    "Le lieu compte environ 8 000 places."
+    "Le Douro, au Portugal : 3h30 depuis Porto. Flåm, en Norvège : 20 km de descente vers un fjord.",
+    "Et le Glacier Express, en Suisse : 8 heures entre Zermatt et Saint-Moritz. De quoi rêver pour 2027."
    ],
-   "src": "Infoconcert",
-   "url": "https://www.infoconcert.com/actualites/arenes-theatres-antiques-lieux-patrimoniaux-amphitheatres-plein-air-lete-les-concerts-se-vivent-sous-les-etoiles-decouvrez-notre-selection-2027-23373"
-  },
-  {
-   "id": "2026-12-26-cold",
-   "k": "cold",
-   "rub": "Cold case",
-   "court": "Navire vide",
-   "titre": "Mary Celeste : où sont passés les dix passagers ?",
-   "texte": [
-    "1. Le départ. Le 7 novembre 1872, la Mary Celeste quitte New York pour Gênes, en Italie, avec environ 1 700 barils d’alcool. À bord, dix personnes : le capitaine Briggs, sa femme, leur fille de deux ans et sept marins.",
-    "2. Le dernier signe. La dernière note de bord date du 25 novembre au matin, près des Açores.",
-    "3. La découverte. Le 4 décembre, le navire Dei Gratia la croise, avançant en zigzag. Deux marins montent à bord : il n’y a plus personne.",
-    "4. Les indices. Les cabines sont intactes, sans trace de lutte. Mais il y a de l’eau dans la cale, une pompe est en partie démontée, et la chaloupe a disparu avec des instruments de navigation.",
-    "5. L’enquête. À Gibraltar, le procureur soupçonne un crime. Les « taches de sang » se révèlent être de la rouille, et rien ne vient prouver sa thèse.",
-    "6. Les pistes. Pirates ? Rien n’a été pillé. Fraude ? Le capitaine était copropriétaire et voyageait en famille. Une trombe marine ? Possible. La piste préférée de Futura : des vapeurs d’alcool qui explosent. En 2006, une expérience a montré qu’une telle boule de feu pouvait ne laisser aucune trace.",
-    "7. La légende. En 1884, Conan Doyle, le père de Sherlock Holmes, s’en inspire dans une nouvelle et la rebaptise « Marie Celeste ». Ses inventions ont parfois été prises pour des faits.",
-    "8. La fin. En 1885, son dernier capitaine l’échoue exprès en Haïti pour toucher l’assurance. Les dix disparus, eux, n’ont jamais été retrouvés. Aucune hypothèse n’est prouvée."
-   ],
-   "src": "Futura et Royal Museums Greenwich",
-   "url": "https://www.futura-sciences.com/sciences/actualites/series-ete-mary-celeste-elle-devenue-navire-fantome-plus-celebre-histoire-136200/"
+   "src": "Ulysse",
+   "url": "https://ulysse.com/news/des-trains-qui-semblent-suspendus-au-dessus-du-vide-et-des-paysages-impossibles-a-oublier-ces-10-itineraires-europeens-donnent-envie-de-partir-en-2027"
   }
  ]
 }

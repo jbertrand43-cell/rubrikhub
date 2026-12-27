@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "2026-12-27-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "En rythme",
+   "titre": "Après 800 concerts, un batteur donne des cours près de Brioude",
+   "texte": [
+    "Installé à Chavaniac-Lafayette, ce musicien aux 40 ans de carrière enseigne la batterie dès 6 ans, débutants bienvenus.",
+    "Les cours ont lieu chez lui, dans une école de musique de Brioude, ou chez toi dans un rayon de 25 km."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/brioude-apres-40-ans-de-carriere-il-propose-des-cours-de-batterie"
+  },
+  {
+   "id": "2026-12-27-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1831",
+   "titre": "27 décembre 1831 : Darwin embarque sur le Beagle",
+   "texte": [
+    "À 22 ans, Charles Darwin quitte l’Angleterre à bord d’un navire d’exploration.",
+    "Il ne rentre qu’en octobre 1836, presque cinq ans plus tard. Ses observations nourriront sa théorie de l’évolution."
+   ],
+   "src": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/"
+  },
+  {
+   "id": "2026-12-27-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Main dans main",
+   "titre": "Les loutres de mer se tiennent la patte pour dormir",
+   "texte": [
+    "Elles font la sieste sur le dos, à la surface de l’eau.",
+    "En s’accrochant l’une à l’autre, elles évitent de dériver chacune de leur côté et de se perdre."
+   ],
+   "src": "Daily Geek Show",
+   "url": "https://dailygeekshow.com/loutres-main-dormir/"
+  },
+  {
+   "id": "2026-12-27-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Hic !",
+   "titre": "Un Américain a eu le hoquet pendant 68 ans",
+   "texte": [
+    "Charles Osborne a hoqueté de 1922 à 1990, entre 20 et 40 fois par minute.",
+    "Cela ne l’a pas empêché de se marier deux fois et d’avoir huit enfants. Un matin, tout s’est arrêté."
+   ],
+   "src": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877"
+  },
+  {
+   "id": "2026-12-27-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Pas pressé",
+   "titre": "Un requin serait adulte seulement vers 150 ans",
+   "texte": [
+    "Le requin du Groenland pourrait vivre jusqu’à 400 ans environ, selon des analyses au carbone 14.",
+    "Il prend son temps en tout : il nage à quelques dizaines de centimètres par seconde."
+   ],
+   "src": "Figaro Nautisme",
+   "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2025-10-09/33740-le-requin-du-groenland-doyen-silencieux-des-oceans"
+  },
+  {
+   "id": "2026-12-27-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Gla gla",
+   "titre": "Qu’est-ce qu’une carotte au milieu d’une flaque d’eau ?",
+   "texte": [
+    "Un bonhomme de neige au printemps."
+   ],
+   "dessin": [
+    "1f955",
+    "1f4a7"
+   ],
+   "surprise": "26c4"
+  },
+  {
+   "id": "2026-12-27-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Petite toux",
+   "titre": "Quel est le comble pour une souris ?",
+   "texte": [
+    "Avoir un chat dans la gorge."
+   ],
+   "dessin": [
+    "1f42d",
+    "1f9e3"
+   ],
+   "surprise": "1f431"
+  },
+  {
+   "id": "2026-12-27-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Inquiet",
+   "titre": "Pourquoi le calendrier est-il si inquiet ?",
+   "texte": [
+    "Parce que ses jours sont comptés."
+   ],
+   "dessin": [
+    "1f4c5",
+    "1f630"
+   ],
+   "surprise": "1f522"
+  },
+  {
+   "id": "2026-12-27-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Ça cogne",
+   "titre": "Que dit un oignon qui se cogne ?",
+   "texte": [
+    "« Ail ! »"
+   ],
+   "dessin": [
+    "1f9c5",
+    "1f915"
+   ],
+   "surprise": "1f9c4"
+  },
+  {
+   "id": "2026-12-27-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Santé !",
+   "titre": "Que prend un éléphant quand il entre dans un café ?",
+   "texte": [
+    "Beaucoup de place."
+   ],
+   "dessin": [
+    "1f418",
+    "2615"
+   ],
+   "surprise": "1f4cf"
+  },
+  {
+   "id": "2026-12-27-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Cap sur 2027",
+   "titre": "Une bonne résolution que tu vas vraiment tenir",
+   "texte": [
+    "À copier dans ton IA préférée :",
+    "« Mon envie pour 2027 : [objectif]. Pose-moi trois questions sur mon quotidien, puis transforme-la en une action de dix minutes par semaine, avec un plan B pour les semaines chargées. »"
+   ]
+  },
+  {
+   "id": "2026-12-27-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Grand air",
+   "titre": "La Thaïlande vote une loi pour un air plus propre",
+   "texte": [
+    "Le 30 novembre, le Sénat a adopté sans voix contre un texte qui reconnaît l’air propre comme un droit.",
+    "Les pollueurs devront payer et un fonds financera les progrès. Mi-décembre, il restait à obtenir l’accord du roi."
+   ],
+   "src": "Denkstrom",
+   "url": "https://denkstrom.org/en/goodnews/thailand-parliament-approves-clean-air-bill/"
+  },
+  {
+   "id": "2026-12-27-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "Lunettes",
+   "titre": "Les lunettes Meta interdites à la vente aux Pays-Bas",
+   "texte": [
+    "Le 24 décembre, un juge d’Amsterdam a estimé que leur voyant ne prévient pas assez les gens filmés.",
+    "Meta fait appel et doit s’expliquer avant le 17 janvier. En France, aucune interdiction n’est prévue."
+   ],
+   "src": "Clubic",
+   "url": "https://www.clubic.com/actualite-645730-trop-discretes-pour-etre-honnetes-les-lunettes-ray-ban-meta-sont-interdites-a-la-vente-aux-pays-bas.html"
+  },
+  {
+   "id": "2026-12-27-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Au théâtre",
+   "titre": "« Amis pour la vie », une comédie au Puy",
+   "texte": [
+    "Vendredi 8 janvier 2027 à 20h30, au Théâtre du Puy-en-Velay, place du Breuil.",
+    "Avec Davy Sardou et Alysson Paradis. Places de 10 à 37 € selon la série."
+   ],
+   "src": "Spectacles en Velay",
+   "url": "https://spectacles-envelay.com/programmation/amis-pour-la-vie/"
+  },
+  {
+   "id": "2026-12-27-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Sans réseau",
+   "titre": "Organic Maps te guide même sans réseau",
+   "texte": [
+    "Télécharge ta région, puis pars à pied, à vélo ou en voiture : carte et itinéraires marchent hors ligne.",
+    "Gratuite, sans pub ni collecte de données. Il faut iOS 15 au minimum."
+   ],
+   "src": "App Store",
+   "url": "https://apps.apple.com/us/app/organic-maps-offline-map/id1567437057"
+  },
+  {
+   "id": "2026-12-27-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "PFAS",
+   "titre": "Polluants éternels : l’Europe avance vers une restriction",
+   "texte": [
+    "Mi-décembre, les experts de l’agence européenne des produits chimiques ont soutenu une action commune contre les PFAS, avec des exceptions ciblées.",
+    "Prochaine étape : la décision de la Commission et des États. Aucune date n’est fixée."
+   ],
+   "src": "European Coatings",
+   "url": "https://www.european-coatings.com/news/legislation/echa-delivers-scientific-opinions-on-pfas-restriction-proposal-to-european-commission/"
+  },
+  {
+   "id": "2026-12-27-radar",
+   "k": "radar",
+   "rub": "Mon radar : voyages",
+   "court": "Côté fenêtre",
+   "titre": "Trois trains où le voyage vaut la destination",
+   "texte": [
+    "Le Douro, au Portugal : 3h30 depuis Porto. Flåm, en Norvège : 20 km de descente vers un fjord.",
+    "Et le Glacier Express, en Suisse : 8 heures entre Zermatt et Saint-Moritz. De quoi rêver pour 2027."
+   ],
+   "src": "Ulysse",
+   "url": "https://ulysse.com/news/des-trains-qui-semblent-suspendus-au-dessus-du-vide-et-des-paysages-impossibles-a-oublier-ces-10-itineraires-europeens-donnent-envie-de-partir-en-2027"
+  }
+ ]
+}

@@ -557,5 +557,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-conques",
+  "k": "carnet",
+  "titre": "Conques, en France",
+  "court": "France",
+  "cherche": "Conques Aveyron village",
+  "texte": [
+   "Un village médiéval blotti dans la verdure, étape du chemin de Compostelle parti du Puy-en-Velay.",
+   "À faire aussi : voir les vitraux de Soulages dans l’abbatiale Sainte-Foy."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-visby",
+  "k": "carnet",
+  "titre": "Visby, en Suède",
+  "court": "Suède",
+  "cherche": "Visby city wall Gotland",
+  "texte": [
+   "Sur l’île de Gotland, une cité médiévale entourée de plus de trois kilomètres de remparts.",
+   "À faire aussi : explorer l’île à vélo."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-mons-klint",
+  "k": "carnet",
+  "titre": "Møns Klint, au Danemark",
+  "court": "Danemark",
+  "cherche": "Møns Klint chalk cliffs",
+  "texte": [
+   "De grandes falaises de craie blanche, hautes de plus de 100 mètres, plongent dans la Baltique.",
+   "À faire aussi : chercher des fossiles sur la plage."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-rila",
+  "k": "carnet",
+  "titre": "Le monastère de Rila, en Bulgarie",
+  "court": "Bulgarie",
+  "cherche": "Rila Monastery courtyard",
+  "texte": [
+   "Des arcades rayées et des fresques colorées, dans un monastère niché au cœur des montagnes.",
+   "À faire aussi : randonner jusqu’aux sept lacs de Rila."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-hoi-an",
+  "k": "carnet",
+  "titre": "Hội An, au Vietnam",
+  "court": "Vietnam",
+  "cherche": "Hoi An ancient town lanterns",
+  "texte": [
+   "Un ancien port marchand aux façades jaunes, éclairé le soir par des centaines de lanternes.",
+   "À faire aussi : pédaler entre les rizières jusqu’à la plage."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
