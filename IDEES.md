@@ -1,0 +1,73 @@
+# Idées pour la prochaine version
+
+Rien de tout cela n'est encore dans l'application. Les budgets et les délais sont des repères à ajuster.
+
+## 1. Trophées
+
+| Famille | Bronze | Argent | Or |
+|---|---|---|---|
+| Régularité (jours de suite) | 3 | 7 | 28 |
+| Voyageur (lieux aimés) | 10 | 50 | 100 |
+| Lecteur (éditions finies) | 5 | 30 | 100 |
+| Rigolo (chutes révélées) | 25 | 100 | 300 |
+
+- 2 ou 3 trophées secrets (édition de Noël, lieux aimés dans 10 pays…)
+- Un joker par semaine : un jour raté ne casse pas la série
+- Un trophée gagné reste gagné, même si un « J'aime » est retiré
+- Page « Mes trophées » avec barres de progression et petite animation au déblocage
+- Pas de classement entre amis au début (il faudrait des comptes)
+- À prévoir dans le code : noter les jours de connexion (absents aujourd'hui) et ajouter un vrai compteur de blagues (seules les 600 dernières sont gardées)
+
+## 2. Bon plan voyage
+
+Une fiche par semaine, le jeudi, préparée par une tâche programmée à part.
+
+**Rotation** : week-end, semaine, week-end, 10 jours. Un grand voyage (2 à 3 semaines) s'ajoute aux moments clés.
+
+**Quand proposer**
+
+Principe : proposer assez tôt pour poser ses congés, puis réserver au bon moment.
+
+| Voyage | À proposer avant le départ |
+|---|---|
+| Week-end | 4 à 8 semaines |
+| Semaine | 2 à 3 mois |
+| 10 jours | 3 à 4 mois |
+| Grand voyage | 5 à 7 mois |
+
+| Exemple de grand voyage | Départ | À proposer |
+|---|---|---|
+| Japon, cerisiers | fin mars, début avril | septembre, octobre |
+| Islande | été | janvier, février |
+| Laponie, aurores | hiver | juillet, août |
+| Vietnam ou Thaïlande | janvier, février | juillet, août |
+
+- Chaque fiche affiche trois repères : « Pose tes congés avant… », « Réserve vers… », « Pars entre… »
+- Rappel dans l'édition quand arrive le moment de réserver
+- Vacances scolaires : zone A ; indiquer aussi la semaine moins chère juste avant ou après
+- Jours fériés : signaler les ponts qui économisent des congés
+
+**Départs** : Lyon en premier, puis Paris et Genève. Comparer le coût total depuis la Haute-Loire (trajet jusqu'à l'aéroport, parking, nuit éventuelle). Garder des week-ends en train ou en voiture.
+
+**Contenu de la fiche**
+
+- Destination, durée, meilleure période, budget total par personne
+- Pourquoi c'est un bon plan
+- Transport, avec prix constaté
+- 2 ou 3 logements, avec fourchette par nuit
+- 3 à 5 excursions, dont une gratuite
+- Une spécialité et le prix d'un repas moyen
+- Programme jour par jour ou par étapes
+- L'astuce qui fait économiser, le piège à éviter
+- Papiers, monnaie, liens officiels
+
+**Budgets visés, tout compris** : week-end 200 €, semaine 500 €, 10 jours 800 €, grand voyage 1 500 à 2 000 €.
+
+**Règle sur les prix** : « à partir de… » avec la date du relevé, jamais un prix non vérifié.
+
+**Lien avec le carnet** : piocher dans les lieux proposés et afficher « Tu avais aimé cet endroit ! ».
+
+## 3. Petites améliorations
+
+- Android : dans le navigateur d'une autre appli, conseiller Chrome au lieu de Safari
+- Bouton « Sauvegarder / restaurer » pour changer de téléphone sans perdre ses données
