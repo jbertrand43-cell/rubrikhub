@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="19">
+<meta name="version" content="20">
 <meta name="numero" content="1.1">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
@@ -52,6 +52,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .rond b{font-size:38px;font-weight:800}
 .t.v{padding:0;gap:0}.t.v>div:last-child{padding:14px;display:grid;gap:6px}
 .t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.t.v.entier img,.photo.entier img{aspect-ratio:auto;height:auto}
 .pays{background:var(--acc);padding:40px 14px;font-size:36px;line-height:1;font-weight:800;color:var(--accx)}
 .fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
 .cloche{margin-top:20px}.partage{margin-top:8px}
@@ -313,7 +314,7 @@ function article() {
       c.append($('div', 'sans', 'La photo n’est pas encore disponible.')); cherche(x);
     }
   }
-  if (x.k === 'bonplan') { const i = image(x), p = photos[x.id]; if (i) c.append($('div', 'photo', i), $('p', 'credit', 'Photo : ' + (x.credit || (p || {}).credit || 'Wikimedia Commons'))); else cherche(x); }
+  if (x.k === 'bonplan') { const i = image(x), p = photos[x.id]; if (i) c.append($('div', 'photo entier', i), $('p', 'credit', 'Photo : ' + (x.credit || (p || {}).credit || 'Wikimedia Commons'))); else cherche(x); }
   c.append($('p', 'l', nom(x)), $('h1', '', x.titre), ...(Array.isArray(x.texte) ? x.texte : []).map(p => $('p', '', String(p))));
   if (x.k === 'bonplan' && x.v) c.append(...fiche(x));
   if (https(x.url)) { const a = $('a', '', 'Lire la source : ' + (x.src || 'site web')); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
@@ -656,7 +657,7 @@ function tuileVoyage(x) {
   const haut = $('span', 'rang', $('span', 'l', nom(x) + (ouverte(x.k) ? ' ✓' : '')), etiquette(x.k));
   if (x.k !== 'bonplan') return btn('t c3', () => ouvre(x), haut, $('span', 'h', x.titre));
   const i = image(x); if (!i) cherche(x);
-  return btn('t c3 v', () => ouvre(x), i || $('div', 'pays', x.court || ''), $('div', '', haut, $('span', 'h', x.titre), $('span', 'l', (x.v || {}).depart || '')));
+  return btn('t c3 v entier', () => ouvre(x), i || $('div', 'pays', x.court || ''), $('div', '', haut, $('span', 'h', x.titre), $('span', 'l', (x.v || {}).depart || '')));
 }
 function fiche(x) {
   const v = x.v, out = [], P = v.periodes || {}, l = a => Array.isArray(a) ? a : [];
