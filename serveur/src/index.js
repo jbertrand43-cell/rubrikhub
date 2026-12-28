@@ -4,6 +4,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import { chiffre, jeton, nouvelleCle } from './push.js';
 import { rappel } from './rappel.js';
+import { page } from './suivi.js';
 
 const APPLI = 'https://jbertrand43-cell.github.io', EDITION = APPLI + '/rubrikhub/editions/derniere.json';
 const HOTES = /^(web\.push\.apple\.com|[a-z0-9-]+\.push\.apple\.com|fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|[a-z0-9-]+\.notify\.windows\.com)$/;
@@ -33,6 +34,8 @@ export class Hub extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env); this.sql = ctx.storage.sql;
     this.sql.exec('CREATE TABLE IF NOT EXISTS abonnes (adresse TEXT PRIMARY KEY, cle TEXT, auth TEXT, fait TEXT, essai INTEGER DEFAULT 0)');
+    // Suivi anonyme : seulement des totaux par jour
+    this.sql.exec('CREATE TABLE IF NOT EXISTS suivi (jour TEXT, test INTEGER, ouvertures INTEGER DEFAULT 0, telephones INTEGER DEFAULT 0, PRIMARY KEY (jour, test))');
     const la = this.sql.exec('PRAGMA table_info(abonnes)').toArray().map(c => c.name);
     for (const c in AJOUTS) if (!la.includes(c)) this.sql.exec(`ALTER TABLE abonnes ADD COLUMN ${c} ${AJOUTS[c]}`);
   }
@@ -40,9 +43,15 @@ export class Hub extends DurableObject {
   async fetch(req) {
     const p = new URL(req.url).pathname;
     if (req.method === 'GET' && p === '/cle') return json({ cle: (await this.cles()).pub });
+    if (req.method === 'GET' && p === '/suivi') return new Response(page(this.sql.exec('SELECT * FROM suivi ORDER BY jour DESC LIMIT 60').toArray(), aujourdhui()), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
     if (req.method !== 'POST') return json({ erreur: 'introuvable' }, 404);
     const t = await req.text(); if (t.length > 3000) return json({ erreur: 'trop long' }, 413);
     let d; try { d = JSON.parse(t); } catch { return json({ erreur: 'format' }, 400); }
+    if (p === '/compte') {
+      const un = d && d.premier === true ? 1 : 0;
+      this.sql.exec('INSERT INTO suivi (jour, test, ouvertures, telephones) VALUES (?, ?, 1, ?) ON CONFLICT(jour, test) DO UPDATE SET ouvertures = ouvertures + 1, telephones = telephones + excluded.telephones', aujourdhui(), d && d.test === true ? 1 : 0, un);
+      return json({ ok: true });
+    }
     const s = d && d.sub, adresse = s && s.endpoint; let u;
     try { u = new URL(adresse); } catch { return json({ erreur: 'adresse' }, 400); }
     if (u.protocol !== 'https:' || u.port || !HOTES.test(u.hostname)) return json({ erreur: 'adresse' }, 400);

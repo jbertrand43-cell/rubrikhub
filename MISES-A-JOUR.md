@@ -23,6 +23,7 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Historique des mises à jour dans les Paramètres
 - Notification du matin : heure au choix (dès la parution, ou de 11h à 17h)
 - Rappel du soir, désactivé au départ : heure au choix, de 18h à 22h
+- Compteur d'ouvertures anonyme, sur une page de suivi
 - Bouton « Sauvegarder / restaurer »
 - Android : conseille Chrome au lieu de Safari
 

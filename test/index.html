@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="20">
+<meta name="version" content="21">
 <meta name="numero" content="1.1">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
@@ -498,6 +498,13 @@ const prepare = async () => { if (!cleServeur) cleServeur = (await (await fetch(
 // Heures choisies. matin : 0 dès la parution, 11 à 17, -1 désactivé. soir : 0 désactivé, 18 à 22
 const heures = () => { let h = {}; try { h = JSON.parse(localStorage.getItem(CLE + '-heures')) || {}; } catch (e) {} return { matin: [-1, 0, 11, 12, 13, 14, 15, 16, 17].includes(h.matin) ? h.matin : 0, soir: [18, 19, 20, 21, 22].includes(h.soir) ? h.soir : 0 }; };
 const etat = () => ({ serie: S.serie.n, joker: S.serie.j, vu: S.auj ? S.auj.date : null });
+// Suivi anonyme : « j'ouvre », et « première fois aujourd'hui sur ce téléphone ». Une absence de moins de 30 minutes ne compte pas.
+let compteLe = 0;
+async function compte() {
+  if (!SERVEUR || Date.now() - compteLe < 18e5) return; compteLe = Date.now(); let premier = false;
+  try { premier = localStorage.getItem(CLE + '-compte') !== auj(); } catch (e) {}
+  try { const x = await fetch(SERVEUR + '/compte', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ premier, test: TEST }) }); if (x.ok && premier) localStorage.setItem(CLE + '-compte', auj()); } catch (e) {}
+}
 // Le serveur n'est averti d'une ouverture que si une heure choisie en a besoin
 async function signale() { const h = heures(); if (!abonneOk() || !SERVEUR || !(h.soir > 0 || h.matin > 0)) return; try { const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (sub) await poste('/reglages', sub.toJSON(), { ...h, etat: etat() }); } catch (e) {} }
 const regleHeure = async (k, v) => {
@@ -691,7 +698,7 @@ const NOTES = [['1.1', 'janvier 2027', [
   ['Trophées', ['Quatre familles : Régularité, Voyageur, Lecteur et Rigolo, du bronze à l’or', 'Des trophées secrets à découvrir', 'Un joker par semaine : un jour raté ne casse pas ta série', 'Un trophée gagné reste gagné']],
   ['Voyage', ['Un bon plan voyage chaque jeudi, au départ de Lyon, Paris ou Genève', 'Une astuce voyage les six autres jours', '« Ça me tente » pour garder un bon plan et te rappeler les dates', '« Voyage fait » pour débloquer Globe-trotteur']],
   ['Paramètres', ['Une roue crantée en haut de l’accueil', 'Un mode sombre automatique, avec trois styles : Cube lumineux, Nuit douce et Jaune tamisé', 'L’heure de ta notification du matin, au choix', 'Un rappel le soir, si tu veux, pour ne pas perdre ta série', 'L’historique des mises à jour']],
-  ['Et aussi', ['Sauvegarde et restauration de tes données', 'Le radar du dimanche est consacré à la santé', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome']]]],
+  ['Et aussi', ['Sauvegarde et restauration de tes données', 'Le radar du dimanche est consacré à la santé', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome', 'Un compteur d’ouvertures anonyme, pour suivre la vie de l’appli']]]],
   ['1.0', '24 décembre 2026', [['Première version', ['Le journal positif du matin, à lire en 3 minutes', 'Le carnet de découvertes et les blagues à faire défiler', 'Les notifications et le calendrier des rubriques précédentes']]]]];
 const nouveautes = () => [retour(), $('div', 'fav', $('h1', '', 'Historique des mises à jour')), ...NOTES.map(([n, d, g]) => { const c = $('div', 'carte notes', $('p', 'l', d), $('h2', '', 'Version ' + n), g.map(([t, l]) => [$('h3', '', t), $('ul', '', l.map(x => $('li', '', x)))]).flat()); c.style.marginBottom = '12px'; return c; })];
 
@@ -730,7 +737,7 @@ function parametres() {
       v.mode === 'clair' ? null : $('p', '', 'Style du mode sombre'), v.mode === 'clair' ? null : $('div', 'styles', STYLES.map(x => choixDe(btn('', met({ style: x[0], ...(v.mode === 'auto' && !APP.nuit.matches ? { mode: 'sombre' } : {}) }), vign(x), x[1]), v.style === x[0])))),
     $('div', 'pile', ligne('Notifications', resumeNotif(), () => vers('notif')),
       ligne('Sauvegarder / restaurer', 'Pour changer de téléphone', () => vers('sauve')), ligne('Historique des mises à jour', 'Version ' + document.querySelector('meta[name=numero]').content, () => vers('nouv')),
-      ligne('Partager l’appli', '', partage), ligne('Comment installer l’app', '', () => vers('installe'))), TEST ? outilsTest() : null];
+      ligne('Partager l’appli', '', partage), ligne('Comment installer l’app', '', () => vers('installe'))), $('p', 'version', 'Rubrik’Hub compte le nombre d’ouvertures par jour, sans savoir qui ouvre l’appli.'), TEST ? outilsTest() : null];
 }
 
 // Page de test seulement : contenus d'essai et raccourcis pour tout vérifier
@@ -776,7 +783,7 @@ async function charge() {
   try {
     const [e, v, b, essais] = await Promise.all([lire(B + 'editions/derniere.json'), lire(B + 'voyages.json'), lire(B + 'blagues.json').catch(() => []), TEST ? lire('essais.json').catch(() => null) : null]);
     if (essais) contenuTest(e, essais);
-    lire(B + 'serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); signale(); }).catch(() => {});
+    lire(B + 'serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); signale(); compte(); }).catch(() => {});
     S.auj = e; if (!S.arch) S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
     S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
     if (S.vue === 'home') rendre();
