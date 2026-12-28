@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "2026-12-28-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "En baskets",
+   "titre": "À Brioude, une maman lance une course solidaire connectée",
+   "texte": [
+    "Elle veut faire connaître l’épilepsie et les handicaps invisibles. Inscriptions du 2 janvier au 26 mars sur Ouirace, avec un séjour dans les Cévennes à gagner par tirage au sort.",
+    "Trois événements sportifs sont aussi prévus en Haute-Loire et dans le Cantal."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/quand-lamour-dune-maman-deplace-des-montagnes"
+  },
+  {
+   "id": "2026-12-28-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1895",
+   "titre": "28 décembre 1895 : le cinéma fait payer ses premiers billets",
+   "texte": [
+    "Au Grand Café, à Paris, les frères Lumière projettent de courtes scènes de la vie quotidienne.",
+    "Pour la première fois, le public paie sa place pour voir des images animées. Le cinéma est lancé !"
+   ],
+   "src": "History.com (en anglais)",
+   "url": "https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened"
+  },
+  {
+   "id": "2026-12-28-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Elle pousse",
+   "titre": "La tour Eiffel grandit quand il fait chaud",
+   "texte": [
+    "Le métal se dilate avec la chaleur. Entre le grand froid et la canicule, la tour peut gagner environ 15 cm.",
+    "L’hiver, elle se tasse à nouveau. Une raison de plus de la visiter en été !"
+   ],
+   "src": "Quartz (en anglais)",
+   "url": "https://qz.com/science-facts-that-sound-fake-but-true"
+  },
+  {
+   "id": "2026-12-28-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Beurk !",
+   "titre": "La myxine fabrique un litre de mucus en un éclair",
+   "texte": [
+    "Ce poisson en forme d’anguille produit un litre de mucus en moins d’un dixième de seconde.",
+    "À ressortir la prochaine fois que quelqu’un se plaint de son rhume."
+   ],
+   "src": "Discover Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+  },
+  {
+   "id": "2026-12-28-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Ça tourne",
+   "titre": "Une étoile fait 716 tours sur elle-même par seconde",
+   "texte": [
+    "Ce pulsar, découvert en 2004, détient le record de vitesse de rotation confirmé.",
+    "Il a détrôné un autre pulsar, « seulement » capable de 642 tours par seconde, en tête depuis 1982."
+   ],
+   "src": "Quartz (en anglais)",
+   "url": "https://qz.com/science-facts-that-sound-fake-but-true"
+  },
+  {
+   "id": "2026-12-28-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Atchoum",
+   "titre": "Pourquoi les poissons vivent-ils dans l’eau salée ?",
+   "texte": [
+    "Parce que l’eau poivrée les fait éternuer !"
+   ],
+   "dessin": [
+    "1f41f",
+    "1f30a"
+   ],
+   "surprise": "1f927"
+  },
+  {
+   "id": "2026-12-28-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Miaou",
+   "titre": "Comment appelle-t-on un chat tombé dans un pot de peinture en décembre ?",
+   "texte": [
+    "Un chat-peint de Noël."
+   ],
+   "dessin": [
+    "1f431",
+    "1f3a8"
+   ],
+   "surprise": "1f384"
+  },
+  {
+   "id": "2026-12-28-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Abracadabra",
+   "titre": "Quel est le comble pour un magicien ?",
+   "texte": [
+    "Se nourrir d’illusions."
+   ],
+   "dessin": [
+    "1f3a9",
+    "1f407"
+   ],
+   "surprise": "1f37d-fe0f"
+  },
+  {
+   "id": "2026-12-28-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Bug géant",
+   "titre": "Pourquoi les éléphants n’utilisent-ils pas d’ordinateur ?",
+   "texte": [
+    "Parce qu’ils ont peur de la souris."
+   ],
+   "dessin": [
+    "1f418",
+    "1f4bb"
+   ],
+   "surprise": "1f401"
+  },
+  {
+   "id": "2026-12-28-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "À la plage",
+   "titre": "Que dit un grain de sable à un autre en arrivant à la plage ?",
+   "texte": [
+    "« Oh là là, c’est bondé aujourd’hui ! »"
+   ],
+   "dessin": [
+    "1f3d6-fe0f",
+    "1f30a"
+   ],
+   "surprise": "1f62e"
+  },
+  {
+   "id": "2026-12-28-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Ton bilan",
+   "titre": "Fais le bilan de ton année en dix minutes",
+   "texte": [
+    "Copie ce prompt : « Aide-moi à faire le bilan de mon année. Pose-moi 6 questions, une par une : fiertés, rencontres, galères, apprentissages. Résume ensuite en 5 lignes, avec 3 envies pour 2027. »",
+    "Réponds à la voix, c’est plus spontané."
+   ]
+  },
+  {
+   "id": "2026-12-28-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Le tigre",
+   "titre": "Au Kazakhstan, une tigresse retrouve la vie sauvage",
+   "texte": [
+    "En août, une tigresse de l’Amour nommée Umit a été relâchée dans la nature, une première depuis plus de 70 ans dans le pays.",
+    "Autre retour en 2026 : 158 jeunes tortues géantes ont rejoint l’île Floreana, aux Galápagos."
+   ],
+   "src": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/28/en-2026-les-energies-renouvelables-et-la-faune-signent-des-victoires-majeures"
+  },
+  {
+   "id": "2026-12-28-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "À réparer",
+   "titre": "Switch 2 : Nintendo vend des batteries de rechange",
+   "texte": [
+    "Elles arrivent au catalogue allemand de pièces détachées : dès 24,99 € pour une manette, 44,99 € pour la console.",
+    "L’Europe imposera des batteries faciles à changer dès février 2027. Vérifie la compatibilité avec ton modèle."
+   ],
+   "src": "S2P Mag",
+   "url": "https://s2pmag.ch/le-brief-tech-du-28-decembre-2026-sk-hynix-accelere-dans-lia-google-renforce-gemini-et-nintendo-mise-sur-la-reparabilite/"
+  },
+  {
+   "id": "2026-12-28-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Piano-voix",
+   "titre": "Michel Jonasz en piano-voix au théâtre du Puy",
+   "texte": [
+    "Le chanteur retrouve le pianiste Jean-Yves d’Angelo pour leur tournée anniversaire.",
+    "Vendredi 15 janvier 2027 à 20h30, au théâtre du Puy-en-Velay. Places dès 10 €."
+   ],
+   "src": "AgendaCulturel",
+   "url": "https://43.agendaculturel.fr/concert/le-puy-en-velay/michel-jonasz-et-jean-yves-d-angelo.html"
+  },
+  {
+   "id": "2026-12-28-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Série noire",
+   "titre": "« Criminal », la BD culte devient une série",
+   "texte": [
+    "Deux amis d’enfance, un braquage qui tourne mal : la série adapte les BD d’Ed Brubaker et Sean Phillips, avec Emilia Clarke et Charlie Hunnam.",
+    "Annoncée sur Prime Video en deux parties, les 13 et 27 janvier. Juste le temps de lire la BD !"
+   ],
+   "src": "Elle Suisse",
+   "url": "https://elle.ch/174257/culture/ces-14-films-et-series-attendus-en-janvier-2027-vont-vous-priver-de-sommeil"
+  },
+  {
+   "id": "2026-12-28-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Logement",
+   "titre": "Loi logement : prochaine étape au Sénat le 13 janvier",
+   "texte": [
+    "Votée par les députés le 16 décembre, elle prévoit notamment 5 milliards d’euros pour lancer la rénovation d’au moins 150 quartiers.",
+    "Rien ne s’applique encore : le gouvernement vise une adoption définitive d’ici fin janvier."
+   ],
+   "src": "Actual Immo",
+   "url": "https://www.actual-immo.fr/loi-logement-mesures-adoptees/"
+  },
+  {
+   "id": "2026-12-28-radar",
+   "k": "radar",
+   "rub": "Mon radar : Apple",
+   "court": "Mise à jour",
+   "titre": "iOS 27.3.1 est là : pense à l’installer",
+   "texte": [
+    "Pas de nouveauté visible, mais des correctifs de sécurité. L’iPad, l’Apple Watch et le HomePod ont aussi leur version.",
+    "Va dans Réglages > Général > Mise à jour logicielle. Lance-la le soir, téléphone branché."
+   ],
+   "src": "MacRumors (en anglais)",
+   "url": "https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes/"
+  },
+  {
+   "id": "2026-12-28-pratique",
+   "k": "pratique",
+   "rub": "Le coin pratique",
+   "court": "Australie",
+   "titre": "Visa vacances-travail en Australie : les règles changent",
+   "texte": [
+    "Ce visa est ouvert aux Français de 18 à 35 ans. Pour une 2e année, il faut désormais s’inscrire à un tirage au sort, jusqu’au 30 juin 2027.",
+    "Dès le 1er mars, il faudra aussi 120 jours de travail régional, contre 88."
+   ],
+   "src": "Service-Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19145"
+  }
+ ]
+}

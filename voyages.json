@@ -622,5 +622,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-riga",
+  "k": "carnet",
+  "titre": "Riga, en Lettonie",
+  "court": "Lettonie",
+  "cherche": "Riga old town skyline",
+  "texte": [
+   "Une capitale au bord de la Daugava, célèbre pour ses façades Art nouveau et sa vieille ville.",
+   "À faire aussi : flâner dans les halles du marché central, d’anciens hangars à zeppelins."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-vianden",
+  "k": "carnet",
+  "titre": "Vianden, au Luxembourg",
+  "court": "Luxembourg",
+  "cherche": "Vianden Castle Luxembourg",
+  "texte": [
+   "Un petit bourg au bord de l’Our, dominé par un grand château médiéval restauré.",
+   "À faire aussi : prendre le télésiège pour voir le château d’en haut."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-suomenlinna",
+  "k": "carnet",
+  "titre": "Suomenlinna, en Finlande",
+  "court": "Finlande",
+  "cherche": "Suomenlinna fortress Helsinki",
+  "texte": [
+   "Une forteresse maritime du XVIIIe siècle bâtie sur des îles, à un quart d’heure de ferry d’Helsinki.",
+   "À faire aussi : pique-niquer sur les remparts face à la mer."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-annecy",
+  "k": "carnet",
+  "titre": "Annecy, en France",
+  "court": "France",
+  "cherche": "Annecy Palais de l'Isle",
+  "texte": [
+   "Une vieille ville traversée de canaux, au bord d’un lac entouré de montagnes.",
+   "À faire aussi : faire le tour du lac à vélo."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-luang-prabang",
+  "k": "carnet",
+  "titre": "Luang Prabang, au Laos",
+  "court": "Laos",
+  "cherche": "Luang Prabang Wat Xieng Thong",
+  "texte": [
+   "Une ancienne capitale royale au bord du Mékong, pleine de temples dorés et de maisons coloniales.",
+   "À faire aussi : se baigner aux cascades de Kuang Si."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
