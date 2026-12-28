@@ -4,7 +4,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import { chiffre, jeton, nouvelleCle } from './push.js';
 import { rappel } from './rappel.js';
-import { page } from './suivi.js';
+import { page, totaux } from './suivi.js';
 
 const APPLI = 'https://jbertrand43-cell.github.io', EDITION = APPLI + '/rubrikhub/editions/derniere.json';
 const HOTES = /^(web\.push\.apple\.com|[a-z0-9-]+\.push\.apple\.com|fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|[a-z0-9-]+\.notify\.windows\.com)$/;
@@ -43,6 +43,7 @@ export class Hub extends DurableObject {
   async fetch(req) {
     const p = new URL(req.url).pathname;
     if (req.method === 'GET' && p === '/cle') return json({ cle: (await this.cles()).pub });
+    if (req.method === 'GET' && p === '/suivi.json') return new Response(JSON.stringify(totaux(this.sql.exec('SELECT * FROM suivi ORDER BY jour DESC LIMIT 60').toArray(), aujourdhui())), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
     if (req.method === 'GET' && p === '/suivi') return new Response(page(this.sql.exec('SELECT * FROM suivi ORDER BY jour DESC LIMIT 60').toArray(), aujourdhui()), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
     if (req.method !== 'POST') return json({ erreur: 'introuvable' }, 404);
     const t = await req.text(); if (t.length > 3000) return json({ erreur: 'trop long' }, 413);

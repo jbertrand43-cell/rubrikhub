@@ -1,4 +1,10 @@
 // Page de suivi : des totaux par jour, rien d'autre
+// Les mêmes totaux pour le widget, du plus ancien au plus récent
+export function totaux(l, auj) {
+  const jours = Array.from({ length: 14 }, (_, i) => new Date(Date.parse(auj + 'T12:00:00Z') - (13 - i) * 864e5).toISOString().slice(0, 10));
+  const serie = t => jours.map(j => { const x = l.find(y => y.jour === j && y.test === t); return { jour: j, ouvertures: x ? x.ouvertures : 0, telephones: x ? x.telephones : 0 }; });
+  return { jour: auj, officiel: serie(0), test: serie(1) };
+}
 export function page(l, auj) {
   const jours = Array.from({ length: 14 }, (_, i) => new Date(Date.parse(auj + 'T12:00:00Z') - i * 864e5).toISOString().slice(0, 10));
   const v = (j, t) => l.find(x => x.jour === j && x.test === t) || { ouvertures: 0, telephones: 0 };
