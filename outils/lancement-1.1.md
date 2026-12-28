@@ -22,9 +22,9 @@ La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jus
 
 Ces contenus ne doivent pas arriver dans `editions/` avant le lancement : la 1.0 les afficherait mal.
 
-## Adresse principale : https://rubrikhub.github.io/
+## Adresse grand public : https://rubrikhub.github.io/
 
-Depuis le 28 décembre 2026, c'est l'adresse à partager et à mettre à jour en premier. L'adresse d'origine reste en ligne pour ses lecteurs actuels.
+L'adresse d'origine est celle des amis et reste en service. Les deux reçoivent toujours les mêmes mises à jour, en même temps.
 
 Dépôt `rubrikhub/rubrikhub.github.io` (depuis le 28 décembre 2026) : une copie de l'appli, sans `outils/`, `serveur/`, `test/` ni historique. À mettre à jour à chaque nouvelle version, en même temps que l'appli d'origine.
 

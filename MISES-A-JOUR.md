@@ -1,5 +1,11 @@
 # Suivi des mises à jour
 
+**Trois adresses, chaque mise à jour va partout**
+
+- Amis : https://jbertrand43-cell.github.io/rubrikhub/ (reste en service)
+- Grand public : https://rubrikhub.github.io/
+- Test, pour le propriétaire : l'adresse des amis suivie de `test/`. Une nouveauté y passe d'abord, puis va aux deux autres en même temps.
+
 **Numérotation**
 
 - Correctif : +0.01 (1.01, 1.02… puis 1.11, 1.12 après la 1.1)
@@ -28,7 +34,7 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Bouton « Sauvegarder / restaurer »
 - Android : conseille Chrome au lieu de Safari
 
-## 1.03 (28 décembre 2026, sur https://rubrikhub.github.io/)
+## 1.03 (28 décembre 2026)
 
 - Page « Confidentialité et mentions légales », reliée à l'accueil et aux notifications
 - Police Inter hébergée avec l'appli : plus d'appel à Google Fonts
