@@ -19,3 +19,12 @@ La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jus
 - Pas de radar : la rubrique est en pause depuis la 1.02 (28 décembre 2026), ne pas la remettre dans les consignes du matin.
 
 Ces contenus ne doivent pas arriver dans `editions/` avant le lancement : la 1.0 les afficherait mal.
+
+## Seconde adresse publique : https://rubrikhub.github.io/
+
+Dépôt `rubrikhub/rubrikhub.github.io` (depuis le 28 décembre 2026) : une copie de l'appli, sans `outils/`, `serveur/`, `test/` ni historique. À mettre à jour à chaque nouvelle version, en même temps que l'appli d'origine.
+
+- Copier : `index.html`, `sw.js`, `manifest.webmanifest`, `serveur.json`, `blagues.json`, `voyages.json`, `editions/`, `dessins/`, les icônes.
+- Dans son `index.html`, remplacer l'adresse du calendrier par `repos/rubrikhub/rubrikhub.github.io/contents`.
+- N'y écrire ni l'adresse ni le nom du dépôt d'origine.
+- Les éditions sont copiées chaque matin par la même tâche.
