@@ -23,6 +23,10 @@ Rien de tout cela n'est encore dans l'application. Les budgets et les délais so
 
 - Face de cube à 9 cases, en bronze, argent ou or
 - Symbole au centre : flamme (Régularité), globe (Voyageur), journal (Lecteur), visage qui rit (Rigolo)
+- Trophées uniques, toujours en or : valise (Globe-trotteur), cadeau (édition de Noël), carte du monde (10 pays)
+- Trophée secret pas encore trouvé : point d'interrogation gris
+- Le symbole reste le même en bronze, argent et or : seule la couleur des cases change
+- Dessins Fluent 3D, comme pour les blagues : 1f525, 1f30d, 1f4f0, 1f602, 1f9f3, 1f381, 1f5fa-fe0f, 2753
 - Grisé au départ, puis les cases s'allument selon la progression
 
 ## 2. Bon plan voyage
