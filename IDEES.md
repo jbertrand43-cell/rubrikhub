@@ -130,3 +130,20 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 - Bon plan voyage : visible pendant ses 2 premières parutions
 - Aussi sur « Mes trophées »
 - Rien pour une première installation
+
+## 7. Mode sombre (prévu pour la 1.2)
+
+- Réglage « Apparence » à trois choix : Automatique (suit le téléphone), Clair, Sombre
+- Trois styles sombres au choix :
+  - A. Cube lumineux : fond noir, cadre du cube jaune, cases sombres
+  - B. Nuit douce : noir et gris, jaune seulement sur la date et l'onglet actif
+  - C. Jaune tamisé : fond brun doré, cases brun foncé, textes crème
+- Le choix du style apparaît avec Automatique ou Sombre, avec un petit aperçu de chacun
+- Le choix reste sur le téléphone et fait partie de la sauvegarde
+- Écrans à revoir : accueil, articles, carnet, blagues, calendrier, trophées, fenêtres, schémas d'installation
+
+| Style | Fond | Cube | Cases | Texte | Pastille de la date |
+|---|---|---|---|---|---|
+| A | #111111 | #F9D74F | #1E1E1E | #FFFFFF | #111111, texte jaune |
+| B | #151515 | #000000 | #2A2A2A | #F5F2E8 | #F9D74F |
+| C | #4A3C0A | #15120A | #2C2512 | #FBF0C4 | #E3BE3A |
