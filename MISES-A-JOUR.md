@@ -18,6 +18,9 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Radar du dimanche consacré à la santé
 - Fenêtre « Rubrik'Hub évolue ! » et page des nouveautés dans l'appli
 - Étiquette rouge « NOUVEAU » la première semaine
+- Page « Paramètres » (roue crantée en haut de l'accueil)
+- Mode sombre : Automatique, Clair ou Sombre, avec trois styles (Cube lumineux, Nuit douce, Jaune tamisé)
+- Historique des mises à jour dans les Paramètres
 - Bouton « Sauvegarder / restaurer »
 - Android : conseille Chrome au lieu de Safari
 

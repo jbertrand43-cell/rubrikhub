@@ -121,7 +121,7 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 - Deux boutons : « Voir toutes les nouveautés » (patch note dans l'appli) et « C'est parti ! »
 - Ne revient pas si le patch note a été ouvert
 - Rien pour une première installation, ni pour un correctif
-- Lien permanent vers le patch note en bas de l'appli
+- Patch notes toujours accessibles dans Paramètres, « Historique des mises à jour »
 
 ## 6. Étiquette « NOUVEAU »
 
@@ -131,7 +131,7 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 - Aussi sur « Mes trophées »
 - Rien pour une première installation
 
-## 7. Mode sombre (prévu pour la 1.2)
+## 7. Mode sombre (dans la 1.1)
 
 - Réglage « Apparence » à trois choix : Automatique (suit le téléphone), Clair, Sombre
 - Trois styles sombres au choix :
@@ -148,12 +148,12 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 | B | #151515 | #000000 | #2A2A2A | #F5F2E8 | #F9D74F |
 | C | #4A3C0A | #15120A | #2C2512 | #FBF0C4 | #E3BE3A |
 
-## 8. Page « Paramètres » (prévue pour la 1.2)
+## 8. Page « Paramètres » (dans la 1.1)
 
-- Accès à trancher : roue crantée en haut à droite de l'accueil (proposé), ou 5e onglet en bas
+- Accès : roue crantée en haut à droite de l'accueil
 - Apparence : Automatique, Clair ou Sombre, puis les trois styles sombres A, B et C en aperçu ; le changement s'applique tout de suite
 - Notifications du matin
 - Sauvegarder / restaurer
-- Partager l'appli, comment installer l'app
-- Nouveautés et numéro de version
-- Le bas de l'accueil est allégé : ces boutons n'y sont plus
+- Partager l'appli, comment installer l'app (aussi gardés en bas de l'accueil)
+- Historique des mises à jour (patch notes) et numéro de version
+- Bas de l'accueil : partager et installer restent ; « M'avertir chaque matin » disparaît une fois activé
