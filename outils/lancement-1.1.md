@@ -7,6 +7,7 @@ La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jus
 1. Copier `test/index.html` sur `index.html` (même fichier : il reconnaît tout seul le dossier `test/`). Vérifier que `meta version` est plus grand que celui en ligne et que `meta numero` vaut `1.1`.
 2. Dans `MISES-A-JOUR.md`, remplacer « 1.1 (en préparation, pas encore disponible) » par « 1.1 (6 janvier 2027) ».
 3. Compléter les consignes de l'édition du matin (voir ci-dessous) et créer la préparation du bon plan, le mercredi soir.
+   Le serveur de notifications est déjà à jour (28 décembre 2026) : rien à y changer le jour J. `test/sw.js` est une copie de `sw.js`, la racine garde le sien.
 4. Préparer le premier bon plan, publié le jeudi 7 janvier.
 
 `BONPLAN_NEUF` dans le code = date de la 2e parution du bon plan (14 janvier 2027). À décaler si le lancement bouge.

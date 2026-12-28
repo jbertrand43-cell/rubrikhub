@@ -1,12 +1,18 @@
 // Rubrik'Hub : retient les téléphones abonnés et leur envoie la notification du matin.
-// On ne garde que l'adresse technique de notification, sans nom, e-mail ni adresse IP.
+// On ne garde que l'adresse technique de notification et les heures choisies, sans nom, e-mail ni adresse IP.
+// Si le rappel du soir ou une heure tardive est choisi : aussi le dernier jour d'ouverture et la série en cours.
 import { DurableObject } from 'cloudflare:workers';
 import { chiffre, jeton, nouvelleCle } from './push.js';
+import { rappel } from './rappel.js';
 
 const APPLI = 'https://jbertrand43-cell.github.io', EDITION = APPLI + '/rubrikhub/editions/derniere.json';
 const HOTES = /^(web\.push\.apple\.com|[a-z0-9-]+\.push\.apple\.com|fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|[a-z0-9-]+\.notify\.windows\.com)$/;
 const MAX = 500, LOT = 20;
 const aujourdhui = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
+const heure = () => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
+const entier = (v, a, b) => Number.isInteger(v) && v >= a && v <= b;
+// Colonnes ajoutées avec la 1.1. matin : 0 dès la parution, 11 à 17 heure choisie, -1 désactivé. soir : 0 désactivé, 18 à 22.
+const AJOUTS = { matin: 'INTEGER DEFAULT 0', soir: 'INTEGER DEFAULT 0', faitsoir: 'TEXT', jour: 'TEXT', serie: 'INTEGER DEFAULT 0', joker: 'INTEGER', dits: 'INTEGER DEFAULT 0', vu: 'TEXT' };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
 
 export default {
@@ -20,13 +26,15 @@ export default {
     r = new Response(r.body, r); for (const k in cors) r.headers.set(k, cors[k]);
     return r;
   },
-  async scheduled(_, env) { await env.HUB.get(env.HUB.idFromName('hub')).matin(); }
+  async scheduled(_, env) { await env.HUB.get(env.HUB.idFromName('hub')).passage(); }
 };
 
 export class Hub extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env); this.sql = ctx.storage.sql;
     this.sql.exec('CREATE TABLE IF NOT EXISTS abonnes (adresse TEXT PRIMARY KEY, cle TEXT, auth TEXT, fait TEXT, essai INTEGER DEFAULT 0)');
+    const la = this.sql.exec('PRAGMA table_info(abonnes)').toArray().map(c => c.name);
+    for (const c in AJOUTS) if (!la.includes(c)) this.sql.exec(`ALTER TABLE abonnes ADD COLUMN ${c} ${AJOUTS[c]}`);
   }
   async cles() { let c = await this.ctx.storage.get('cles'); if (!c) { c = await nouvelleCle(); await this.ctx.storage.put('cles', c); } return c; }
   async fetch(req) {
@@ -45,8 +53,10 @@ export class Hub extends DurableObject {
       if (this.sql.exec('SELECT count(*) n FROM abonnes').one().n >= MAX) return json({ erreur: 'complet' }, 503);
       const e = await this.edition().catch(() => null);
       this.sql.exec('INSERT INTO abonnes (adresse, cle, auth, fait) VALUES (?, ?, ?, ?) ON CONFLICT(adresse) DO UPDATE SET cle = excluded.cle, auth = excluded.auth', adresse, k.p256dh, k.auth, e ? e.date : '');
+      if (d.etat) this.regle(adresse, d);
       return json({ ok: true });
     }
+    if (p === '/reglages') return this.regle(adresse, d) ? json({ ok: true }) : json({ erreur: 'inconnu' }, 404);
     if (p === '/essai') {
       const a = this.sql.exec('SELECT * FROM abonnes WHERE adresse = ?', adresse).toArray()[0];
       if (!a) return json({ erreur: 'inconnu' }, 404);
@@ -58,17 +68,39 @@ export class Hub extends DurableObject {
     return json({ erreur: 'introuvable' }, 404);
   }
   async edition() { const r = await fetch(EDITION + '?t=' + Date.now()); if (!r.ok) throw new Error(r.status); return r.json(); }
+  async passage() { await this.matin().catch(() => 0); await this.soir(); }
   async matin() {
-    const jour = aujourdhui(), l = this.sql.exec('SELECT * FROM abonnes WHERE fait IS NOT ? LIMIT ?', jour, LOT).toArray();
+    const jour = aujourdhui(), h = heure();
+    // Heure tardive choisie et édition déjà ouverte : inutile de prévenir
+    this.sql.exec('UPDATE abonnes SET fait = ? WHERE matin > 0 AND vu = ? AND fait IS NOT ?', jour, jour, jour);
+    const l = this.sql.exec('SELECT * FROM abonnes WHERE fait IS NOT ? AND matin >= 0 AND matin <= ? LIMIT ?', jour, h, LOT).toArray();
     if (!l.length) return 0;
     const e = await this.edition(); if (e.date !== jour) return 0;
     const t = k => (e.items.find(x => x.k === k) || {}).titre, body = [t('hl'), t('bonne') || t('tech')].filter(Boolean).join(' • ') || 'La nouvelle édition est arrivée.';
     for (const a of l) { const c = await this.envoie(a, { title: 'Ton édition est prête !', body }).catch(() => 0); if (c >= 200 && c < 300 || c >= 400 && c < 429) this.sql.exec('UPDATE abonnes SET fait = ? WHERE adresse = ?', jour, a.adresse); }
     return l.length;
   }
-  async envoie(a, msg) {
+  async soir() {
+    const jour = aujourdhui(), h = heure(); if (h < 18 || h > 22) return 0;
+    const l = this.sql.exec('SELECT * FROM abonnes WHERE soir > 0 AND soir <= ? AND faitsoir IS NOT ? AND jour IS NOT ? LIMIT ?', h, jour, jour, LOT).toArray();
+    for (const a of l) {
+      const m = rappel(a, jour), c = m ? await this.envoie(a, { title: m.title, body: m.body }, 10800).catch(() => 0) : 200;
+      if (c >= 200 && c < 300 || c >= 400 && c < 429) this.sql.exec('UPDATE abonnes SET faitsoir = ?, dits = ? WHERE adresse = ?', jour, m ? m.dits : a.dits, a.adresse);
+    }
+    return l.length;
+  }
+  // Heures choisies et, seulement si elles en ont besoin, dernière ouverture et série
+  regle(adresse, d) {
+    const a = this.sql.exec('SELECT * FROM abonnes WHERE adresse = ?', adresse).toArray()[0]; if (!a) return false;
+    const matin = d.matin === 0 || d.matin === -1 || entier(d.matin, 11, 17) ? d.matin : a.matin, soir = d.soir === 0 || entier(d.soir, 18, 22) ? d.soir : a.soir, e = d.etat || {};
+    if (soir > 0 || matin > 0) this.sql.exec('UPDATE abonnes SET matin = ?, soir = ?, jour = ?, serie = ?, joker = ?, vu = ?, dits = 0 WHERE adresse = ?', matin, soir, aujourdhui(),
+      entier(e.serie, 0, 9999) ? e.serie : 0, entier(e.joker, 0, 99999) ? e.joker : null, /^\d{4}-\d\d-\d\d$/.test(e.vu) ? e.vu : null, adresse);
+    else this.sql.exec('UPDATE abonnes SET matin = ?, soir = 0, jour = NULL, serie = 0, joker = NULL, vu = NULL, dits = 0, faitsoir = NULL WHERE adresse = ?', matin, adresse);
+    return true;
+  }
+  async envoie(a, msg, ttl = 36000) {
     const c = await this.cles(), r = await fetch(a.adresse, { method: 'POST', body: await chiffre(JSON.stringify(msg), a.cle, a.auth),
-      headers: { 'content-encoding': 'aes128gcm', 'content-type': 'application/octet-stream', ttl: '36000', urgency: 'normal', authorization: await jeton(new URL(a.adresse).origin, c, APPLI + '/rubrikhub/') } });
+      headers: { 'content-encoding': 'aes128gcm', 'content-type': 'application/octet-stream', ttl: String(ttl), urgency: 'normal', authorization: await jeton(new URL(a.adresse).origin, c, APPLI + '/rubrikhub/') } });
     if (r.status === 404 || r.status === 410) this.sql.exec('DELETE FROM abonnes WHERE adresse = ?', a.adresse);
     return r.status;
   }

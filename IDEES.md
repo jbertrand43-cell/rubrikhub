@@ -157,3 +157,11 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 - Partager l'appli, comment installer l'app (aussi gardés en bas de l'accueil)
 - Historique des mises à jour (patch notes) et numéro de version
 - Bas de l'accueil : partager et installer restent ; « M'avertir chaque matin » disparaît une fois activé
+
+## 9. Heures des notifications (dans la 1.1)
+
+- Matin : dès la parution (vers 10h), de 11h à 17h, ou désactivée. À partir de 11h, rien si l'édition du jour a déjà été ouverte.
+- Soir : désactivé au départ, de 18h à 22h. Part seulement si l'appli n'a pas été ouverte de la journée.
+- Série en cours (2 jours ou plus), joker déjà utilisé : « Ta série de X jours s'arrête ce soir ! »
+- Série en cours, joker disponible : « Ta série de X jours t'attend »
+- Pas de série : « Tu te souviens de nous ? » après 3 jours d'absence, puis une semaine plus tard, puis plus rien
