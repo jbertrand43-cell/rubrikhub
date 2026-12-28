@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="21">
+<meta name="version" content="22">
 <meta name="numero" content="1.1">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
@@ -178,6 +178,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 #msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--bt);color:var(--btx);border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
 #msg:empty{display:none}
 .choixh{display:grid;gap:8px;font-size:17px}.menu{appearance:none;-webkit-appearance:none;width:100%;min-height:54px;border:2px solid var(--bord);border-radius:18px;padding:0 44px 0 16px;font:inherit;font-weight:600;color:var(--texte);background:linear-gradient(45deg,transparent 50%,var(--texte) 50%) right 25px center/8px 8px no-repeat,linear-gradient(-45deg,transparent 50%,var(--texte) 50%) right 17px center/8px 8px no-repeat,var(--case)}
+.date{display:flex;align-items:center;line-height:1.2;padding-right:16px;background:var(--case)}.date::-webkit-date-and-time-value{text-align:left}.li span span{font-weight:700}
 .modes{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:4px;padding:5px;border-radius:29px;background:var(--nav)}.modes button{min-height:48px;border:0;border-radius:24px;background:none;color:var(--navx);font-size:15px;font-weight:700;padding:0 4px}.modes [aria-pressed=true]{background:var(--acc);color:var(--accx)}
 .styles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.styles button{border:3px solid transparent;border-radius:20px;background:var(--pale);padding:8px 6px 10px;display:grid;gap:8px;justify-items:center;align-content:start;font-size:14px;line-height:1.2;font-weight:700}.styles [aria-pressed=true]{border-color:var(--acc)}
 :root:not([data-s]) .styles [aria-pressed=true]{border-color:#111}
@@ -278,7 +279,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, S.arch ? null : carteTrophees(), $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), abonneOk() ? null : btn('gros cloche', () => vers('notif'), 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content + (TEST ? ' (test)' : '')));
+  out.push(g, S.arch ? null : carteTrophees(), S.arch ? null : carteVoyage(), $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), abonneOk() ? null : btn('gros cloche', () => vers('notif'), 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content + (TEST ? ' (test)' : '')));
   return out;
 }
 
@@ -322,7 +323,7 @@ function article() {
   if (x.k === 'bonplan') c.append(actionsVoyage(x));
   else c.append($('div', 'act', tri ? btn('', () => passe(x), 'Je passe mon tour') : null, j));
   const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[i + 1];
-  const corps = [$('div', 'haut', versAccueil(), S.de === 'home' ? null : btn('retour clair', () => vers(S.de), S.de === 'swipe' ? 'Retour aux cartes' : 'Retour à J’aime')), c];
+  const corps = [$('div', 'haut', versAccueil(), S.de === 'home' ? null : btn('retour clair', () => vers(S.de), S.de === 'swipe' ? 'Retour aux cartes' : S.de === 'voyages' ? 'Mes voyages' : 'Retour à J’aime')), c];
   if (S.de !== 'home') return corps;
   const va = () => (n ? ouvre(n) : vers('fin'));
   return [tourne($('div', 'page', corps, btn('suiv', va, $('div', '', $('span', 'l', n ? 'Rubrique suivante' : 'C’était la dernière rubrique'), $('span', '', n ? nom(n) : 'Terminer')), svg(DOIGT))), va, avantK(x.k))];
@@ -332,9 +333,9 @@ function favoris() {
   const l = [...S.aimes.values()].sort((a, b) => (b.le || 0) - (a.le || 0)).map(a => trouve(a.id) || a.item).filter(Boolean);
   const g = (t, f, m) => { const s = $('section', '', $('h2', '', t)), z = l.filter(f); if (!z.length) s.append($('p', '', m));
     z.forEach(x => s.append(btn('li', () => ouvre(x, 'fav'), x.k === 'carnet' ? image(x) : null, $('span', '', $('b', '', x.titre), x.k === 'carnet' ? (x.court || '') : TRI[x.k] ? (x.texte || [])[0] || '' : nom(x))))); return s; };
-  const tv = $('section', '', $('h2', '', 'Voyages qui me tentent')), lv = [...S.tente.values()].sort((a, b) => b.le - a.le);
-  if (!lv.length) tv.append($('p', '', 'Touche « Ça me tente » sur un bon plan voyage pour le retrouver ici.'));
-  lv.forEach(t => tv.append(btn('li', () => ouvre(t.item, 'fav'), image(t.item), $('span', '', $('b', '', t.item.titre), t.fait ? 'Voyage fait ✓' : (t.item.v || {}).depart || ''))));
+  const lv = [...aVenir(), ...[...S.tente.values()].filter(t => !t.du && !t.fait)], tv = $('section', '', $('h2', '', 'Mes voyages'));
+  if (!S.tente.size) tv.append($('p', '', 'Sur un bon plan voyage, touche « Ça me tente » ou « Prévoir ce voyage » pour le retrouver ici.'));
+  else tv.append(...lv.slice(0, 3).map(ligneVoyage), btn('li', () => vers('voyages'), $('span', '', $('b', '', 'Voir tous mes voyages ›'))));
   return [$('div', 'fav', $('h1', '', 'Mes coups de cœur'), $('div', 'pile', tv,
     g('Voyages', x => x.k === 'carnet', 'Aime une destination pour la retrouver ici.'),
     g('Anecdotes à ressortir', x => x.k === 'svs', 'Aucune anecdote pour l’instant.'),
@@ -485,7 +486,7 @@ function calendrier() {
       $('div', 'legende', $('span', '', svg(COCHE), 'Lue en entier'), $('span', '', $('b', 'vide1'), 'Pas encore lue')))];
 }
 const ICONES = { home: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="12" height="9" rx="2.5"/><circle cx="19" cy="6.5" r="3.6"/><rect x="2" y="13" width="9" height="9" rx="2.5"/><rect x="13" y="13" width="9" height="9" rx="2.5"/></svg>', troph: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.500H17V9.500A5 5 0 0 1 7 9.500ZM7 5H3.500C3.500 8.500 5 10 7.300 10.300M17 5H20.500C20.500 8.500 19 10 16.700 10.300M12 14.500V18M8 20.500H16"/></svg>', cal: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 2.5V7M16 2.5V7M8.5 14L11 16.5L15.5 11.5"/></svg>' };
-const onglets = () => { const n = S.aimes.size + S.tente.size, o = (v, ic, t, f) => { const b = btn('', f || (() => vers(v)), ic, t); if (S.vue === v && !(v === 'home' && S.arch)) b.setAttribute('aria-current', 'page'); return b; };
+const onglets = () => { const n = S.aimes.size + S.tente.size, o = (v, ic, t, f) => { const b = btn('', f || (() => vers(v)), ic, t); if ((S.vue === v || v === 'fav' && ['voyages', 'plan'].includes(S.vue)) && !(v === 'home' && S.arch)) b.setAttribute('aria-current', 'page'); return b; };
   const e = $('nav', 'onglets', o('home', svg(ICONES.home), 'Aujourd’hui', aujourdhui), o('cal', svg(ICONES.cal), 'Précédentes'), o('troph', svg(ICONES.troph), 'Trophées'), o('fav', coeur('currentColor', 'currentColor'), n ? `J’aime (${n})` : 'J’aime')); e.setAttribute('aria-label', 'Navigation'); return e; };
 
 // Notification du matin : le téléphone s'inscrit auprès du petit serveur (dossier serveur/)
@@ -545,7 +546,7 @@ function notif() {
   return [retour(), c];
 }
 const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: OFFICIEL }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
-function rendre() { valide(); app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : S.vue === 'troph' ? pageTrophees() : S.vue === 'nouv' ? nouveautes() : S.vue === 'param' ? parametres() : S.vue === 'sauve' ? sauvegarde() : accueil()).concat(['home', 'cal', 'fav', 'troph'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
+function rendre() { valide(); app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : S.vue === 'voyages' ? mesVoyages() : S.vue === 'plan' ? planVoyage() : S.vue === 'troph' ? pageTrophees() : S.vue === 'nouv' ? nouveautes() : S.vue === 'param' ? parametres() : S.vue === 'sauve' ? sauvegarde() : accueil()).concat(['home', 'cal', 'fav', 'troph', 'voyages', 'plan'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
 
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton téléphone et réessaie.');
 async function aime(x, sans) {
@@ -627,7 +628,7 @@ function verifie() {
 
 // Fenêtres par-dessus l'appli, une à la fois
 const attente = []; let boite = null;
-function montre(f) { attente.push(f); if (!boite) prochaine(); }
+function montre(f) { document.getElementById('msg').textContent = ''; attente.push(f); if (!boite) prochaine(); }
 function prochaine() {
   const f = attente.shift(); app.inert = !!f; if (!f) { boite = null; return; }
   boite = $('div', 'boite', f()); boite.tabIndex = -1; boite.setAttribute('role', 'dialog'); boite.setAttribute('aria-modal', 'true'); boite.setAttribute('aria-label', boite.querySelector('h1').textContent);
@@ -683,12 +684,71 @@ function actionsVoyage(x) {
   const t = S.tente.get(x.id), bascule = f => () => { const av = S.tente.get(x.id); f(); try { garde(); } catch (e) { if (av) S.tente.set(x.id, av); else S.tente.delete(x.id); rate(); } rendre(); };
   const a = btn(t ? 'oui' : '', bascule(() => t ? S.tente.delete(x.id) : S.tente.set(x.id, { id: x.id, le: Date.now(), fait: 0, item: JSON.parse(JSON.stringify(x)) })), coeur(t ? 'currentColor' : 'none', 'currentColor'), 'Ça me tente'); a.setAttribute('aria-pressed', !!t);
   const b = t ? btn(t.fait ? 'oui' : '', bascule(() => S.tente.set(x.id, { ...t, fait: t.fait ? 0 : Date.now() })), t.fait ? 'Voyage fait ✓' : 'Voyage fait') : null; if (b) b.setAttribute('aria-pressed', !!t.fait);
-  return $('div', 'fiche', $('div', 'act', a, b), t && !t.fait ? $('p', 'l', 'Les deux dates te seront rappelées ici, à l’ouverture de l’appli.') : null);
+  if (t && t.du) a.onclick = () => dire('Ce voyage est prévu. Tu peux le retirer depuis « Mes voyages ».');
+  return $('div', 'fiche', btn('gros', () => { if (t && t.du) { S.id = x.id; vers('plan'); } else prevoir(x); }, t && t.du ? 'Voir mon voyage prévu' : 'Prévoir ce voyage'), btn('gros clair', () => copieVoyage(x), 'Copier le programme'), $('div', 'act', a, b), t && !t.fait && !t.du ? $('p', 'l', 'Les dates conseillées te seront rappelées à l’ouverture de l’appli.') : null);
 }
+// Mes voyages : un bon plan, tes dates, et le programme calé dessus. Rangé avec les voyages qui te tentent.
+const plusJ = (d, n) => { const x = jour(d); x.setDate(x.getDate() + n); return iso(x); };
+const plage = (a, b) => { const f = (d, o) => jour(d).toLocaleDateString('fr-FR', o).replace(/^1 /, '1er '), an = { day: 'numeric', month: 'long', year: 'numeric' };
+  return a === b ? 'le ' + f(a, an) : `du ${a.slice(0, 7) === b.slice(0, 7) ? f(a, { day: 'numeric' }).replace(/^1$/, '1er') : f(a, a.slice(0, 4) === b.slice(0, 4) ? { day: 'numeric', month: 'long' } : an)} au ${f(b, an)}`; };
+const quand = t => { const n = jn(t.du) - jn(auj()), m = jn(t.au) - jn(auj()); return m < 0 ? 'Terminé' : n <= 0 ? 'C’est maintenant !' : n === 1 ? 'C’est demain !' : `Dans ${n} jours`; };
+const prevus = () => [...S.tente.values()].filter(t => t.du && t.au).sort((a, b) => a.du < b.du ? -1 : a.du > b.du ? 1 : 0);
+const aVenir = () => prevus().filter(t => !t.fait && t.au >= auj());
+// Le programme jour par jour prend tes dates ; un programme par étapes garde les siennes
+function programme(v, t) {
+  const l = Array.isArray(v.programme) ? v.programme : [], simple = l.length && l.every(([b]) => /^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|jour \d+)$/i.test(b));
+  if (!t || !t.du || !simple) return l;
+  const n = jn(t.au) - jn(t.du) + 1, nomJ = d => { const s = jour(d).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/ 1 /, ' 1er '); return s[0].toUpperCase() + s.slice(1); };
+  return [...Array.from({ length: Math.max(n, 0) }, (_, i) => [nomJ(plusJ(t.du, i)), l[i] ? l[i][1] : 'Journée libre.']), ...l.slice(n).map(x => ['S’il te reste du temps', x[1]])];
+}
+async function copieVoyage(x) {
+  const v = x.v || {}, t = S.tente.get(x.id), p = [x.titre, t && t.du ? 'Mes dates : ' + plage(t.du, t.au) : v.depart, v.budget && 'Budget : ' + v.budget], b = (h, l) => { if (Array.isArray(l) && l.length) p.push('', h.toUpperCase(), ...l.map(([a, c]) => `• ${a} : ${c}`)); };
+  b('Programme', programme(v, t)); b('Y aller', v.trajets); b('Dormir', v.logements); b('À faire', v.sorties); if (v.table) p.push('', 'À TABLE', v.table); if (v.astuce) p.push('', 'ASTUCE', v.astuce); b('Liens', v.liens);
+  if (v.releve) p.push('', `Prix relevés le ${enLettres(v.releve)} : ils peuvent changer.`);
+  try { await navigator.clipboard.writeText(p.filter(k => k != null && k !== false).join('\n')); dire('Programme copié. Colle-le où tu veux.'); } catch (e) { dire('La copie a échoué. Réessaie.'); }
+}
+function prevoir(x) {
+  const t = S.tente.get(x.id) || {}, v = x.v || {}, champ = val => { const i = $('input', 'menu date'); i.type = 'date'; i.value = val || ''; return i; };
+  const du = champ(t.du || v.du), au = champ(t.au || v.au), err = $('p', 'l'); err.setAttribute('role', 'alert'); let avant = du.value;
+  // Changer le départ décale le retour : la durée est gardée
+  du.onchange = () => { if (du.value && au.value && avant) au.value = plusJ(du.value, Math.max(0, jn(au.value) - jn(avant))); else if (du.value && !au.value) au.value = du.value; avant = du.value; };
+  const ok = () => {
+    if (!/^\d{4}-\d\d-\d\d$/.test(du.value) || !/^\d{4}-\d\d-\d\d$/.test(au.value)) return err.textContent = 'Choisis une date de départ et une date de retour.';
+    if (au.value < du.value) return err.textContent = 'Le retour doit être après le départ.';
+    if (jn(au.value) - jn(du.value) > 90) return err.textContent = 'Trois mois maximum, vérifie tes dates.';
+    const av = S.tente.get(x.id); S.tente.set(x.id, { id: x.id, le: Date.now(), fait: 0, item: JSON.parse(JSON.stringify(x)), ...av, du: du.value, au: au.value });
+    try { garde(); } catch (e) { if (av) S.tente.set(x.id, av); else S.tente.delete(x.id); return rate(); }
+    ferme(() => { S.id = x.id; vers('plan'); dire('C’est dans tes voyages !'); })();
+  };
+  montre(() => $('div', '', $('h1', '', t.du ? 'Changer les dates' : 'Prévoir ce voyage'), $('p', '', x.titre), $('label', 'choixh', $('b', '', 'Départ'), du), $('label', 'choixh', $('b', '', 'Retour'), au), err, $('div', 'boutons', btn('gros', ok, 'Enregistrer'), btn('gros clair', ferme(), 'Annuler'))));
+}
+const ligneVoyage = t => btn('li', () => { if (t.du) { S.id = t.id; vers('plan'); } else ouvre(t.item, 'voyages'); }, image(t.item), $('span', '', $('b', '', t.item.titre), t.du ? plage(t.du, t.au).replace(/^./, c => c.toUpperCase()) : (t.item.v || {}).depart || '', t.fait ? $('span', '', 'Voyage fait ✓') : t.du ? $('span', '', quand(t)) : null));
+function mesVoyages() {
+  const p = prevus(), a = aVenir(), passes = [...p.filter(t => !a.includes(t)).reverse(), ...[...S.tente.values()].filter(t => !t.du && t.fait)], sans = [...S.tente.values()].filter(t => !t.du && !t.fait).sort((x, y) => y.le - x.le);
+  const sec = (t, l, m) => l.length || m ? $('section', '', $('h2', '', t), l.length ? null : $('p', '', m), l.map(ligneVoyage)) : null;
+  return [btn('retour', () => vers('fav'), 'Retour à J’aime'), $('div', 'fav', $('h1', '', 'Mes voyages'), $('div', 'pile', sec('À venir', a, 'Ouvre un bon plan et touche « Prévoir ce voyage » pour choisir tes dates.'), sec('Ça me tente, sans date', sans), sec('Passés', passes)))];
+}
+function planVoyage() {
+  const t = S.tente.get(S.id); if (!t || !t.du) return mesVoyages();
+  const x = t.item, v = x.v || {}, i = image(x), c = $('article', 'carte');
+  const change = f => () => { f(); try { garde(); } catch (e) { S.tente.set(t.id, t); rate(); } rendre(); };
+  if (i) c.append($('div', 'photo entier', i));
+  c.append($('p', 'l', t.fait ? 'Voyage fait ✓' : quand(t)), $('h1', '', x.titre), $('div', 'reperes', $('div', '', $('small', '', 'Mes dates'), $('b', '', plage(t.du, t.au).replace(/^./, k => k.toUpperCase()))), v.budget ? $('div', '', $('small', '', 'Budget'), $('b', '', v.budget)) : null),
+    $('div', 'fiche', $('h2', '', 'Mon programme'), $('ul', '', programme(v, t).map(([a, b]) => $('li', '', $('b', '', a), b)))),
+    $('div', 'boutons', btn('gros', () => copieVoyage(x), 'Copier le programme'), btn('gros clair', () => ouvre(x, 'voyages'), 'Voir la fiche complète'), btn('gros clair', () => prevoir(x), 'Changer les dates'),
+      btn('gros clair', change(() => S.tente.set(t.id, { ...t, fait: t.fait ? 0 : Date.now() })), t.fait ? 'Pas encore fait, finalement' : 'Voyage fait'),
+      btn('gros clair', () => montre(() => $('div', '', $('h1', '', 'Retirer ce voyage ?'), $('p', '', 'Tes dates seront effacées. Un trophée gagné reste gagné.'), $('div', 'boutons', btn('gros', ferme(() => { S.tente.delete(t.id); try { garde(); } catch (e) {} vers('voyages'); }), 'Oui, retirer'), btn('gros clair', ferme(), 'Annuler')))), 'Retirer de mes voyages')));
+  return [btn('retour', () => vers('voyages'), 'Mes voyages'), c];
+}
+const carteVoyage = () => { const t = aVenir()[0]; return t ? btn('gros clair partage', () => vers('voyages'), `Prochain voyage : ${t.item.court}, ${quand(t).replace(/^./, c => c.toLowerCase())}`) : null; };
+
 // Rappels à l'ouverture : congés (les 14 jours avant), puis réservation (une semaine avant et après)
 function rappels() {
   const a = jn(auj()), out = [];
-  for (const { item: x, fait } of S.tente.values()) { const v = x.v; if (fait || !v) continue;
+  for (const { id, item: x, fait, du, au } of S.tente.values()) { const v = x.v; if (fait || !v) continue;
+    if (du && au) { // dates choisies : congés et réservation six semaines avant, départ la dernière semaine, puis le retour
+      const n = jn(du) - a, z = a - jn(au), t = n > 0 && n <= 7 ? (n === 1 ? 'Départ demain !' : `Départ dans ${n} jours !`) : n >= 35 && n <= 42 ? 'Pense à poser tes congés et à réserver.' : z > 0 && z <= 14 ? 'Alors, ce voyage ? Marque-le comme fait.' : null;
+      if (t) out.push(btn('rappel', () => { S.id = id; vers('plan'); }, $('small', '', `${x.court}, ${plage(du, au)}`), t)); continue; }
     const m = v.reserver && Math.abs(a - jn(v.reserver)) <= 7 ? 'C’est le moment de réserver.' : v.conges && jn(v.conges) - a >= 0 && jn(v.conges) - a <= 14 ? `Pose tes congés avant le ${enLettres(v.conges)}.` : null;
     if (m) out.push(btn('rappel', () => ouvre(x, 'fav'), $('small', '', `Ça te tente : ${x.court}, ${(v.depart || '').replace(/^Du/, 'du')}`), m)); }
   return out;
@@ -696,7 +756,7 @@ function rappels() {
 
 const NOTES = [['1.1', 'janvier 2027', [
   ['Trophées', ['Quatre familles : Régularité, Voyageur, Lecteur et Rigolo, du bronze à l’or', 'Des trophées secrets à découvrir', 'Un joker par semaine : un jour raté ne casse pas ta série', 'Un trophée gagné reste gagné']],
-  ['Voyage', ['Un bon plan voyage chaque jeudi, au départ de Lyon, Paris ou Genève', 'Une astuce voyage les six autres jours', '« Ça me tente » pour garder un bon plan et te rappeler les dates', '« Voyage fait » pour débloquer Globe-trotteur']],
+  ['Voyage', ['Un bon plan voyage chaque jeudi, au départ de Lyon, Paris ou Genève', 'Une astuce voyage les six autres jours', '« Ça me tente » pour garder un bon plan et te rappeler les dates', '« Prévoir ce voyage » pour choisir tes dates, avec le programme calé dessus', 'Une page « Mes voyages », classée par date', 'Un bouton pour copier le programme', '« Voyage fait » pour débloquer Globe-trotteur']],
   ['Paramètres', ['Une roue crantée en haut de l’accueil', 'Un mode sombre automatique, avec trois styles : Cube lumineux, Nuit douce et Jaune tamisé', 'L’heure de ta notification du matin, au choix', 'Un rappel le soir, si tu veux, pour ne pas perdre ta série', 'L’historique des mises à jour']],
   ['Et aussi', ['Sauvegarde et restauration de tes données', 'Le radar du dimanche est consacré à la santé', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome', 'Un compteur d’ouvertures anonyme, pour suivre la vie de l’appli']]]],
   ['1.0', '24 décembre 2026', [['Première version', ['Le journal positif du matin, à lire en 3 minutes', 'Le carnet de découvertes et les blagues à faire défiler', 'Les notifications et le calendrier des rubriques précédentes']]]]];

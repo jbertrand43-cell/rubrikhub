@@ -15,7 +15,7 @@ La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jus
 ## Nouveaux contenus d'une édition
 
 - `k` « astuce », `rub` « Astuce voyage », id `<date>-astuce` : tous les jours sauf le jeudi, 2 phrases courtes. Lundi payer moins cher, mardi bagages, mercredi papiers, santé et assurance (source officielle), vendredi escapade près de la Haute-Loire, samedi sur place, dimanche voyager autrement.
-- `k` « bonplan », `rub` « Bon plan voyage » : le jeudi. Copier le contenu de `bonsplans/<date>.json`. Modèle complet : `bonplan` dans `test/essais.json`. Dates `conges`, `reserver` et `releve` au format AAAA-MM-JJ. `lieux` : identifiants de `voyages.json` situés dans la destination.
+- `k` « bonplan », `rub` « Bon plan voyage » : le jeudi. Copier le contenu de `bonsplans/<date>.json`. Modèle complet : `bonplan` dans `test/essais.json`. Dates `du`, `au` (dates conseillées), `conges`, `reserver` et `releve` au format AAAA-MM-JJ. `programme` : pour un programme jour par jour, un jour par ligne, nommé « Vendredi » ou « Jour 1 » (l'appli le cale sur les dates choisies). `lieux` : identifiants de `voyages.json` situés dans la destination.
 - Radar du dimanche : `rub` « Mon radar : Santé », source officielle ou étude reconnue.
 
 Ces contenus ne doivent pas arriver dans `editions/` avant le lancement : la 1.0 les afficherait mal.

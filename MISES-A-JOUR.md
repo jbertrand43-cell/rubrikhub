@@ -14,6 +14,8 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Un joker par semaine ; un trophée gagné reste gagné
 - Bon plan voyage le jeudi, départs de Lyon puis Paris et Genève
 - Boutons « Ça me tente » et « Voyage fait » (trophée Globe-trotteur)
+- « Prévoir ce voyage » : choix des dates, programme calé dessus, page « Mes voyages » classée par date
+- « Copier le programme » d'un bon plan
 - Astuce voyage les six autres jours
 - Radar du dimanche consacré à la santé
 - Fenêtre « Rubrik'Hub évolue ! » et page des nouveautés dans l'appli
