@@ -6,7 +6,8 @@ import { chiffre, jeton, nouvelleCle } from './push.js';
 import { rappel } from './rappel.js';
 import { page, totaux } from './suivi.js';
 
-const APPLI = 'https://jbertrand43-cell.github.io', EDITION = APPLI + '/rubrikhub/editions/derniere.json';
+const SITES = ['https://jbertrand43-cell.github.io', 'https://rubrikhub.github.io']; // adresses autorisées
+const APPLI = SITES[0], EDITION = APPLI + '/rubrikhub/editions/derniere.json';
 const HOTES = /^(web\.push\.apple\.com|[a-z0-9-]+\.push\.apple\.com|fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|[a-z0-9-]+\.notify\.windows\.com)$/;
 const MAX = 500, LOT = 20;
 const aujourdhui = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
@@ -18,11 +19,11 @@ const json = (o, status = 200) => new Response(JSON.stringify(o), { status, head
 
 export default {
   async fetch(req, env) {
-    const cors = { 'access-control-allow-origin': APPLI, 'access-control-allow-methods': 'GET, POST', 'access-control-allow-headers': 'content-type', vary: 'origin' };
+    const site = req.headers.get('origin'), cors = { 'access-control-allow-origin': SITES.includes(site) ? site : APPLI, 'access-control-allow-methods': 'GET, POST', 'access-control-allow-headers': 'content-type', vary: 'origin' };
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
     if (new URL(req.url).pathname === '/') return new Response('Serveur de notifications de Rubrik’Hub : tout est en place.', { headers: { 'content-type': 'text/plain; charset=utf-8' } });
     let r;
-    if (req.method === 'POST' && req.headers.get('origin') !== APPLI) r = json({ erreur: 'origine' }, 403);
+    if (req.method === 'POST' && !SITES.includes(site)) r = json({ erreur: 'origine' }, 403);
     else r = await env.HUB.get(env.HUB.idFromName('hub')).fetch(req);
     r = new Response(r.body, r); for (const k in cors) r.headers.set(k, cors[k]);
     return r;
