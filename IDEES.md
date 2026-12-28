@@ -19,6 +19,12 @@ Rien de tout cela n'est encore dans l'application. Les budgets et les délais so
 - Pas de classement entre amis au début (il faudrait des comptes)
 - À prévoir dans le code : noter les jours de connexion (absents aujourd'hui) et ajouter un vrai compteur de blagues (seules les 600 dernières sont gardées)
 
+**Design des trophées**
+
+- Face de cube à 9 cases, en bronze, argent ou or
+- Symbole au centre : flamme (Régularité), globe (Voyageur), journal (Lecteur), visage qui rit (Rigolo)
+- Grisé au départ, puis les cases s'allument selon la progression
+
 ## 2. Bon plan voyage
 
 Une fiche par semaine, le jeudi, préparée par une tâche programmée à part.
@@ -90,3 +96,33 @@ Principe : proposer assez tôt pour poser ses congés, puis réserver au bon mom
 
 - Android : dans le navigateur d'une autre appli, conseiller Chrome au lieu de Safari
 - Bouton « Sauvegarder / restaurer » pour changer de téléphone sans perdre ses données
+
+## 4. Astuce voyage
+
+Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers, la santé et les droits.
+
+| Jour | Thème |
+|---|---|
+| Lundi | Payer moins cher |
+| Mardi | Bagages |
+| Mercredi | Papiers, santé, assurance |
+| Jeudi | Pas d'astuce : c'est le jour du bon plan voyage |
+| Vendredi | Escapade près de la Haute-Loire |
+| Samedi | Sur place |
+| Dimanche | Voyager autrement |
+
+## 5. Fenêtre « Rubrik'Hub évolue ! »
+
+- S'affiche aux 2 premières ouvertures après une mise à jour, avec 4 nouveautés maximum
+- Deux boutons : « Voir toutes les nouveautés » (patch note dans l'appli) et « C'est parti ! »
+- Ne revient pas si le patch note a été ouvert
+- Rien pour une première installation, ni pour un correctif
+- Lien permanent vers le patch note en bas de l'appli
+
+## 6. Étiquette « NOUVEAU »
+
+- Rouge, texte blanc, à droite de la case
+- Visible 7 jours à partir de la première ouverture de la version, sur chaque téléphone
+- Bon plan voyage : visible pendant ses 2 premières parutions
+- Aussi sur « Mes trophées »
+- Rien pour une première installation

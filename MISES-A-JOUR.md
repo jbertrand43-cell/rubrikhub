@@ -7,6 +7,20 @@
 
 Dans `index.html`, `numero` est la version affichée. `version` est un compteur interne, à augmenter de 1 à chaque mise en ligne : c'est lui qui déclenche la mise à jour sur les téléphones.
 
+## 1.1 (en préparation, pas encore disponible)
+
+- Trophées Régularité, Voyageur, Lecteur et Rigolo (bronze, argent, or) et trophées secrets
+- Page « Mes trophées » avec animation au déblocage
+- Un joker par semaine ; un trophée gagné reste gagné
+- Bon plan voyage le jeudi, départs de Lyon puis Paris et Genève
+- Boutons « Ça me tente » et « Voyage fait » (trophée Globe-trotteur)
+- Astuce voyage les six autres jours
+- Radar du dimanche consacré à la santé
+- Fenêtre « Rubrik'Hub évolue ! » et page des nouveautés dans l'appli
+- Étiquette rouge « NOUVEAU » la première semaine
+- Bouton « Sauvegarder / restaurer »
+- Android : conseille Chrome au lieu de Safari
+
 ## 1.0 (24 décembre 2026)
 
 Première version.
