@@ -29,6 +29,11 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Bouton « Sauvegarder / restaurer »
 - Android : conseille Chrome au lieu de Safari
 
+## 1.01 (28 décembre 2026)
+
+- Compteur d'ouvertures anonyme : un total par jour, sans savoir qui ouvre l'appli
+- Correction : les mots longs ne sont plus coupés dans les petites cases
+
 ## 1.0 (24 décembre 2026)
 
 Première version.

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="15">
-<meta name="numero" content="1.0">
+<meta name="version" content="16">
+<meta name="numero" content="1.01">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -36,7 +36,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .l{font-size:13px;line-height:1.2;font-weight:600;color:var(--g)}
 .h{font-size:18px;line-height:1.2;font-weight:700;overflow-wrap:break-word}
 .c1 .h{font-size:17px}
-.k{font-size:23px;line-height:1.05;font-weight:800;letter-spacing:-.4px}
+.k{font-size:23px;line-height:1.05;font-weight:800;letter-spacing:-.4px;overflow-wrap:anywhere}.c1 .k{font-size:min(23px,5vw)}
 .rond{aspect-ratio:1;align-self:center;border-radius:50%;background:var(--j);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-weight:700;font-size:14px}
 .rond b{font-size:38px;font-weight:800}
 .t.v{padding:0;gap:0}.t.v>div:last-child{padding:14px;display:grid;gap:6px}
@@ -228,7 +228,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content));
+  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. L’appli compte le nombre d’ouvertures par jour, sans savoir qui l’ouvre. Version ' + document.querySelector('meta[name=numero]').content));
   return out;
 }
 
@@ -440,6 +440,13 @@ const noteAbo = v => { try { v ? localStorage.setItem('rubrikhub-abonne', '1') :
 const poste = async (p, sub) => { const x = await fetch(SERVEUR + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sub }) }); if (!x.ok) throw new Error(x.status); };
 const prepare = async () => { if (!cleServeur) cleServeur = (await (await fetch(SERVEUR + '/cle')).json()).cle; };
 const un = f => async () => { if (occupe) return; occupe = true; try { await f(); } finally { occupe = false; } };
+// Suivi anonyme : « j'ouvre », et « première fois aujourd'hui sur ce téléphone ». Une absence de moins de 30 minutes ne compte pas.
+let compteLe = 0;
+async function compte() {
+  if (!SERVEUR || Date.now() - compteLe < 18e5) return; compteLe = Date.now(); let premier = false;
+  try { premier = localStorage.getItem('rubrikhub-compte') !== auj(); } catch (e) {}
+  try { const x = await fetch(SERVEUR + '/compte', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ premier, test: false }) }); if (x.ok && premier) localStorage.setItem('rubrikhub-compte', auj()); } catch (e) {}
+}
 const abonne = un(async () => {
   try {
     if (await Notification.requestPermission() !== 'granted') { rendre(); return dire('Les notifications sont refusées pour l’instant.'); }
@@ -514,7 +521,7 @@ async function charge() {
   vu = Date.now(); if (S.vue === 'home') maj();
   try {
     const [e, v, b] = await Promise.all([lire('editions/derniere.json'), lire('voyages.json'), lire('blagues.json').catch(() => [])]);
-    lire('serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); }).catch(() => {});
+    lire('serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); compte(); }).catch(() => {});
     S.auj = e; if (!S.arch) S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
     S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
     if (S.vue === 'home') rendre();
