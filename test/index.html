@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="24">
+<meta name="version" content="25">
 <meta name="numero" content="1.1">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
@@ -16,7 +16,6 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="icon" href="icone-192.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap">
 <script>
 // Apparence : posée avant le premier affichage pour éviter un éclair jaune
 var APP = { cle: (/\/test\//.test(location.pathname) ? 'rubrikhub-test' : 'rubrikhub') + '-apparence', nuit: matchMedia('(prefers-color-scheme: dark)'),
@@ -25,6 +24,8 @@ var APP = { cle: (/\/test\//.test(location.pathname) ? 'rubrikhub-test' : 'rubri
 APP.pose(); APP.nuit.addEventListener('change', APP.pose);
 </script>
 <style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(polices/inter.woff2) format('woff2');unicode-range:U+0,U+20-7E,U+A0-AC,U+AE-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1DE-1DF,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2002,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FEFF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(polices/inter-ext.woff2) format('woff2');unicode-range:U+0,U+20,U+A0,U+100-130,U+132-148,U+14A-151,U+154-1C3,U+1C5-254,U+256-27B,U+27E-284,U+286-290,U+292-2A4,U+2A6-2BA,U+2BC-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-301,U+303-304,U+308-309,U+323,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF}
 :root{color-scheme:light;--g:#555;--fond:#F9D74F;--texte:#111;--cube:#111;--case:#fff;--bt:#111;--btx:#fff;--btc:#F9D74F;--acc:#F9D74F;--accx:#111;--rond:#F9D74F;--rondx:#111;--pale:#FDEFB8;--trait:#ddd;--nav:#111;--navx:#fff;--dest:#111;--boite:#F9D74F;--bord:#111;--f0:#F9D74F;--f1:#A9DDF3;--f2:#FFB98A;--f3:#B9E8C0;--f4:#D9CCF5}
 html[data-s]{color-scheme:dark;--f0:#40370F;--f1:#143A4B;--f2:#4D2A16;--f3:#1A4023;--f4:#332850}
 html[data-s=a]{--g:#BDBDBD;--fond:#111;--texte:#fff;--cube:#F2CF45;--case:#1E1E1E;--bt:#F2CF45;--btx:#111;--btc:#111;--acc:#F2CF45;--rond:#111;--rondx:#F2CF45;--pale:#38331D;--trait:#474747;--nav:#2A2A2A;--dest:#2A2A2A;--boite:#2E2E2E;--bord:#8C8C8C}
@@ -56,7 +57,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color
 .pays{background:var(--acc);padding:40px 14px;font-size:36px;line-height:1;font-weight:800;color:var(--accx)}
 .fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
 .cloche{margin-top:20px}.partage{margin-top:8px}
-.version{margin:10px 8px 0;font-size:13px;font-weight:600}
+.version{margin:10px 8px 0;font-size:13px;font-weight:600}.version a,.carte .l a{color:inherit;text-decoration:underline;display:inline-block;padding:6px 0}
 .note{margin:0 4px 14px;font-size:15px;font-weight:600}
 .retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--bt);color:var(--btx)}
 .carte{background:var(--case);border-radius:30px;padding:26px 22px;display:grid;gap:18px}
@@ -280,7 +281,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, S.arch ? null : carteTrophees(), S.arch ? null : carteVoyage(), $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), abonneOk() ? null : btn('gros cloche', () => vers('notif'), 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content + (TEST ? ' (test)' : '')));
+  out.push(g, S.arch ? null : carteTrophees(), S.arch ? null : carteVoyage(), $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), abonneOk() ? null : btn('gros cloche', () => vers('notif'), 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Rubrik’Hub propose des synthèses originales de l’actualité, préparées par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content + (TEST ? ' (test)' : '') + '.', $('br'), confid('Confidentialité et mentions légales')));
   return out;
 }
 
@@ -543,12 +544,13 @@ function notif() {
       h.soir > 0 || h.matin > 0 ? $('p', 'l', 'Pour ce choix, le serveur retient ton dernier jour d’ouverture, l’édition vue, ta série et ton joker. Sans nom ni compte, et effacé si tu reviens aux réglages de départ.') : null,
       btn('gros', essai, 'Envoyer un essai'), btn('gros clair', quitte, 'Tout désactiver')].filter(Boolean));
   }
-  else { prepare().catch(() => {}); c.append($('p', '', 'Reçois un message quand la nouvelle édition est en ligne. Tu pourras choisir l’heure, et ajouter un rappel le soir.'), btn('gros', abonne, 'Activer les notifications'), $('p', 'l', 'Seule l’adresse technique de notification de ton téléphone est enregistrée. Tu peux arrêter quand tu veux.')); }
+  else { prepare().catch(() => {}); c.append($('p', '', 'Reçois un message quand la nouvelle édition est en ligne. Tu pourras choisir l’heure, et ajouter un rappel le soir.'), btn('gros', abonne, 'Activer les notifications'), $('p', 'l', 'Seule l’adresse technique de notification de ton téléphone est enregistrée. Tu peux arrêter quand tu veux. ', confid('En savoir plus'))); }
   return [retour(), c];
 }
 const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: OFFICIEL }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
 function rendre() { valide(); app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : S.vue === 'voyages' ? mesVoyages() : S.vue === 'plan' ? planVoyage() : S.vue === 'troph' ? pageTrophees() : S.vue === 'nouv' ? nouveautes() : S.vue === 'param' ? parametres() : S.vue === 'sauve' ? sauvegarde() : accueil()).concat(['home', 'cal', 'fav', 'troph', 'voyages', 'plan'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
 
+const confid = t => { const a = $('a', '', t); a.href = 'confidentialite.html'; return a; };
 const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton téléphone et réessaie.');
 async function aime(x, sans) {
   const ok = S.aimes.has(x.id), avant = S.aimes.get(x.id);
@@ -759,7 +761,7 @@ const NOTES = [['1.1', 'janvier 2027', [
   ['Trophées', ['Quatre familles : Régularité, Voyageur, Lecteur et Rigolo, du bronze à l’or', 'Des trophées secrets à découvrir', 'Un joker par semaine : un jour raté ne casse pas ta série', 'Un trophée gagné reste gagné']],
   ['Voyage', ['Un bon plan voyage chaque jeudi, au départ de Lyon, Paris ou Genève', 'Une astuce voyage les six autres jours', '« Ça me tente » pour garder un bon plan et te rappeler les dates', '« Prévoir ce voyage » pour choisir tes dates, avec le programme calé dessus', 'Une page « Mes voyages », classée par date', 'Un bouton pour copier le programme', '« Voyage fait » pour débloquer Globe-trotteur']],
   ['Paramètres', ['Une roue crantée en haut de l’accueil', 'Un mode sombre automatique, avec trois styles : Cube lumineux, Nuit douce et Jaune tamisé', 'L’heure de ta notification du matin, au choix', 'Un rappel le soir, si tu veux, pour ne pas perdre ta série', 'L’historique des mises à jour']],
-  ['Et aussi', ['Sauvegarde et restauration de tes données', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome']]]],
+  ['Et aussi', ['Une page « Confidentialité et mentions légales »', 'La police de l’appli ne passe plus par Google', 'Sauvegarde et restauration de tes données', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome']]]],
   ['1.02', '28 décembre 2026', [['Rubriques', ['« Mon radar » est en pause, le temps de l’adapter à chacun']]]],
   ['1.01', '28 décembre 2026', [['Correctif', ['Un compteur d’ouvertures anonyme', 'Les mots longs ne sont plus coupés dans les petites cases']]]],
   ['1.0', '24 décembre 2026', [['Première version', ['Le journal positif du matin, à lire en 3 minutes', 'Le carnet de découvertes et les blagues à faire défiler', 'Les notifications et le calendrier des rubriques précédentes']]]]];
@@ -800,7 +802,7 @@ function parametres() {
       v.mode === 'clair' ? null : $('p', '', 'Style du mode sombre'), v.mode === 'clair' ? null : $('div', 'styles', STYLES.map(x => choixDe(btn('', met({ style: x[0], ...(v.mode === 'auto' && !APP.nuit.matches ? { mode: 'sombre' } : {}) }), vign(x), x[1]), v.style === x[0])))),
     $('div', 'pile', ligne('Notifications', resumeNotif(), () => vers('notif')),
       ligne('Sauvegarder / restaurer', 'Pour changer de téléphone', () => vers('sauve')), ligne('Historique des mises à jour', 'Version ' + document.querySelector('meta[name=numero]').content, () => vers('nouv')),
-      ligne('Partager l’appli', '', partage), ligne('Comment installer l’app', '', () => vers('installe'))), $('p', 'version', 'Rubrik’Hub compte le nombre d’ouvertures par jour, sans savoir qui ouvre l’appli.'), TEST ? outilsTest() : null];
+      ligne('Partager l’appli', '', partage), ligne('Comment installer l’app', '', () => vers('installe')), ligne('Confidentialité et mentions légales', 'Tes données, tes droits, nous écrire', () => { location.href = 'confidentialite.html'; })), $('p', 'version', 'Rubrik’Hub compte le nombre d’ouvertures par jour, sans savoir qui ouvre l’appli.'), TEST ? outilsTest() : null];
 }
 
 // Page de test seulement : contenus d'essai et raccourcis pour tout vérifier

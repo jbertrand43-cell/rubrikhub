@@ -27,6 +27,8 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - Compteur d'ouvertures anonyme, sur une page de suivi
 - Bouton « Sauvegarder / restaurer »
 - Android : conseille Chrome au lieu de Safari
+- Page « Confidentialité et mentions légales », reliée à l'accueil, aux Paramètres et aux notifications
+- Police Inter hébergée avec l'appli : plus d'appel à Google Fonts
 
 ## 1.02 (28 décembre 2026)
 

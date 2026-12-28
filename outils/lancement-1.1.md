@@ -12,6 +12,8 @@ La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jus
 
 `BONPLAN_NEUF` dans le code = date de la 2e parution du bon plan (14 janvier 2027). À décaler si le lancement bouge.
 
+`test/confidentialite.html` et `test/polices/` vont aussi à la racine, aux deux adresses (dans le dépôt public, la page remplace celle du 28 décembre 2026).
+
 ## Nouveaux contenus d'une édition
 
 - `k` « astuce », `rub` « Astuce voyage », id `<date>-astuce` : tous les jours sauf le jeudi, 2 phrases courtes. Lundi payer moins cher, mardi bagages, mercredi papiers, santé et assurance (source officielle), vendredi escapade près de la Haute-Loire, samedi sur place, dimanche voyager autrement.
