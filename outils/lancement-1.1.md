@@ -1,0 +1,20 @@
+# Lancement de la 1.1 (mercredi 6 janvier 2027 au soir)
+
+La version en préparation est dans `test/`. L'appli officielle reste en 1.0 jusqu'au lancement.
+
+## À faire le jour J
+
+1. Copier `test/index.html` sur `index.html` (même fichier : il reconnaît tout seul le dossier `test/`). Vérifier que `meta version` est plus grand que celui en ligne et que `meta numero` vaut `1.1`.
+2. Dans `MISES-A-JOUR.md`, remplacer « 1.1 (en préparation, pas encore disponible) » par « 1.1 (6 janvier 2027) ».
+3. Compléter les consignes de l'édition du matin (voir ci-dessous) et créer la préparation du bon plan, le mercredi soir.
+4. Préparer le premier bon plan, publié le jeudi 7 janvier.
+
+`BONPLAN_NEUF` dans le code = date de la 2e parution du bon plan (14 janvier 2027). À décaler si le lancement bouge.
+
+## Nouveaux contenus d'une édition
+
+- `k` « astuce », `rub` « Astuce voyage », id `<date>-astuce` : tous les jours sauf le jeudi, 2 phrases courtes. Lundi payer moins cher, mardi bagages, mercredi papiers, santé et assurance (source officielle), vendredi escapade près de la Haute-Loire, samedi sur place, dimanche voyager autrement.
+- `k` « bonplan », `rub` « Bon plan voyage » : le jeudi. Copier le contenu de `bonsplans/<date>.json`. Modèle complet : `bonplan` dans `test/essais.json`. Dates `conges`, `reserver` et `releve` au format AAAA-MM-JJ. `lieux` : identifiants de `voyages.json` situés dans la destination.
+- Radar du dimanche : `rub` « Mon radar : Santé », source officielle ou étude reconnue.
+
+Ces contenus ne doivent pas arriver dans `editions/` avant le lancement : la 1.0 les afficherait mal.

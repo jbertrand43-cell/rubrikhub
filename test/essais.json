@@ -1,0 +1,32 @@
+{
+ "astuces": {
+  "1": {"court":"Prix total","titre":"Compare le prix total, pas le prix d’appel","texte":["Un billet affiché très bas peut vite grimper avec un bagage, une navette et un parking.","Fais l’addition porte à porte avant de choisir entre l’avion, le train et le bus."]},
+  "2": {"court":"En cabine","titre":"Ta batterie externe voyage toujours en cabine","texte":["En avion, elle est interdite en soute. Si ton sac part en soute à l’embarquement, pense à la sortir.","Le nombre et la puissance sont limités : vérifie la règle de ta compagnie."],"src":"Ministère chargé des transports (PDF)","url":"https://www.ecologie.gouv.fr/sites/default/files/documents/Livret_cabine_ou_soute.pdf"},
+  "3": {"court":"Ta carte","titre":"Demande ta carte européenne d’assurance maladie","texte":["Elle est gratuite et facilite l’accès aux soins dans l’Union européenne, en Suisse et au Royaume-Uni.","Commande-la sur ton compte ameli, trois semaines avant de partir pour être tranquille."],"src":"Service-Public","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F34441"},
+  "5": {"court":"Le Mézenc","titre":"Une journée blanche aux Estables","texte":["Au pied du mont Mézenc, le plus haut village du Massif central propose une cinquantaine de kilomètres de ski de fond.","Vérifie l’enneigement et l’état des routes avant de monter."],"src":"Alti-Mag","url":"https://www.alti-mag.com/stations/les-estables"},
+  "6": {"court":"Ton forfait","titre":"Ton forfait mobile te suit dans l’Union européenne","texte":["Appels, SMS et internet s’utilisent sans supplément, dans la limite de données prévue par ton opérateur.","Attention hors de l’Union, en bateau et en avion : coupe l’itinérance."],"src":"Union européenne","url":"https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_fr.htm"},
+  "0": {"court":"De nuit","titre":"Dors dans le train, réveille-toi à la mer","texte":["Au départ de Paris, les trains de nuit rejoignent Nice, les Alpes ou les Pyrénées. La SNCF annonce des couchettes dès 29 €.","Tu économises une nuit d’hôtel. Vérifie le prix du jour avant de réserver."],"src":"SNCF Connect","url":"https://www.sncf-connect.com/fr/article/nos-conseils-pour-bien-preparer-son-voyage-en-train-de-nuit"}
+ },
+ "bonplan": {
+  "id":"bp-turin-2027-03","k":"bonplan","rub":"Bon plan voyage","court":"Turin","titre":"Un week-end gourmand à Turin pour environ 200 €",
+  "cherche":"Mole Antonelliana Torino panorama",
+  "texte":["Palais, arcades et chocolat : Turin a tout d’une grande ville italienne, avec un budget encore raisonnable.","On y va en bus depuis Lyon, et l’essentiel se visite à pied."],
+  "src":"Génération Voyage","url":"https://generationvoyage.fr/turin-budget/",
+  "v":{
+   "duree":"Week-end, 2 nuits","budget":"Environ 200 € par personne","releve":"2026-12-28","depart":"Du 5 au 7 mars 2027","conges":"2027-01-22","reserver":"2027-01-25",
+   "calcul":"Bus 50 €, deux nuits 70 €, repas 50 €, visites et transports 30 €. Le trajet jusqu’à Lyon est à ajouter.",
+   "vacances":"Juste après les vacances d’hiver de la zone A, qui finissent le 1er mars. Un seul jour à poser : le vendredi.",
+   "periodes":{"ideal":"Avril, mai, septembre et octobre : temps doux, parfait pour marcher.","compromis":"Début mars : plus frais, autour de 12 °C l’après-midi, mais bien avant le pic de l’été.","eviter":"Juillet et août : c’est la période la plus chaude."},
+   "trajets":[["Depuis Lyon, en bus","10 à 25 € l’aller avec FlixBus ou BlaBlaCar Bus"],["Depuis Lyon, en train","À partir de 71 € l’aller, dès 4h30, avec un changement"]],
+   "logements":[["Tomato Backpackers, en dortoir","À partir de 32 € la nuit"],["Combo Torino, près du marché de Porta Palazzo","Prix à vérifier selon tes dates"]],
+   "sorties":[["Vue depuis le Monte dei Cappuccini","Gratuit"],["Cathédrale et jardins royaux","Gratuit"],["Musée égyptien","18 €"],["Ascenseur panoramique de la Mole","9 €"]],
+   "table":"Goûte le bicerin, un mélange de café, de chocolat et de crème : 4 à 6 €. Une pizza « al tegamino » coûte 5 à 8 €.",
+   "programme":[["Vendredi","Arrivée, balade sous les arcades, puis apéritif avec buffet à San Salvario."],["Samedi","Musée égyptien le matin, Mole et bords du Pô l’après-midi."],["Dimanche","Monte dei Cappuccini, un dernier bicerin, puis retour."]],
+   "astuce":"Le dimanche 7 mars est le premier du mois : les musées nationaux sont gratuits. Vérifie la liste, car tous les musées ne participent pas.",
+   "piege":"Les restaurants juste en face du palais royal et de la Mole sont nettement plus chers.",
+   "pratique":"Carte d’identité ou passeport en cours de validité. On paie en euros.",
+   "liens":[["Office de tourisme de Turin","https://turismotorino.org/en"],["Vacances scolaires","https://www.service-public.gouv.fr/particuliers/actualites/A18563"],["Horaires Lyon-Turin en train","https://www.sncf-connect.com/fr-ch/train/trajet/lyon/turin"]],
+   "lieux":[]
+  }
+ }
+}

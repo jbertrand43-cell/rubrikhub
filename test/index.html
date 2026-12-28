@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="version" content="16">
+<meta name="numero" content="1.1">
+<title>Rubrik’Hub</title>
+<meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F9D74F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubrik’Hub">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--j:#F9D74F;--n:#111;--g:#555}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--j);color:var(--n);font:500 17px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{max-width:480px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 12px calc(120px + env(safe-area-inset-bottom))}
+h1,h2,p{margin:0}
+button,a.b{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #1a5fd0;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.tete{display:flex;align-items:center;gap:12px;padding:0 4px 18px}
+.tete h1{font-size:25px;line-height:1.1;font-weight:800;white-space:nowrap}
+.tete p{font-size:14px;line-height:1.25;font-weight:600;margin-top:4px}
+.cube{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px;border-radius:30px;background:var(--n)}
+.t{background:#fff;border:0;border-radius:20px;padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:112px;overflow:hidden}
+.t:active{background:#fff3c2}
+.t.c1{padding:12px}.c2{grid-column:span 2}.c3{grid-column:span 3}
+.l{font-size:13px;line-height:1.2;font-weight:600;color:var(--g)}
+.h{font-size:18px;line-height:1.2;font-weight:700;overflow-wrap:break-word}
+.c1 .h{font-size:17px}
+.k{font-size:23px;line-height:1.05;font-weight:800;letter-spacing:-.4px}
+.rond{aspect-ratio:1;align-self:center;border-radius:50%;background:var(--j);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font-weight:700;font-size:14px}
+.rond b{font-size:38px;font-weight:800}
+.t.v{padding:0;gap:0}.t.v>div:last-child{padding:14px;display:grid;gap:6px}
+.t.v img,.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.pays{background:var(--j);padding:40px 14px;font-size:36px;line-height:1;font-weight:800}
+.fin{margin:24px 8px 0;font-size:22px;line-height:1.2;font-weight:700}
+.cloche{margin-top:20px}.partage{margin-top:8px}
+.version{margin:10px 8px 0;font-size:13px;font-weight:600}
+.note{margin:0 4px 14px;font-size:15px;font-weight:600}
+.retour{font-size:16px;font-weight:700;min-height:48px;padding:0 20px;margin:0 0 12px;border:0;border-radius:24px;background:var(--n);color:#fff}
+.carte{background:#fff;border-radius:30px;padding:26px 22px;display:grid;gap:18px}
+.carte h1{font-size:29px;line-height:1.15;font-weight:800}
+.carte a{color:var(--n);font-size:16px;font-weight:700;padding:10px 0}
+.photo{border-radius:20px;overflow:hidden}
+.credit{font-size:13px;color:var(--g);margin-top:-10px}
+.sans{background:#FDEFB8;border-radius:20px;padding:22px 18px;display:grid;gap:12px;font-size:16px}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.act button{font-size:16px;font-weight:700;min-height:52px;padding:0 12px;border:2px solid var(--n);border-radius:26px;background:#fff;flex:1 1 130px;display:flex;align-items:center;justify-content:center;gap:8px}
+.act .oui{background:var(--j)}
+.suiv{width:100%;margin:12px 0 0;padding:18px 22px;border:0;border-radius:24px;background:#fff;text-align:left;display:grid;gap:4px;font-weight:700}
+.fav h1{margin:8px 8px 18px;font-size:31px;line-height:1.1;font-weight:800}
+.pile{display:grid;gap:8px;padding:10px;border-radius:30px;background:var(--n)}
+.pile section{background:#fff;border-radius:20px;padding:16px 16px 8px}
+.pile h2{font-size:19px;line-height:1.2;font-weight:800;margin-bottom:6px}
+.pile section>p{font-size:15px;line-height:1.4;color:var(--g);margin-bottom:10px}
+.li{width:100%;min-height:48px;text-align:left;background:none;border:0;border-top:1px solid #ddd;padding:12px 0;display:flex;gap:12px;align-items:center}
+.li img{width:64px;height:64px;border-radius:12px;object-fit:cover;flex:none}
+.li span{display:grid;gap:4px;font-size:14px;line-height:1.4;color:var(--g)}
+.li b{font-size:16px;line-height:1.3;font-weight:700;color:var(--n)}
+.plein{position:fixed;inset:0;margin:auto;max-width:480px;background:var(--j);display:flex;flex-direction:column;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 12px 10px}
+.compte{font-size:16px;font-weight:700}.barre button{margin:0;padding:0 18px}.barre .bord{box-shadow:0 0 0 2px #fff}.barre .clair{background:#fff;color:var(--n)}
+.paquet{position:relative;flex:1;margin:0 12px}
+.dest{position:absolute;inset:0;border:0;padding:0;border-radius:30px;overflow:hidden;background:var(--n);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;display:flex;flex-direction:column;text-align:left}
+.dest .im{flex:1;min-height:0;background:#FDEFB8;color:var(--n);display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;position:relative}
+.dest img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.dest .bas{padding:16px 20px 18px;display:grid;gap:6px}.dest h2{font-size:25px;line-height:1.15;font-weight:800}
+.dest .bas p{font-size:15px;line-height:1.4}.dest small{font-size:11px;line-height:1.3;color:#bbb}
+.tampon{position:absolute;top:22px;z-index:2;background:var(--j);color:var(--n);font-size:22px;font-weight:800;padding:8px 16px;border-radius:16px;opacity:0;pointer-events:none}
+.tampon.g{left:20px;transform:rotate(-8deg)}.tampon.d{right:20px;transform:rotate(8deg);background:#fff}
+.gestes{display:flex;gap:10px;padding:14px 12px calc(16px + env(safe-area-inset-bottom))}
+.gestes button{flex:1;min-height:58px;border:0;border-radius:29px;font-size:17px;font-weight:700;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px}
+.gestes .aimer{background:var(--n);color:#fff}
+.vide{margin:auto;padding:24px;text-wrap:balance;height:100%;align-content:center;text-align:center;font-size:24px;line-height:1.25;font-weight:800;display:grid;gap:18px;justify-items:center}
+.vide p{font-size:16px;font-weight:600}
+.fil{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.fil>section{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:20px;padding:calc(92px + env(safe-area-inset-top)) 26px 0;position:relative;overflow:hidden;color:var(--n)}
+.fil>section>*{position:relative;z-index:2}
+.fil .scene{position:absolute;z-index:0;inset:0;pointer-events:none}
+.scene i{position:absolute;left:-25%;width:150%;height:34%;bottom:-9%;border-radius:50% 50% 0 0;background:#111;opacity:.13}
+.scene img{position:absolute;display:block}
+.scene .fond{width:135%;left:-34%;top:4%;opacity:.13;transform:rotate(-14deg)}
+.scene .un{width:58%;left:1%;bottom:15%;animation:flotte 3.6s ease-in-out infinite}
+.scene .deux{width:39%;right:3%;bottom:27%;animation:flotte 3s ease-in-out -1.2s infinite}
+.scene .top{width:34%;left:40%;bottom:5%;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes flotte{50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes pop{from{transform:scale(0) rotate(-30deg)}}
+.fil h2{font-size:33px;line-height:1.15;font-weight:800;text-wrap:balance}
+.fil .chute{font-size:26px;line-height:1.25;font-weight:700}
+.fil .voir{align-self:flex-start;min-height:56px;padding:0 26px;border:0;border-radius:28px;font-size:18px;font-weight:700;background:var(--n);color:#fff}
+.fil .aime{position:absolute!important;right:20px;bottom:calc(28px + env(safe-area-inset-bottom));width:64px;height:64px;border:0;border-radius:50%;background:var(--n);color:#fff;display:grid;place-items:center}
+.fil .aime svg{width:30px;height:30px}
+.fil .suite{position:absolute;left:20px;bottom:calc(40px + env(safe-area-inset-bottom));font-size:14px;font-weight:700;background:#fff;border-radius:16px;padding:6px 14px}
+.code{font:12px/1.4 ui-monospace,monospace;background:#FDEFB8;border-radius:14px;padding:12px;max-height:74px;overflow:hidden;overflow-wrap:anywhere}
+.gros{width:100%;min-height:54px;border:0;border-radius:27px;background:var(--n);color:#fff;font-size:17px;font-weight:700;padding:0 16px}.gros.clair{background:#fff;color:var(--n);border:2px solid var(--n)}
+.pas{margin:0;padding-left:22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
+.fil .f0{background:#F9D74F}.fil .f1{background:#A9DDF3}.fil .f2{background:#FFB98A}.fil .f3{background:#B9E8C0}.fil .f4{background:#D9CCF5}.fil .f5{background:var(--n);color:#fff}
+.fil .f5 .voir{background:var(--j);color:var(--n)}.fil .f5 .voir.creux{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.issues{display:grid;gap:12px;margin-top:12px}.fil .issues .voir{align-self:auto;width:100%;min-height:60px;text-align:left}.issues small{display:block;font-size:13px;font-weight:600}
+.vide .retour{margin:0;width:100%}.vide .clair{background:#fff;color:var(--n)}
+.dessus{position:absolute;z-index:3;left:0;top:0}
+.onglets{position:fixed;z-index:4;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:456px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:6px;border-radius:32px;background:var(--n);box-shadow:0 0 0 3px var(--j)}
+.onglets button{min-height:54px;border:0;border-radius:27px;background:none;color:#fff;font-size:clamp(10.5px,3.1vw,12.5px);font-weight:700;display:grid;justify-items:center;align-content:center;gap:3px;padding:0 1px;white-space:nowrap}
+.onglets [aria-current]{background:var(--j);color:var(--n)}.onglets svg{width:21px;height:21px}
+.mois{background:#fff;border-radius:30px;padding:18px 14px 20px}
+.mois header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.mois h2{font-size:20px;font-weight:800}.mois h2::first-letter{text-transform:uppercase}
+.mois header button{width:48px;height:48px;border:0;border-radius:50%;background:var(--n);color:#fff;font-size:22px;font-weight:700;line-height:1}.mois header button:disabled{background:#e4e4e4;color:#767676}
+.jours{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px 4px;text-align:center}
+.jours>span{font-size:13px;font-weight:600;color:var(--g)}
+.jours>i{font-style:normal;height:46px;display:grid;place-items:center;font-size:16px;color:#767676}
+.jours button{justify-self:center;width:44px;height:46px;border:2px solid var(--n);border-radius:14px;background:#fff;color:var(--n);font-size:15px;font-weight:700;line-height:1;padding:0;display:grid;place-content:center;justify-items:center;gap:3px}
+.jours .lu{background:var(--j)}.jours svg{width:15px;height:15px}
+.vide1{width:13px;height:13px;border:2px solid #767676;border-radius:4px;display:block}
+.legende{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px;font-weight:600}.legende span{display:flex;align-items:center;gap:7px}.legende svg{width:16px;height:16px}
+.installer{margin:0 0 14px;display:flex;align-items:center;justify-content:center;gap:10px}.installer svg{width:22px;height:22px}
+.etapes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.etapes li{background:#fff;border-radius:30px;padding:18px;display:grid;gap:12px}
+.etapes .txt{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.etapes .txt>b{width:44px;height:44px;border-radius:50%;background:var(--n);color:var(--j);display:grid;place-items:center;font-size:20px;font-weight:800}
+.etapes h2{font-size:18px;line-height:1.25;font-weight:700}.etapes p{font-size:15px;line-height:1.4;color:var(--g)}
+.etapes svg.dess{display:block;width:100%;height:auto;border-radius:20px;background:#FDEFB8}
+#app.art{padding-bottom:calc(20px + env(safe-area-inset-bottom))}.page{touch-action:pan-y;min-height:calc(100dvh - 42px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.fil{touch-action:pan-y}
+.entre-d{animation:entreD .24s ease-out}.entre-g{animation:entreG .24s ease-out}
+@keyframes entreD{from{transform:translateX(-60%);opacity:.2}}@keyframes entreG{from{transform:translateX(60%);opacity:.2}}
+.suiv,.issues .avance{display:grid!important;grid-template-columns:minmax(0,1fr) 76px;align-items:center;gap:12px}
+.suiv>div,.avance>div{display:grid;gap:4px}
+.doigt{display:block;width:76px;height:46px;overflow:visible}.doigt .main{animation:doigt 1.8s ease-in-out infinite}
+@keyframes doigt{0%,12%{transform:translateX(-17px)}62%,100%{transform:translateX(17px)}}
+@media (prefers-reduced-motion:reduce){.doigt .main{transform:translateX(17px)}}
+.haut{display:flex;flex-wrap:wrap;gap:0 8px}.haut .clair{background:#fff;color:var(--n)}.maison{display:inline-flex;align-items:center;gap:8px}.maison svg{width:20px;height:20px}
+.merci{position:fixed;inset:0;margin:auto;max-width:480px;overflow:auto;background:var(--j);display:flex;flex-direction:column;padding:calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom))}
+.merci>div{margin:auto 0;display:grid;gap:16px}.merci svg.grand{width:132px;height:132px}.merci h1{font-size:40px;line-height:1.05;font-weight:800;text-wrap:balance}.merci p{font-size:19px;line-height:1.4;font-weight:600}
+.merci .gros{margin-top:4px}
+.neuf{background:#C8101A;color:#fff;font-size:12px;line-height:1;font-weight:800;padding:6px 9px;border-radius:10px;flex:none}
+.rang{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.trophees{width:100%;margin-top:12px;background:#fff;border:0;border-radius:30px;padding:14px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;text-align:left}.trophees>div:last-child{display:grid;gap:5px}
+.face{--c:76px;width:var(--c);height:var(--c);background:#111;border-radius:19%;padding:6%;display:grid;grid-template:1fr 2.6fr 1fr/1fr 2.6fr 1fr;gap:4%;flex:none}
+.face i{border-radius:calc(var(--c)*.05);background:#4a4a4a}.face .m0{background:linear-gradient(145deg,#E3A06B,#B9713C)}.face .m1{background:linear-gradient(145deg,#E9EEF2,#A9B4BF)}.face .m2{background:linear-gradient(145deg,#FFE27A,#E3AE16)}
+.face span{background:#fff;border-radius:calc(var(--c)*.055);display:grid;place-items:center;overflow:hidden}.face img{width:78%;height:78%;object-fit:contain}.face.gris img{filter:grayscale(1);opacity:.5}
+.fam{background:#fff;border-radius:20px;padding:14px;display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;align-items:center}.fam .face{--c:92px}.fam>div:last-child{display:grid;gap:6px}
+.fam h2{margin:0}.fam p{font-size:14px;line-height:1.35;font-weight:600;color:var(--g)}
+.jauge{height:12px;border-radius:6px;background:#e4e4e4;overflow:hidden}.jauge i{display:block;height:100%;border-radius:6px;background:var(--n)}
+.uniq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.uniq div.u{background:#fff;border-radius:20px;padding:14px 8px;display:grid;justify-items:center;align-content:start;gap:8px;text-align:center;font-size:14px;line-height:1.25;font-weight:700}.uniq small{font-size:12.5px;font-weight:500;color:var(--g)}
+.st{margin:24px 8px 10px;font-size:20px;line-height:1.2;font-weight:800}
+.boite{position:fixed;z-index:8;inset:0;background:rgba(17,17,17,.72);display:flex;overflow:auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));outline:none}
+.boite>div{margin:auto;width:100%;max-width:420px;background:var(--j);border-radius:30px;padding:26px 20px 20px;display:grid;gap:16px;animation:monte .3s ease-out}.boite h1{font-size:29px;line-height:1.1;font-weight:800;text-wrap:balance}
+@keyframes monte{from{transform:translateY(40px);opacity:0}}
+.nvt{list-style:none;margin:0;padding:0;display:grid;gap:8px}.nvt li{background:#fff;border-radius:18px;padding:12px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;font-size:15px;line-height:1.35}.nvt img{width:40px;height:40px}.nvt b{display:block;font-size:16px;font-weight:700}
+.boutons{display:grid;gap:8px}.fete{justify-items:center;text-align:center}.fete .face{--c:176px;animation:tourne .8s cubic-bezier(.2,1.4,.4,1)}.fete .face i{animation:pop .4s cubic-bezier(.2,1.6,.4,1) both}.fete .face img{animation:pop .5s cubic-bezier(.2,1.6,.4,1) .95s both}.fete .boutons{width:100%}.fete p{font-size:17px;font-weight:600}
+@keyframes tourne{from{transform:rotate(-180deg) scale(.3)}}
+.rappel{width:100%;border:0;border-radius:20px;background:var(--n);color:#fff;text-align:left;padding:14px 16px;margin-bottom:10px;font-size:16px;line-height:1.35;font-weight:600}.rappel small{display:block;font-size:13px;color:var(--j)}
+.reperes{display:grid;gap:8px}.reperes div{background:#FDEFB8;border-radius:16px;padding:12px 14px;display:grid;gap:2px}.reperes small{font-size:13px;font-weight:600;color:var(--g)}.reperes b{font-size:17px;line-height:1.3;font-weight:700}
+.fiche{display:grid;gap:8px}.fiche h2{font-size:19px;line-height:1.2;font-weight:800}.fiche p,.fiche li{font-size:16px;line-height:1.45}.fiche ul{list-style:none;margin:0;padding:0}.fiche li{padding:10px 0;border-top:1px solid #ddd}.fiche li b{display:block;font-weight:700}
+.deja{background:var(--n);color:#fff;border-radius:16px;padding:12px 14px;font-size:16px;font-weight:700}
+.outils{margin-top:24px;border:2px dashed var(--n);border-radius:24px;padding:16px;display:grid;gap:8px}.outils p{font-size:15px;font-weight:700}
+.notes ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:16px;line-height:1.45}.notes h2{font-size:21px;font-weight:800}.notes h3{margin:0;font-size:17px;font-weight:700}
+#msg{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom));max-width:456px;margin:auto;background:var(--n);color:#fff;border-radius:20px;padding:14px 18px;font-size:15px;font-weight:600}
+#msg:empty{display:none}
+</style>
+</head>
+<body>
+<main id="app"><div class="tete"><h1>RUBRIK’HUB !</h1></div><p class="note">Ouverture de l’édition…</p></main>
+<div id="msg" role="status"></div>
+<script>
+{
+const $ = (t, c, ...k) => { const e = document.createElement(t); if (c) e.className = c; e.append(...k.flat().filter(x => x != null && x !== false)); return e; };
+const btn = (c, f, ...k) => { const b = $('button', c, ...k); b.type = 'button'; b.onclick = f; return b; };
+const svg = s => { const d = document.createElement('div'); d.innerHTML = s; return d.firstChild; };
+const LOGO = '<svg viewBox="144 144 736 736" width="56" height="56" style="flex:none" aria-hidden="true"><rect x="144" y="144" width="736" height="736" rx="124" fill="#111"/><g fill="#fff"><rect x="200" y="200" width="408" height="192" rx="40"/><rect x="200" y="416" width="192" height="192" rx="40"/><rect x="416" y="416" width="192" height="192" rx="40"/><rect x="632" y="416" width="192" height="192" rx="40"/><rect x="200" y="632" width="192" height="192" rx="40"/><rect x="416" y="632" width="408" height="192" rx="40"/></g><circle cx="728" cy="296" r="96" fill="#F9D74F"/></svg>';
+const coeur = (f, s) => svg(`<svg viewBox="0 0 24 24" width="22" height="22" style="flex:none" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12 2.8 8.7A4.9 4.9 0 0 1 12 6.4A4.9 4.9 0 0 1 21.2 8.7C21.2 12 19 15.5 12 20.5Z" fill="${f}" stroke="${s}" stroke-width="2.2" stroke-linejoin="round"/></svg>`);
+// Page de test (dossier test/) : mêmes éditions, mais données séparées de l'appli officielle
+const TEST = /\/test\//.test(location.pathname), B = TEST ? '../' : '', CLE = TEST ? 'rubrikhub-test' : 'rubrikhub';
+const OFFICIEL = new URL(B || './', location.origin + location.pathname).href;
+if (TEST) { document.title = 'Rubrik’Hub TEST'; document.querySelector('meta[name=apple-mobile-web-app-title]').content = 'Hub TEST'; }
+const NV = '1.1', BONPLAN_NEUF = '2027-01-14'; // version des nouveautés ; date de la 2e parution du bon plan voyage
+// Rubriques où l'on trie : une idée à la fois, "J'aime" ou "Je passe mon tour"
+const TRI = { svs: 'Le saviez-vous ?', blague: 'La blague du jour', carnet: 'Carnet de découvertes' };
+const S = { vue: 'home', id: null, k: null, de: 'home', ed: null, voy: [], bl: [], vus: new Set(), dernier: null, maj: null, sels: {}, lus: {}, auj: null, sens: 0, arch: false, dates: [], mois: null, aimes: new Map(), passes: new Set(), pret: {}, tente: new Map(), troph: {}, serie: { n: 0, d: null, j: null }, rires: 0, app: {} };
+const app = document.getElementById('app');
+let tmsg; const dire = m => { document.getElementById('msg').textContent = m; clearTimeout(tmsg); tmsg = setTimeout(() => document.getElementById('msg').textContent = '', 5000); };
+const jour = s => { const [a, m, j] = String(s).split('-').map(Number); return new Date(a, m - 1, j); };
+const auj = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const https = u => typeof u === 'string' && u.startsWith('https://');
+const blob = u => https(u) || /^photos\/[\w.-]+$/.test(u || '') ? u : null;
+
+const items = () => S.ed && Array.isArray(S.ed.items) ? S.ed.items.filter(x => x && x.id && x.titre) : [];
+const pile = k => (k === 'carnet' ? S.voy : k === 'blague' ? [...items().filter(x => x.k === k), ...S.bl.filter(x => !S.vus.has(x.id))] : items().filter(x => x.k === k)).filter(x => !S.passes.has(x.id));
+// 5 lieux et 5 blagues par édition : le choix est fait une fois, puis gardé
+const PAR_JOUR = 5;
+function duJour(k) {
+  if (!S.ed) return [];
+  const sel = S.sels[S.ed.date] || {};
+  const src = k === 'carnet' ? S.voy : pile('blague');
+  if (!sel[k] && S.arch) return k === 'carnet' ? [] : items().filter(x => x.k === k).slice(0, PAR_JOUR);
+  if (!sel[k] && src.length) {
+    const n = Math.round(jour(S.ed.date) / 864e5), p = src.filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id)), d = k === 'carnet' && p.length ? n * PAR_JOUR % p.length : 0;
+    sel[k] = [...p.slice(d), ...p.slice(0, d)].slice(0, PAR_JOUR).map(x => x.id); S.sels[S.ed.date] = sel;
+    try { garde(); } catch (e) {}
+  }
+  return (sel[k] || []).map(trouve).filter(Boolean);
+}
+const aTrier = () => duJour('carnet').filter(x => !S.aimes.has(x.id) && !S.passes.has(x.id));
+const choix = k => { if (k === 'carnet') return aTrier()[0] || null; if (k === 'blague') { const l = duJour(k); return l.find(x => !S.vus.has(x.id)) || l[0] || null; } const p = pile(k); return p.find(x => !S.aimes.has(x.id)) || p[0] || null; };
+const trouve = id => S.voy.find(x => x.id === id) || S.bl.find(x => x.id === id) || items().find(x => x.id === id) || (S.aimes.get(id) || S.tente.get(id) || {}).item;
+const nom = x => TRI[x.k] || x.rub || '';
+const VOYAGE = ['astuce', 'bonplan'];
+const ordre = () => { const n = items().filter(x => !TRI[x.k] && !VOYAGE.includes(x.k)), voyage = items().filter(x => VOYAGE.includes(x.k)); const p = k => n.find(x => x.k === k); const tete = [p('hl'), p('date')].filter(Boolean); return { tete, reste: n.filter(x => !tete.includes(x)), voyage }; };
+const suite = () => { const { tete, reste, voyage } = ordre(); return [...tete, choix('svs'), choix('blague'), ...reste, ...voyage, choix('carnet')].filter(Boolean); };
+
+const apres = k => { const l = suite(), i = l.findIndex(x => x.k === k); return i >= 0 ? l[i + 1] || null : null; };
+// Lecture : une édition est cochée quand toutes ses rubriques ont été ouvertes (1 = lue, sinon la liste des rubriques ouvertes)
+const rubriques = () => { const { tete, reste, voyage } = ordre(); return [...tete.map(x => x.k), ...['svs', 'blague'].filter(k => k === 'blague' ? duJour(k).length : pile(k).length), ...reste.map(x => x.k), ...voyage.map(x => x.k)]; }; // le carnet est un bonus : il ne bloque pas la validation
+const ouverte = k => { const l = S.ed && S.lus[S.ed.date]; return l === 1 || Array.isArray(l) && l.includes(k); };
+const manque = () => rubriques().filter(k => !ouverte(k));
+function marque(k) {
+  if (!S.ed || ouverte(k)) return;
+  S.lus[S.ed.date] = [...(S.lus[S.ed.date] || []), k];
+  try { garde(); } catch (e) {}
+  valide();
+}
+function valide() { if (S.ed && S.lus[S.ed.date] !== 1 && rubriques().length && !manque().length) { S.lus[S.ed.date] = 1; try { garde(); } catch (e) {} } }
+const premier = k => suite().find(x => x.k === k);
+const haut = () => window.scrollTo(0, 0);
+const PLEIN = { carnet: 'swipe', blague: 'blagues' };
+const ouvre = (x, de) => { if (!de && PLEIN[x.k]) return vers(PLEIN[x.k]); if (!de || de === 'home') marque(x.k); S.vue = 'art'; S.id = x.id; S.k = x.k; S.de = de || 'home'; rendre(); haut(); };
+const vers = v => { if (v === 'blagues') marque('blague'); if (v === 'swipe') marque('carnet'); S.vue = v; S.maj = null; if (v === 'nouv' && !S.app.lu) { S.app.lu = true; try { garde(); } catch (e) {} } if (v !== 'swipe') S.dernier = null; rendre(); haut(); };
+const image = x => { const u = blob(x.photo || (photos[x.id] || {}).photo); if (!u) return null; const i = $('img'); i.src = u; i.alt = 'Photo : ' + x.titre; i.loading = 'lazy'; i.onerror = () => i.replaceWith($('div', 'pays', x.court || '')); return i; };
+
+function tuile(x, l, gros) {
+  if (!x) return null;
+  return btn('t c' + l, () => ouvre(x), $('span', 'l', nom(x) + (ouverte(x.k) ? ' ✓' : '')), $('span', gros ? 'k' : 'h', l === 1 ? (x.court || x.titre) : x.titre));
+}
+function vide(k) { return btn('t c1', () => vers('fav'), $('span', 'l', TRI[k]), $('span', 'h', 'Tout est vu !')); }
+
+function accueil() {
+  const d = S.ed ? jour(S.ed.date) : new Date();
+  const out = [$('div', 'tete', svg(LOGO), $('div', '', $('h1', '', TEST ? 'RUBRIK’HUB TEST' : 'RUBRIK’HUB !'), $('p', '', S.arch ? 'Édition du ' + d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : `L’édition du ${d.toLocaleDateString('fr-FR', { weekday: 'long' })}, en 3 minutes`))), S.arch ? btn('retour', aujourdhui, 'Revenir à aujourd’hui') : null, EN_APP ? null : btn('gros installer', () => vers('installe'), svg(`<svg viewBox="0 0 24 24" aria-hidden="true">${PLUS(0, 0, '#F9D74F')}</svg>`), 'Installer l’app')];
+  if (!S.ed) { out.push($('p', 'note', S.pret.ed ? 'Ta première édition arrive bientôt.' : 'Ouverture de l’édition…')); return out; }
+  if (!S.arch && S.ed.date !== auj()) { const h = new Date(); out.push($('p', 'note', h.getHours() < 10 ? 'La prochaine édition arrive vers 10h.' : 'L’édition du jour n’est pas encore arrivée. Voici la précédente.')); }
+  if (!S.arch) out.push(...rappels());
+  const { tete, reste, voyage } = ordre(), hl = tete.find(x => x.k === 'hl'), dt = tete.find(x => x.k === 'date'), v = choix('carnet');
+  const g = $('div', 'cube');
+  g.append(...[tuile(hl, 2), $('div', 'rond' + (hl ? '' : ' c3'), $('b', '', String(d.getDate())), d.toLocaleDateString('fr-FR', { month: 'short' })),
+    tuile(dt, 1, true), tuile(choix('svs'), dt ? 1 : 2, true) || vide('svs'), tuile(choix('blague'), 1, true) || vide('blague')].filter(Boolean));
+  for (let i = 0; i < reste.length; i += 2) {
+    if (i + 1 === reste.length) g.append(tuile(reste[i], 3));
+    else { const a = i % 4 === 0; g.append(tuile(reste[i], a ? 1 : 2), tuile(reste[i + 1], a ? 2 : 1)); }
+  }
+  voyage.forEach(x => g.append(tuileVoyage(x)));
+  if (v && !v.photo) cherche(v);
+  if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
+  else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
+  out.push(g, S.arch ? null : carteTrophees(), $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), TEST ? null : btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), btn('gros clair partage', () => vers('sauve'), 'Sauvegarder / restaurer'), btn('gros clair partage', () => vers('nouv'), 'Voir les nouveautés'), TEST ? outilsTest() : null, $('p', 'version', 'Textes préparés par une IA à partir des sources indiquées : une erreur est possible. Version ' + document.querySelector('meta[name=numero]').content + (TEST ? ' (test)' : '')));
+  return out;
+}
+
+const DOIGT = '<svg class="doigt" viewBox="0 0 76 46" aria-hidden="true"><path d="M8 9H66M58 2.5L66 9L58 15.5" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g class="main"><path d="M34.6 11.5a3.6 3.6 0 0 1 7.2 0V23l7.6 1.7c3 .7 4.8 3.4 4.4 6.4l-1 7.4c-.4 3.2-3.1 5.5-6.3 5.5h-6.7c-2.2 0-4.2-1-5.6-2.8l-7.7-9.8c-1.2-1.6-1-3.8.5-5 1.500-1.200 3.500-1.100 4.900.200l2.700 2.500z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/></g></svg>';
+// Glisser vers la droite : rubrique suivante. Vers la gauche : la précédente.
+function tourne(el, suivant, avant) {
+  if (S.sens) { el.classList.add(S.sens > 0 ? 'entre-d' : 'entre-g'); S.sens = 0; }
+  let x0 = null, y0, t0, dx = 0, pris = false;
+  el.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button || e.clientX < 12 || e.clientX > innerWidth - 12) return; x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); dx = 0; pris = false; });
+  el.addEventListener('pointermove', e => {
+    if (x0 === null) return; dx = e.clientX - x0; const dy = Math.abs(e.clientY - y0);
+    if (!pris) { if (dy > 14 && dy > Math.abs(dx) * 1.4) { x0 = null; return; } if (Math.abs(dx) < 8 || Math.abs(dx) < dy) return; pris = true; el.classList.remove('entre-d', 'entre-g'); try { el.setPointerCapture(e.pointerId); } catch (_) {} }
+    const libre = dx > 0 ? suivant : avant; el.style.transition = 'none'; el.style.transform = `translateX(${libre ? dx : dx * .2}px)`; el.style.opacity = 1 - Math.min(.5, Math.abs(dx) / 500);
+  });
+  const fin = ok => { if (x0 === null) return; x0 = null; if (!pris) return; const v = Math.abs(dx) / (Date.now() - t0), va = dx > 0 ? suivant : avant;
+    if (ok && va && (Math.abs(dx) > 55 || (Math.abs(dx) > 25 && v > .3))) { S.sens = Math.sign(dx); el.style.transition = 'transform .15s ease-in, opacity .15s'; el.style.transform = `translateX(${dx > 0 ? 100 : -100}%)`; el.style.opacity = 0; setTimeout(() => { va(); S.sens = 0; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 140); return; }
+    el.style.transition = 'transform .2s, opacity .2s'; el.style.transform = ''; el.style.opacity = ''; };
+  el.addEventListener('pointerup', () => fin(true)); el.addEventListener('pointercancel', () => fin(pris));
+  // une fois le geste horizontal reconnu, la page ne défile plus
+  el.addEventListener('touchmove', e => { if (pris && e.cancelable) e.preventDefault(); }, { passive: false });
+  return el;
+}
+const avantK = k => { const l = suite(), i = l.findIndex(x => x.k === k); return i > 0 ? () => ouvre(l[i - 1]) : null; };
+const MAISON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5L12 3.500L21 11.500M5.500 9.800V20.500H18.500V9.800"/></svg>';
+const versAccueil = cl => btn('retour maison ' + (cl || ''), () => vers('home'), svg(MAISON), 'Accueil');
+function article() {
+  const x = trouve(S.id); if (!x) { S.vue = 'home'; return accueil(); }
+  const tri = !!TRI[x.k], ok = S.aimes.has(x.id), c = $('article', 'carte');
+  if (x.k === 'carnet') {
+    const i = image(x);
+    if (i) { c.append($('div', 'photo', i)); if (x.credit) c.append($('p', 'credit', 'Photo : ' + x.credit)); }
+    else {
+      c.append($('div', 'sans', 'La photo n’est pas encore disponible.')); cherche(x);
+    }
+  }
+  if (x.k === 'bonplan') { const i = image(x), p = photos[x.id]; if (i) c.append($('div', 'photo', i), $('p', 'credit', 'Photo : ' + (x.credit || (p || {}).credit || 'Wikimedia Commons'))); else cherche(x); }
+  c.append($('p', 'l', nom(x)), $('h1', '', x.titre), ...(Array.isArray(x.texte) ? x.texte : []).map(p => $('p', '', String(p))));
+  if (x.k === 'bonplan' && x.v) c.append(...fiche(x));
+  if (https(x.url)) { const a = $('a', '', 'Lire la source : ' + (x.src || 'site web')); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
+  const j = btn(ok ? 'oui' : '', () => aime(x), coeur(ok ? '#111' : 'none', '#111'), tri ? 'J’aime' : ok ? 'Gardé' : 'Garder'); j.setAttribute('aria-pressed', ok);
+  if (x.k === 'bonplan') c.append(actionsVoyage(x));
+  else c.append($('div', 'act', tri ? btn('', () => passe(x), 'Je passe mon tour') : null, j));
+  const l = suite(), i = l.findIndex(y => nom(y) === nom(x)), n = l[i + 1];
+  const corps = [$('div', 'haut', versAccueil(), S.de === 'home' ? null : btn('retour clair', () => vers(S.de), S.de === 'swipe' ? 'Retour aux cartes' : 'Retour à J’aime')), c];
+  if (S.de !== 'home') return corps;
+  const va = () => (n ? ouvre(n) : vers('fin'));
+  return [tourne($('div', 'page', corps, btn('suiv', va, $('div', '', $('span', 'l', n ? 'Rubrique suivante' : 'C’était la dernière rubrique'), $('span', '', n ? nom(n) : 'Terminer')), svg(DOIGT))), va, avantK(x.k))];
+}
+
+function favoris() {
+  const l = [...S.aimes.values()].sort((a, b) => (b.le || 0) - (a.le || 0)).map(a => trouve(a.id) || a.item).filter(Boolean);
+  const g = (t, f, m) => { const s = $('section', '', $('h2', '', t)), z = l.filter(f); if (!z.length) s.append($('p', '', m));
+    z.forEach(x => s.append(btn('li', () => ouvre(x, 'fav'), x.k === 'carnet' ? image(x) : null, $('span', '', $('b', '', x.titre), x.k === 'carnet' ? (x.court || '') : TRI[x.k] ? (x.texte || [])[0] || '' : nom(x))))); return s; };
+  const tv = $('section', '', $('h2', '', 'Voyages qui me tentent')), lv = [...S.tente.values()].sort((a, b) => b.le - a.le);
+  if (!lv.length) tv.append($('p', '', 'Touche « Ça me tente » sur un bon plan voyage pour le retrouver ici.'));
+  lv.forEach(t => tv.append(btn('li', () => ouvre(t.item, 'fav'), image(t.item), $('span', '', $('b', '', t.item.titre), t.fait ? 'Voyage fait ✓' : (t.item.v || {}).depart || ''))));
+  return [$('div', 'fav', $('h1', '', 'Mes coups de cœur'), $('div', 'pile', tv,
+    g('Voyages', x => x.k === 'carnet', 'Aime une destination pour la retrouver ici.'),
+    g('Anecdotes à ressortir', x => x.k === 'svs', 'Aucune anecdote pour l’instant.'),
+    g('Blagues à replacer', x => x.k === 'blague', 'Aucune blague pour l’instant.'),
+    g('Articles gardés', x => !TRI[x.k], 'Aucun article pour l’instant.')))];
+}
+// Carnet : une pile de cartes, à droite "J'aime", à gauche "Je passe mon tour"
+function swipe() {
+  const total = duJour('carnet').length; let l = aTrier(), libre = true; const compte = $('b', 'compte');
+  const paquet = $('div', 'paquet'), gestes = $('div', 'gestes'), annule = btn('retour clair', retour, 'Annuler');
+  const carte = x => {
+    const im = $('div', 'im', image(x) || x.court || ''), c = $('div', 'dest', $('span', 'tampon g', 'J’aime !'), $('span', 'tampon d', 'Je passe'), im,
+      $('div', 'bas', $('h2', '', x.titre), $('p', '', (x.texte || [])[0] || ''), x.credit ? $('small', '', 'Photo : ' + x.credit) : null));
+    c.dataset.id = x.id; return c;
+  };
+  function dessine() {
+    annule.style.visibility = S.dernier ? 'visible' : 'hidden';
+    compte.textContent = l.length ? `${total - l.length + 1} sur ${total}` : '';
+    gestes.style.display = l.length ? '' : 'none';
+    if (!l.length) { paquet.replaceChildren($('div', 'vide', 'C’est tout pour aujourd’hui !', $('p', '', '5 nouveaux lieux t’attendent demain matin.'), btn('retour', () => vers('fin'), 'Terminer'), btn('retour clair', () => vers('fav'), 'Mes coups de cœur'))); return; }
+    paquet.replaceChildren(...l.slice(0, 2).reverse().map(carte));
+    l.slice(0, 4).forEach(x => x.photo || cherche(x));
+    glisse(paquet.lastChild, l[0]);
+  }
+  function part(x, c, oui) {
+    if (!libre) return; libre = false;
+    const doux = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (doux) { c.style.transition = 'transform .28s ease-in'; c.style.transform = `translate(${oui ? 130 : -130}%, 0) rotate(${oui ? 18 : -18}deg)`; c.querySelector(oui ? '.g' : '.d').style.opacity = 1; }
+    setTimeout(() => {
+      if (oui) S.aimes.set(x.id, { id: x.id, le: Date.now(), item: JSON.parse(JSON.stringify(x)) }); else S.passes.add(x.id);
+      try { garde(); S.dernier = x; l.shift(); } catch (e) { S.aimes.delete(x.id); S.passes.delete(x.id); rate(); }
+      libre = true; dessine();
+    }, doux ? 260 : 0);
+  }
+  function retour() { const x = S.dernier; if (!x || !libre) return; S.aimes.delete(x.id); S.passes.delete(x.id); S.dernier = null; try { garde(); } catch (e) {} l = [x, ...l.filter(y => y.id !== x.id)]; dessine(); }
+  function glisse(c, x) {
+    let x0 = null, y0, dx = 0, dy = 0, t0;
+    c.onpointerdown = e => { if (!libre || x0 !== null) return; x0 = e.clientX; y0 = e.clientY; dx = dy = 0; t0 = Date.now(); try { c.setPointerCapture(e.pointerId); } catch (_) {} c.style.transition = 'none'; };
+    c.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; dy = e.clientY - y0; c.style.transform = `translate(${dx}px, ${dy * .25}px) rotate(${dx / 18}deg)`; c.querySelector('.g').style.opacity = Math.max(0, Math.min(1, dx / 90)); c.querySelector('.d').style.opacity = Math.max(0, Math.min(1, -dx / 90)); };
+    const fin = annuler => { if (x0 === null) return; x0 = null; const vite = Math.abs(dx) > 40 && Math.abs(dx) / (Date.now() - t0) > .5;
+      if (!annuler && (Math.abs(dx) > 100 || vite)) return part(x, c, dx > 0);
+      if (!annuler && Math.hypot(dx, dy) < 8) return ouvre(x, 'swipe');
+      c.style.transition = 'transform .2s'; c.style.transform = ''; c.querySelectorAll('.tampon').forEach(t => t.style.opacity = 0); };
+    c.onpointerup = () => fin(false); c.onpointercancel = () => fin(true);
+  }
+  const bouton = oui => () => l[0] && part(l[0], paquet.lastChild, oui);
+  gestes.append(btn('', bouton(false), 'Je passe'), btn('aimer', bouton(true), coeur('#F9D74F', '#F9D74F'), 'J’aime'));
+  // Une photo vient d'arriver : on la pose sans toucher au geste en cours
+  S.maj = id => { const n = S.voy.find(v => v.id === id); l = l.map(x => x.id === id ? n : x); const c = [...paquet.children].find(e => e.dataset.id === id); if (c && !c.querySelector('img')) { const i = image(n); if (i) c.querySelector('.im').replaceChildren(i); c.querySelector('.bas').append($('small', '', 'Photo : ' + n.credit)); } };
+  dessine();
+  return [$('div', 'plein', $('div', 'barre', versAccueil(), compte, annule), paquet, gestes)];
+}
+
+// Illustrations : Fluent Emoji de Microsoft (licence MIT)
+const dessin = (c, cl) => { if (!/^[0-9a-f-]+$/.test(c)) return ''; const i = $('img', cl); i.alt = ''; i.onerror = () => i.remove(); i.src = 'https://cdn.jsdelivr.net/npm/@lobehub/fluent-emoji-3d@1.1.0/assets/' + c + '.webp'; return i; };
+const scene = x => { const d = Array.isArray(x.dessin) && x.dessin.length ? x.dessin : ['1f602', '1f389'], s = $('div', 'scene', dessin(d[0], 'fond'), $('i')); if (d[1]) s.append(dessin(d[1], 'deux')); s.append(dessin(d[0], 'un')); return s; };
+
+// Blagues : une par écran, on fait défiler vers le haut
+function blagues() {
+  const l = duJour('blague'), fil = $('div', 'fil'); fil.tabIndex = 0;
+  l.forEach((x, i) => {
+    const s = $('section', 'f' + i % 5), aim = btn('aime', () => { aime(x, true); peint(); }), fond = '#F9D74F', sc = scene(x);
+    const peint = () => { const ok = S.aimes.has(x.id); aim.replaceChildren(coeur(ok ? fond : 'none', fond)); aim.setAttribute('aria-pressed', ok); aim.setAttribute('aria-label', 'J’aime cette blague'); };
+    const voir = btn('voir', () => { voir.replaceWith($('p', 'chute', x.texte[0])); if (x.surprise) sc.append(dessin(x.surprise, 'top')); if (!S.vus.has(x.id)) S.rires++; S.vus.add(x.id); try { garde(); } catch (e) {} }, 'La chute !');
+    peint(); s.append(sc, $('h2', '', x.titre), voir, aim, $('span', 'suite', 'Fais défiler')); fil.append(s);
+  });
+  fil.append($('section', 'f5', $('h2', '', 'Fini de rire !'), $('p', 'chute', '5 nouvelles blagues t’attendent demain matin.'), $('div', 'issues',
+    apres('blague') ? btn('voir avance', () => ouvre(apres('blague')), $('div', '', $('small', '', 'Rubrique suivante'), $('span', '', nom(apres('blague')))), svg(DOIGT)) : null,
+    btn('voir creux', () => vers('home'), 'Toutes les rubriques'), btn('voir creux', () => vers('fav'), 'Mes blagues préférées'))));
+  const ap = apres('blague');
+  return [tourne($('div', 'plein', $('div', 'barre dessus', versAccueil('bord')), fil), ap ? () => ouvre(ap) : () => vers('fin'), avantK('blague'))];
+}
+const COCHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5L9.5 18L20 6.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function aujourdhui() { S.arch = false; S.ed = S.auj; vers('home'); }
+
+// Installer l'app : schémas dessinés pour Rubrik'Hub, d'après le guide de l'iPhone
+const EN_APP = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+let invite = null; addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; });
+const PART = (x, y, c) => `<g transform="translate(${x} ${y})" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V2M7.5 6L12 1.5L16.5 6M7 10H4.5V22H19.5V10H17"/></g>`;
+const PLUS = (x, y, c) => `<g transform="translate(${x} ${y})" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M12 7.5V16.5M7.5 12H16.5"/></g>`;
+const MINI = (x, y, t) => `<svg x="${x}" y="${y}" width="${t}" height="${t}" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="230" fill="#F9D74F"/><rect x="144" y="144" width="736" height="736" rx="124" fill="#111"/><g fill="#fff"><rect x="200" y="200" width="408" height="192" rx="40"/><rect x="200" y="416" width="192" height="192" rx="40"/><rect x="416" y="416" width="192" height="192" rx="40"/><rect x="632" y="416" width="192" height="192" rx="40"/><rect x="200" y="632" width="192" height="192" rx="40"/><rect x="416" y="632" width="408" height="192" rx="40"/></g><circle cx="728" cy="296" r="96" fill="#F9D74F"/></svg>`;
+const TXT = (x, y, t, p = '') => `<text x="${x}" y="${y}" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#111" ${p}>${t}</text>`;
+const cadre = (bas, dedans) => svg(`<svg class="dess" viewBox="0 0 320 176" aria-hidden="true"><path d="${bas ? 'M44 -10V146Q44 164 62 164H258Q276 164 276 146V-10Z' : 'M44 190V30Q44 12 62 12H258Q276 12 276 30V190Z'}" fill="#fff" stroke="#111" stroke-width="5"/>${dedans}</svg>`);
+const LIGNE = (y, w) => `<rect x="112" y="${y}" width="${w}" height="8" rx="4" fill="#d5d5d5"/><rect x="74" y="${y - 6}" width="20" height="20" rx="6" fill="#d5d5d5"/>`;
+const SCHEMAS = [
+  () => cadre(true, `<rect x="62" y="0" width="196" height="24" fill="#F9D74F"/><rect x="62" y="118" width="150" height="32" rx="16" fill="#ececec"/>${TXT(137, 138, 'rubrikhub', 'text-anchor="middle"')}<circle cx="238" cy="134" r="19" fill="#F9D74F" stroke="#111" stroke-width="3"/><g fill="#111"><circle cx="230" cy="134" r="2.6"/><circle cx="238" cy="134" r="2.6"/><circle cx="246" cy="134" r="2.6"/></g><path d="M226 108L238 108L238 100" fill="none"/><rect x="120" y="42" width="138" height="58" rx="16" fill="#fff" stroke="#111" stroke-width="2.5"/><rect x="127" y="49" width="124" height="44" rx="11" fill="#F9D74F"/>${PART(137, 58, '#111')}${TXT(170, 76, 'Partager')}`),
+  () => cadre(true, `${LIGNE(22, 90)}${LIGNE(54, 118)}<rect x="60" y="76" width="200" height="40" rx="13" fill="#F9D74F" stroke="#111" stroke-width="3"/>${PLUS(71, 84, '#111')}${TXT(106, 101, 'Sur l’écran d’accueil')}${LIGNE(136, 76)}`),
+  () => cadre(false, `<rect x="196" y="26" width="66" height="30" rx="15" fill="#F9D74F" stroke="#111" stroke-width="3"/>${TXT(229, 45.5, 'Ajouter', 'text-anchor="middle"')}${MINI(64, 70, 44)}${TXT(120, 97, 'Rubrik’Hub')}<rect x="60" y="126" width="200" height="1.5" fill="#d5d5d5"/>${TXT(64, 153, 'Ouvrir comme app web', 'font-size="12"')}<rect x="218" y="138" width="42" height="24" rx="12" fill="#111"/><circle cx="248" cy="150" r="9" fill="#F9D74F"/>`),
+  () => cadre(false, `${[0, 1, 2, 3].map(i => `<rect x="${66 + i * 50}" y="34" width="38" height="38" rx="10" fill="#d5d5d5"/>`).join('')}<rect x="66" y="92" width="38" height="38" rx="10" fill="#d5d5d5"/>${MINI(116, 86, 50)}<rect x="110" y="80" width="62" height="62" rx="18" fill="none" stroke="#111" stroke-width="3"/>${TXT(141, 160, 'Rubrik’Hub', 'text-anchor="middle"')}<rect x="184" y="92" width="38" height="38" rx="10" fill="#d5d5d5"/>`)];
+const copieLien = async () => { try { await navigator.clipboard.writeText(location.origin + location.pathname); dire('Lien copié.'); } catch (e) { dire('La copie a échoué. Copie l’adresse depuis la barre du navigateur.'); } };
+function installe() {
+  const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /Android/.test(ua), dansAppli = ios && !/Safari\//.test(ua) || android && /; wv\)/.test(ua) || /FBAN|FBAV|Instagram|Snapchat|TikTok/i.test(ua);
+  const li = (i, t, p) => $('li', '', $('div', 'txt', $('b', '', String(i + 1)), $('div', '', $('h2', '', t), p ? $('p', '', p) : null)), SCHEMAS[i]());
+  const out = [btn('retour', () => vers('home'), 'Retour'), $('div', 'fav', $('h1', '', 'Installer l’app'))];
+  if (EN_APP) out.push($('p', 'note', 'Tu l’as déjà installée ! Montre ces étapes à tes amis.'), btn('gros clair installer', partage, 'Leur envoyer le lien'));
+  else if (dansAppli) out.push($('div', 'carte', $('p', '', `Tu es dans le navigateur d’une autre appli. Copie le lien, puis colle-le dans ${android ? 'Chrome' : 'Safari'} pour installer Rubrik’Hub.`), btn('gros', copieLien, 'Copier le lien')));
+  else if (android) out.push($('div', 'carte', $('p', '', 'Sur Android, ouvre ce lien dans Chrome, touche le menu à trois points, puis choisis « Ajouter à l’écran d’accueil » ou « Installer l’application ».'), invite ? btn('gros', () => { invite.prompt(); invite = null; }, 'Installer maintenant') : null));
+  else if (!ios) out.push($('p', 'note', 'À faire sur ton iPhone : ouvre ce lien dans Safari.'), btn('gros clair installer', copieLien, 'Copier le lien'));
+  if (!android) out.push($('ol', 'etapes',
+    li(0, 'Dans Safari, ouvre le menu, puis touche Partager', 'Le menu est à côté de l’adresse. Si tu vois déjà le carré avec une flèche, touche-le directement.'),
+    li(1, 'Choisis « Sur l’écran d’accueil »', 'Fais défiler la liste. S’il n’y est pas, touche « Modifier les actions » tout en bas.'),
+    li(2, 'Laisse « Ouvrir comme app web » activé, puis touche Ajouter'),
+    li(3, 'Ouvre Rubrik’Hub avec sa nouvelle icône', 'Ensuite, active les notifications en bas de l’accueil.')));
+  return out;
+}
+
+// Le mot de la fin
+function merci() {
+  const m = manque(), x = m.length ? premier(m[0]) : null;
+  return [$('div', 'merci', $('div', '', svg('<svg class="grand" viewBox="0 0 132 132" aria-hidden="true"><circle cx="66" cy="66" r="66" fill="#111"/><path d="M38 68L58 88L96 46" fill="none" stroke="#F9D74F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>'),
+    $('h1', '', 'Merci pour ta lecture\u00a0!'), $('p', '', S.arch ? 'À bientôt pour une autre édition.' : 'On se retrouve demain matin, vers 10h.'),
+    x ? btn('gros', () => ouvre(x), m.length === 1 ? 'Il te reste une rubrique à lire' : `Il te reste ${m.length} rubriques à lire`) : null,
+    btn(x ? 'gros clair' : 'gros', () => vers('home'), S.arch ? 'Revoir cette rubrique' : 'Revoir ta rubrique du jour'),
+    S.arch ? btn('gros clair', aujourdhui, 'Revenir à aujourd’hui') : null, btn('gros clair', () => vers('cal'), 'Rubriques précédentes')))];
+}
+
+// Rubriques précédentes : un calendrier, coché quand l'édition a été lue en entier
+const DEBUT = '2026-12-24', iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+async function listeDates() {
+  try {
+    const l = (await lire('https://api.github.com/repos/jbertrand43-cell/rubrikhub/contents/editions')).map(f => (f.name.match(/^(\d{4}-\d\d-\d\d)\.json$/) || [])[1]).filter(Boolean);
+    if (l.length) { S.dates = l; try { localStorage.setItem('rubrikhub-dates', JSON.stringify(l)); } catch (e) {} }
+  } catch (e) { try { S.dates = JSON.parse(localStorage.getItem('rubrikhub-dates') || '[]'); } catch (_) {} }
+  if (!S.dates.length && S.auj) for (let d = jour(DEBUT); iso(d) <= S.auj.date; d.setDate(d.getDate() + 1)) S.dates.push(iso(d));
+  if (S.auj && !S.dates.includes(S.auj.date)) S.dates.push(S.auj.date);
+  if (S.vue === 'cal') rendre();
+}
+async function ouvreJour(d) {
+  if (S.auj && d === S.auj.date) return aujourdhui();
+  try { const e = await lire(`${B}editions/${d}.json`); S.ed = e; S.arch = true; vers('home'); } catch (e) { dire('Cette édition n’est pas disponible pour l’instant.'); }
+}
+let datesVues = 0;
+function calendrier() {
+  if (Date.now() - datesVues > 3e5) { datesVues = Date.now(); listeDates(); }
+  const l = S.dates, fin = S.auj ? S.auj.date : auj(), m = S.mois || fin.slice(0, 7), [a, mo] = m.split('-').map(Number), d1 = new Date(a, mo - 1, 1), nb = new Date(a, mo, 0).getDate();
+  const va = n => () => { S.mois = iso(new Date(a, mo - 1 + n, 1)).slice(0, 7); rendre(); };
+  const av = btn('', va(-1), '‹'), ap = btn('', va(1), '›'); av.setAttribute('aria-label', 'Mois précédent'); ap.setAttribute('aria-label', 'Mois suivant'); av.disabled = m <= DEBUT.slice(0, 7); ap.disabled = m >= fin.slice(0, 7);
+  const g = $('div', 'jours', ['L', 'M', 'M', 'J', 'V', 'S', 'D'].map(x => $('span', '', x)), Array.from({ length: (d1.getDay() + 6) % 7 }, () => $('i')));
+  for (let j = 1; j <= nb; j++) {
+    const d = `${m}-${String(j).padStart(2, '0')}`;
+    if (!l.includes(d)) { g.append($('i', '', String(j))); continue; }
+    const lu = S.lus[d] === 1, b = btn(lu ? 'lu' : '', () => ouvreJour(d), String(j), lu ? svg(COCHE) : $('span', 'vide1'));
+    b.setAttribute('aria-label', jour(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }) + (lu ? ', lue' : ', pas encore lue')); g.append(b);
+  }
+  const lues = l.filter(d => S.lus[d] === 1).length;
+  return [$('div', 'fav', $('h1', '', 'Rubriques précédentes')), $('p', 'note', l.length ? `${lues} lue${lues > 1 ? 's' : ''} sur ${l.length}` : 'Chargement du calendrier…'),
+    $('div', 'mois', $('header', '', av, $('h2', '', d1.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })), ap), g,
+      $('div', 'legende', $('span', '', svg(COCHE), 'Lue en entier'), $('span', '', $('b', 'vide1'), 'Pas encore lue')))];
+}
+const ICONES = { home: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="12" height="9" rx="2.5"/><circle cx="19" cy="6.5" r="3.6"/><rect x="2" y="13" width="9" height="9" rx="2.5"/><rect x="13" y="13" width="9" height="9" rx="2.5"/></svg>', troph: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.500H17V9.500A5 5 0 0 1 7 9.500ZM7 5H3.500C3.500 8.500 5 10 7.300 10.300M17 5H20.500C20.500 8.500 19 10 16.700 10.300M12 14.500V18M8 20.500H16"/></svg>', cal: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 2.5V7M16 2.5V7M8.5 14L11 16.5L15.5 11.5"/></svg>' };
+const onglets = () => { const n = S.aimes.size + S.tente.size, o = (v, ic, t, f) => { const b = btn('', f || (() => vers(v)), ic, t); if (S.vue === v && !(v === 'home' && S.arch)) b.setAttribute('aria-current', 'page'); return b; };
+  const e = $('nav', 'onglets', o('home', svg(ICONES.home), 'Aujourd’hui', aujourdhui), o('cal', svg(ICONES.cal), 'Précédentes'), o('troph', svg(ICONES.troph), 'Trophées'), o('fav', coeur('currentColor', 'currentColor'), n ? `J’aime (${n})` : 'J’aime')); e.setAttribute('aria-label', 'Navigation'); return e; };
+
+// Notification du matin : le téléphone s'inscrit auprès du petit serveur (dossier serveur/)
+let SERVEUR = '', cleServeur = null, occupe = false;
+const de64 = t => Uint8Array.from(atob(t.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const abonneOk = () => { try { return localStorage.getItem('rubrikhub-abonne') === '1'; } catch (e) { return false; } };
+const noteAbo = v => { try { v ? localStorage.setItem('rubrikhub-abonne', '1') : localStorage.removeItem('rubrikhub-abonne'); } catch (e) {} };
+const poste = async (p, sub) => { const x = await fetch(SERVEUR + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sub }) }); if (!x.ok) throw new Error(x.status); };
+const prepare = async () => { if (!cleServeur) cleServeur = (await (await fetch(SERVEUR + '/cle')).json()).cle; };
+const un = f => async () => { if (occupe) return; occupe = true; try { await f(); } finally { occupe = false; } };
+const abonne = un(async () => {
+  try {
+    if (await Notification.requestPermission() !== 'granted') { rendre(); return dire('Les notifications sont refusées pour l’instant.'); }
+    await prepare();
+    const reg = await navigator.serviceWorker.ready, av = await reg.pushManager.getSubscription(); if (av) await av.unsubscribe();
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: de64(cleServeur) });
+    await poste('/abonne', sub.toJSON()); noteAbo(true); rendre(); dire('C’est réglé. À demain matin !');
+  } catch (e) { dire('L’activation a échoué. Réessaie dans un instant.'); }
+});
+const essai = un(async () => { try { const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (!sub) { noteAbo(false); return rendre(); } await poste('/essai', sub.toJSON()); dire('Message envoyé : il arrive dans quelques secondes.'); } catch (e) { dire(e.message === '429' ? 'Attends 30 secondes entre deux essais.' : 'L’essai a échoué. Désactive puis réactive les notifications.'); } });
+const quitte = un(async () => { try { const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription(); if (sub) { await poste('/desabonne', sub.toJSON()); await sub.unsubscribe(); } noteAbo(false); rendre(); dire('Tu ne recevras plus de notifications.'); } catch (e) { dire('Ça n’a pas marché. Réessaie dans un instant.'); } });
+function notif() {
+  const app1 = navigator.standalone || matchMedia('(display-mode: standalone)').matches, ok = 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator;
+  const c = $('div', 'carte', $('h1', '', 'L’édition du matin, en notification'));
+  if (!app1 || !ok) c.append($('p', '', 'Les notifications ne marchent qu’une fois l’app installée. Ajoute Rubrik’Hub à ton écran d’accueil, puis ouvre-la avec son icône.'), btn('gros', () => vers('installe'), 'Voir comment l’installer'));
+  else if (!SERVEUR) c.append($('p', '', 'Les notifications arrivent très bientôt. Encore un peu de patience !'));
+  else if (Notification.permission === 'denied') c.append($('p', '', 'Les notifications sont bloquées. Va dans Réglages, Notifications, Rubrik’Hub, et autorise-les.'));
+  else if (abonneOk() && Notification.permission === 'granted') c.append($('p', '', 'C’est activé : tu seras averti dès que l’édition est en ligne, vers 10h.'), btn('gros', essai, 'Envoyer un essai'), btn('gros clair', quitte, 'Désactiver'));
+  else { prepare().catch(() => {}); c.append($('p', '', 'Reçois un message dès que la nouvelle édition est en ligne, vers 10h. Un seul appui, sans compte.'), btn('gros', abonne, 'Activer les notifications'), $('p', 'l', 'Seule l’adresse technique de notification de ton téléphone est enregistrée. Tu peux arrêter quand tu veux.')); }
+  return [btn('retour', () => vers('home'), 'Retour à l’édition'), c];
+}
+const partage = async () => { const d = { title: 'Rubrik’Hub', text: 'Le journal positif du matin, à lire en 3 minutes.', url: OFFICIEL }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); dire('Lien copié.'); } } catch (e) {} };
+function rendre() { valide(); app.className = S.vue; app.replaceChildren(...(S.vue === 'art' ? article() : S.vue === 'fav' ? favoris() : S.vue === 'swipe' ? swipe() : S.vue === 'blagues' ? blagues() : S.vue === 'notif' ? notif() : S.vue === 'fin' ? merci() : S.vue === 'installe' ? installe() : S.vue === 'cal' ? calendrier() : S.vue === 'troph' ? pageTrophees() : S.vue === 'nouv' ? nouveautes() : S.vue === 'sauve' ? sauvegarde() : accueil()).concat(['home', 'cal', 'fav', 'troph'].includes(S.vue) && S.ed ? [onglets()] : []).filter(Boolean)); }
+
+const rate = () => dire('Ça n’a pas été enregistré. Libère un peu de place sur ton téléphone et réessaie.');
+async function aime(x, sans) {
+  const ok = S.aimes.has(x.id), avant = S.aimes.get(x.id);
+  const v = { id: x.id, le: Date.now(), item: JSON.parse(JSON.stringify(x)) };
+  if (ok) S.aimes.delete(x.id); else S.aimes.set(x.id, v);
+  if (!sans) rendre();
+  try { garde(); } catch (e) { if (ok) S.aimes.set(x.id, avant); else S.aimes.delete(x.id); rendre(); rate(); }
+}
+async function passe(x) {
+  S.passes.add(x.id); const av = S.aimes.get(x.id); S.aimes.delete(x.id);
+  const n = choix(x.k); if (n) ouvre(n); else { dire('Tout est vu dans cette rubrique. À demain !'); vers('home'); }
+  try { garde(); }
+  catch (e) { S.passes.delete(x.id); if (av) S.aimes.set(x.id, av); rendre(); rate(); }
+}
+// Tes choix restent sur ton téléphone
+let gele = false, tverif;
+const ecris = () => localStorage.setItem(CLE, JSON.stringify({ aimes: [...S.aimes.values()], passes: [...S.passes], vus: [...S.vus].slice(-600), sels: Object.fromEntries(Object.entries(S.sels).sort().slice(-60)), lus: S.lus, tente: [...S.tente.values()], troph: S.troph, serie: S.serie, rires: S.rires, app: S.app }));
+const garde = () => { if (gele) return; ecris(); clearTimeout(tverif); tverif = setTimeout(verifie, 700); };
+{
+  let brut = null, m = {}; try { brut = localStorage.getItem(CLE) || TEST && localStorage.getItem('rubrikhub') || null; m = JSON.parse(brut || '{}') || {}; } catch (e) {}
+  try { S.aimes = new Map((m.aimes || []).map(x => [x.id, x])); S.passes = new Set(m.passes || []); S.vus = new Set(m.vus || []); S.sels = m.sels || (m.sel && m.sel.date ? { [m.sel.date]: { carnet: m.sel.carnet, blague: m.sel.blague } } : {}); S.lus = m.lus || {}; } catch (e) {}
+  try { S.tente = new Map((m.tente || []).filter(t => t.item).map(t => [t.id, t])); S.troph = m.troph || {}; S.serie = m.serie || S.serie; S.rires = Number.isFinite(m.rires) ? m.rires : S.vus.size; S.app = m.app || {}; } catch (e) {}
+  // Une première installation ne voit ni la fenêtre ni les étiquettes des nouveautés
+  if (S.app.v !== NV) S.app = { v: NV, le: Date.now(), vues: 0, lu: false, neuf: !brut && !TEST };
+  S.app.vues++;
+}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+
+// ---------- Version 1.1 : trophées, voyages, nouveautés, sauvegarde ----------
+const symb = c => { const i = $('img'); i.alt = ''; i.src = `${B}dessins/${c}.webp`; return i; };
+const etiquette = k => !S.arch && !S.app.neuf && (k === 'bonplan' ? TEST || S.ed && S.ed.date <= BONPLAN_NEUF : Date.now() - S.app.le < 7 * 864e5) ? $('span', 'neuf', 'NOUVEAU') : null;
+const jn = s => { const [a, m, j] = s.split('-').map(Number); return Date.UTC(a, m - 1, j) / 864e5; };
+const enLettres = s => jour(s).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }).replace(/^1 /, '1er ');
+
+// Série de jours : un joker par semaine (du lundi au dimanche) couvre un jour manqué
+const lundi = n => n - (n + 3) % 7;
+function visite() {
+  const a = jn(auj()), s = S.serie, trou = s.d === null ? 0 : a - s.d;
+  if (s.d !== null && trou <= 0) return;
+  let ok = s.d !== null, j = s.j;
+  for (let d = s.d + 1; ok && d < a; d++) { if (lundi(d) === j) ok = false; else j = lundi(d); }
+  if (ok && trou > 1) dire('Ton joker a sauvé ta série !');
+  S.serie = { n: ok ? s.n + 1 : 1, d: a, j: ok ? j : s.j };
+  try { garde(); } catch (e) {}
+}
+
+const METAL = ['bronze', 'argent', 'or'];
+const lieux = () => [...S.aimes.values()].map(a => a.item).filter(x => x && x.k === 'carnet');
+const FAM = [
+  { id: 'reg', nom: 'Régularité', d: '1f525', p: [3, 7, 28], n: () => S.serie.n, u: 'jours de suite' },
+  { id: 'voy', nom: 'Voyageur', d: '1f30d', p: [10, 50, 100], n: () => lieux().length, u: 'lieux aimés' },
+  { id: 'lec', nom: 'Lecteur', d: '1f4f0', p: [5, 30, 100], n: () => Object.values(S.lus).filter(v => v === 1).length, u: 'éditions finies' },
+  { id: 'rig', nom: 'Rigolo', d: '1f602', p: [25, 100, 300], n: () => S.rires, u: 'chutes révélées' }];
+const UNI = [
+  { id: 'globe', nom: 'Globe-trotteur', d: '1f9f3', aide: 'Marque un voyage comme fait', ok: () => [...S.tente.values()].some(t => t.fait) },
+  { id: 'noel', nom: 'Édition de Noël', d: '1f381', secret: true, aide: 'Tu as lu une édition du 25 décembre', ok: () => Object.entries(S.lus).some(([d, v]) => v === 1 && d.endsWith('-12-25')) },
+  { id: 'pays', nom: '10 pays', d: '1f5fa-fe0f', secret: true, aide: 'Tu as aimé des lieux dans 10 pays', ok: () => new Set(lieux().map(x => x.court)).size >= 10 }];
+const niveau = f => [2, 1, 0].find(i => S.troph[f.id + i]) ?? -1;
+const TOUR = [0, 1, 2, 4, 7, 6, 5, 3]; // les cases s'allument dans le sens des aiguilles d'une montre
+function face(d, base, haut, n) {
+  const c = Array.from({ length: 8 }, (_, i) => { const r = TOUR.indexOf(i), m = r < n ? haut : base, e = $('i', m >= 0 ? 'm' + m : ''); e.style.animationDelay = .35 + r * .07 + 's'; return e; });
+  const f = $('div', 'face' + (base < 0 ? ' gris' : ''), c.slice(0, 4), $('span', '', symb(d)), c.slice(4)); f.setAttribute('aria-hidden', 'true'); return f;
+}
+function faceFam(f) { const v = niveau(f), but = f.p[v + 1], n = Math.min(f.n(), but || 0); return face(f.d, v, v + 1, but ? Math.min(8, n ? Math.max(1, Math.floor(8 * n / but)) : 0) : 0); }
+const gagnes = () => FAM.reduce((t, f) => t + niveau(f) + 1, 0) + UNI.filter(u => S.troph[u.id]).length;
+
+// Un trophée gagné reste gagné : on ne fait qu'ajouter
+function verifie() {
+  if (gele) return; const fete = [];
+  FAM.forEach(f => { const v = niveau(f), n = f.n(); let h = -1; f.p.forEach((p, i) => { if (n >= p) h = i; });
+    if (h > v) { for (let i = 0; i <= h; i++) S.troph[f.id + i] = S.troph[f.id + i] || Date.now(); fete.push({ d: f.d, m: h, t: `${f.nom} : ${METAL[h]} !`, p: `${f.p[h]} ${f.u}, bravo !` }); } });
+  UNI.forEach(u => { if (!S.troph[u.id] && u.ok()) { S.troph[u.id] = Date.now(); fete.push({ d: u.d, m: 2, t: `${u.nom} !`, p: (u.secret ? 'Trophée secret trouvé. ' : '') + (u.secret ? u.aide + '.' : 'Premier voyage accompli, bravo !') }); } });
+  if (!fete.length) return;
+  try { ecris(); } catch (e) {}
+  if (S.vue === 'home' || S.vue === 'troph') rendre();
+  montre(() => celebre(fete));
+}
+
+// Fenêtres par-dessus l'appli, une à la fois
+const attente = []; let boite = null;
+function montre(f) { attente.push(f); if (!boite) prochaine(); }
+function prochaine() {
+  const f = attente.shift(); app.inert = !!f; if (!f) { boite = null; return; }
+  boite = $('div', 'boite', f()); boite.tabIndex = -1; boite.setAttribute('role', 'dialog'); boite.setAttribute('aria-modal', 'true'); boite.setAttribute('aria-label', boite.querySelector('h1').textContent);
+  document.body.append(boite); boite.focus();
+}
+const ferme = puis => () => { if (boite) boite.remove(); boite = null; if (puis) puis(); prochaine(); };
+function celebre(l) {
+  const x = l[0], autres = l.slice(1);
+  return $('div', 'fete', face(x.d, x.m, x.m, 8), $('p', '', autres.length ? `${l.length} trophées débloqués` : 'Trophée débloqué'), $('h1', '', x.t), $('p', '', x.p),
+    autres.length ? $('p', '', 'Et aussi : ' + autres.map(a => a.t.replace(/ !$/, '')).join(', ') + '.') : null,
+    $('div', 'boutons', btn('gros', ferme(), 'Super !'), btn('gros clair', ferme(() => vers('troph')), 'Voir mes trophées')));
+}
+const evolue = () => $('div', '', $('h1', '', 'Rubrik’Hub évolue !'), $('ul', 'nvt', [
+  ['1f3c6', 'Gagne des trophées', 'Lis, ris, voyage et passe du bronze à l’or.'], ['1f9f3', 'Un bon plan voyage chaque jeudi', 'Au départ de Lyon, Paris ou Genève.'],
+  ['1f4a1', 'Une astuce voyage', 'Les six autres jours de la semaine.'], ['1f4be', 'Sauvegarde tes données', 'Pour les retrouver si tu changes de téléphone.']
+].map(([d, t, p]) => $('li', '', symb(d), $('div', '', $('b', '', t), p)))), $('div', 'boutons', btn('gros', ferme(), 'C’est parti !'), btn('gros clair', ferme(() => vers('nouv')), 'Voir toutes les nouveautés')));
+
+function carteTrophees() {
+  const l = FAM.map(f => ({ f, but: f.p[niveau(f) + 1], n: f.n() })).filter(x => x.but).sort((a, b) => b.n / b.but - a.n / a.but), x = l[0];
+  return btn('trophees', () => vers('troph'), faceFam(x ? x.f : FAM[0]), $('div', '', $('span', 'rang', $('span', 'l', `Mes trophées : ${gagnes()} sur 15`), etiquette('troph')),
+    $('span', 'h', x ? `${x.f.nom} : plus que ${Math.max(1, x.but - x.n)} pour ${METAL[niveau(x.f) + 1] === 'or' ? 'l’or' : METAL[niveau(x.f) + 1] === 'argent' ? 'l’argent' : 'le bronze'}` : 'Tu as tout l’or. Chapeau !')));
+}
+function pageTrophees() {
+  const joker = S.serie.j !== lundi(jn(auj()));
+  return [$('div', 'fav', $('h1', '', 'Mes trophées')), $('p', 'note', `${gagnes()} sur 15. Un trophée gagné reste gagné.`), $('div', 'pile', FAM.map(f => {
+    const v = niveau(f), but = f.p[v + 1], n = f.n(), j = $('i'); j.style.width = (but ? Math.min(100, 100 * n / but) : 100) + '%';
+    return $('div', 'fam', faceFam(f), $('div', '', $('h2', '', f.nom + (v >= 0 ? ' : ' + METAL[v] : '')), $('div', 'jauge', j), $('p', '', but ? `${n} sur ${but} ${f.u}, prochain\u00a0:\u00a0${METAL[v + 1]}` : `${n} ${f.u}. Tout est gagné !`), f.id === 'reg' ? $('p', '', joker ? 'Joker de la semaine : disponible' : 'Joker de la semaine : utilisé') : null));
+  })), $('h2', 'st', 'Trophées uniques et secrets'), $('div', 'pile', $('div', 'uniq', UNI.map(u => { const ok = !!S.troph[u.id], cache = u.secret && !ok;
+    return $('div', 'u', face(cache ? '2753' : u.d, ok ? 2 : -1, 2, 0), cache ? 'Secret' : u.nom, $('small', '', cache ? 'À toi de le trouver' : u.aide)); })))];
+}
+
+// Voyages : astuce du jour et bon plan du jeudi
+function tuileVoyage(x) {
+  const haut = $('span', 'rang', $('span', 'l', nom(x) + (ouverte(x.k) ? ' ✓' : '')), etiquette(x.k));
+  if (x.k !== 'bonplan') return btn('t c3', () => ouvre(x), haut, $('span', 'h', x.titre));
+  const i = image(x); if (!i) cherche(x);
+  return btn('t c3 v', () => ouvre(x), i || $('div', 'pays', x.court || ''), $('div', '', haut, $('span', 'h', x.titre), $('span', 'l', (x.v || {}).depart || '')));
+}
+function fiche(x) {
+  const v = x.v, out = [], P = v.periodes || {}, l = a => Array.isArray(a) ? a : [];
+  const sec = (t, ...k) => out.push($('div', 'fiche', $('h2', '', t), ...k)), txt = (t, k) => k && sec(t, $('p', '', k)), paires = (t, a) => l(a).length && sec(t, $('ul', '', l(a).map(([b, c]) => $('li', '', $('b', '', b), c || ''))));
+  if (l(v.lieux).some(id => S.aimes.has(id))) out.push($('p', 'deja', 'Tu avais aimé cet endroit !'));
+  const rep = (t, k) => k ? $('div', '', $('small', '', t), $('b', '', k)) : null;
+  out.push($('div', 'reperes', rep('Pars', v.depart), rep('Pose tes congés avant le', v.conges && enLettres(v.conges)), rep('Réserve vers le', v.reserver && enLettres(v.reserver)), rep(v.duree || 'Budget', v.budget)));
+  paires('Meilleures périodes', [['Idéal', P.ideal], ['Bon compromis', P.compromis], ['À éviter', P.eviter]].filter(p => p[1]));
+  txt('Le budget', v.calcul); txt('Côté congés', v.vacances); paires('Y aller', v.trajets); paires('Dormir', v.logements); paires('À faire', v.sorties); txt('À table', v.table); paires('Le programme', v.programme); txt('L’astuce qui fait économiser', v.astuce); txt('Le piège à éviter', v.piege); txt('Papiers et monnaie', v.pratique);
+  if (v.releve) out.push($('p', 'l', `Prix relevés le ${enLettres(v.releve)} : ils peuvent changer.`));
+  const liens = l(v.liens).filter(k => https(k[1])).map(([t, u]) => { const a = $('a', '', t); a.href = u; a.target = '_blank'; a.rel = 'noopener'; return a; });
+  if (liens.length) sec('Liens utiles', ...liens);
+  return out;
+}
+function actionsVoyage(x) {
+  const t = S.tente.get(x.id), bascule = f => () => { const av = S.tente.get(x.id); f(); try { garde(); } catch (e) { if (av) S.tente.set(x.id, av); else S.tente.delete(x.id); rate(); } rendre(); };
+  const a = btn(t ? 'oui' : '', bascule(() => t ? S.tente.delete(x.id) : S.tente.set(x.id, { id: x.id, le: Date.now(), fait: 0, item: JSON.parse(JSON.stringify(x)) })), coeur(t ? '#111' : 'none', '#111'), 'Ça me tente'); a.setAttribute('aria-pressed', !!t);
+  const b = t ? btn(t.fait ? 'oui' : '', bascule(() => S.tente.set(x.id, { ...t, fait: t.fait ? 0 : Date.now() })), t.fait ? 'Voyage fait ✓' : 'Voyage fait') : null; if (b) b.setAttribute('aria-pressed', !!t.fait);
+  return $('div', 'fiche', $('div', 'act', a, b), t && !t.fait ? $('p', 'l', 'Les deux dates te seront rappelées ici, à l’ouverture de l’appli.') : null);
+}
+// Rappels à l'ouverture : congés (les 14 jours avant), puis réservation (une semaine avant et après)
+function rappels() {
+  const a = jn(auj()), out = [];
+  for (const { item: x, fait } of S.tente.values()) { const v = x.v; if (fait || !v) continue;
+    const m = v.reserver && Math.abs(a - jn(v.reserver)) <= 7 ? 'C’est le moment de réserver.' : v.conges && jn(v.conges) - a >= 0 && jn(v.conges) - a <= 14 ? `Pose tes congés avant le ${enLettres(v.conges)}.` : null;
+    if (m) out.push(btn('rappel', () => ouvre(x, 'fav'), $('small', '', `Ça te tente : ${x.court}, ${(v.depart || '').replace(/^Du/, 'du')}`), m)); }
+  return out;
+}
+
+const NOTES = [['1.1', 'janvier 2027', [
+  ['Trophées', ['Quatre familles : Régularité, Voyageur, Lecteur et Rigolo, du bronze à l’or', 'Des trophées secrets à découvrir', 'Un joker par semaine : un jour raté ne casse pas ta série', 'Un trophée gagné reste gagné']],
+  ['Voyage', ['Un bon plan voyage chaque jeudi, au départ de Lyon, Paris ou Genève', 'Une astuce voyage les six autres jours', '« Ça me tente » pour garder un bon plan et te rappeler les dates', '« Voyage fait » pour débloquer Globe-trotteur']],
+  ['Et aussi', ['Sauvegarde et restauration de tes données', 'Le radar du dimanche est consacré à la santé', 'Une étiquette « NOUVEAU » signale les nouveautés pendant une semaine', 'Sur Android, l’installation est mieux expliquée, avec Chrome']]]],
+  ['1.0', '24 décembre 2026', [['Première version', ['Le journal positif du matin, à lire en 3 minutes', 'Le carnet de découvertes et les blagues à faire défiler', 'Les notifications et le calendrier des rubriques précédentes']]]]];
+const nouveautes = () => [btn('retour', () => vers('home'), 'Retour'), $('div', 'fav', $('h1', '', 'Les nouveautés')), ...NOTES.map(([n, d, g]) => { const c = $('div', 'carte notes', $('p', 'l', d), $('h2', '', 'Version ' + n), g.map(([t, l]) => [$('h3', '', t), $('ul', '', l.map(x => $('li', '', x)))]).flat()); c.style.marginBottom = '12px'; return c; })];
+
+// Sauvegarde : un fichier texte à garder, à rouvrir sur un autre téléphone
+async function exporte() {
+  try {
+    ecris(); const t = JSON.stringify({ app: 'rubrikhub', format: 1, le: auj(), donnees: JSON.parse(localStorage.getItem(CLE)) }), f = new File([t], `rubrikhub-sauvegarde-${auj()}.txt`, { type: 'text/plain' });
+    if (navigator.canShare && navigator.canShare({ files: [f] })) return await navigator.share({ files: [f] });
+    const a = $('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); dire('Sauvegarde téléchargée.');
+  } catch (e) { if (e.name !== 'AbortError') dire('La sauvegarde a échoué. Réessaie dans un instant.'); }
+}
+async function importe(f) {
+  let d; try { if (f.size > 8e6) throw 0; d = JSON.parse(await f.text()); const m = d.donnees; if (d.app !== 'rubrikhub' || !m || ![m.aimes, m.passes, m.vus].every(Array.isArray) || !m.aimes.every(x => x && x.id && x.item) || typeof m.lus !== 'object' || !m.lus) throw 0; } catch (e) { return dire('Ce fichier n’est pas une sauvegarde de Rubrik’Hub.'); }
+  montre(() => $('div', '', $('h1', '', 'Restaurer cette sauvegarde ?'), $('p', '', `Elle date du ${jour(d.le).toLocaleDateString('fr-FR')}. Elle remplacera tes coups de cœur, tes lectures et tes trophées actuels.`), $('div', 'boutons',
+    btn('gros', () => { try { localStorage.setItem(CLE, JSON.stringify(d.donnees)); gele = true; location.reload(); } catch (e) { ferme()(); rate(); } }, 'Oui, restaurer'), btn('gros clair', ferme(), 'Annuler'))));
+}
+function sauvegarde() {
+  const i = $('input'); i.type = 'file'; i.hidden = true; i.onchange = () => { if (i.files[0]) importe(i.files[0]); i.value = ''; };
+  return [btn('retour', () => vers('home'), 'Retour'), $('div', 'carte', $('h1', '', 'Sauvegarder / restaurer'), $('p', '', 'Tes coups de cœur, tes lectures et tes trophées restent sur ce téléphone. Garde une copie pour les retrouver si tu en changes.'),
+    btn('gros', exporte, 'Sauvegarder mes données'), $('p', 'l', 'Sur iPhone, choisis « Enregistrer dans Fichiers ».'), btn('gros clair', () => i.click(), 'Restaurer une sauvegarde'), i, $('p', 'l', 'Les notifications sont à réactiver sur le nouveau téléphone.'))];
+}
+
+// Page de test seulement : contenus d'essai et raccourcis pour tout vérifier
+function contenuTest(e, t) {
+  const j = new Date().getDay(), a = t.astuces[j]; if (!Array.isArray(e.items)) return;
+  if (a && !e.items.some(x => x.k === 'astuce')) e.items.push({ id: 'essai-astuce-' + j, k: 'astuce', rub: 'Astuce voyage', ...a });
+  if (t.bonplan && !e.items.some(x => x.k === 'bonplan')) e.items.push(t.bonplan);
+}
+let tourFete = 0;
+const outilsTest = () => $('div', 'outils', $('p', '', 'Outils de test (absents de la version finale)'), btn('gros clair', () => montre(evolue), 'Revoir la fenêtre des nouveautés'),
+  btn('gros clair', () => { const f = FAM[tourFete % 4], m = tourFete++ % 3; montre(() => celebre([{ d: f.d, m, t: `${f.nom} : ${METAL[m]} !`, p: `${f.p[m]} ${f.u}, bravo !` }])); }, 'Voir l’animation d’un trophée'),
+  btn('gros clair', () => montre(() => $('div', '', $('h1', '', 'Tout remettre à zéro ?'), $('p', '', 'Seules les données de la page de test seront effacées.'), $('div', 'boutons', btn('gros', () => { gele = true; localStorage.setItem(CLE, '{}'); location.reload(); }, 'Oui, effacer'), btn('gros clair', ferme(), 'Annuler')))), 'Remettre le test à zéro'));
+
+// Photo libre cherchée sur Wikimedia Commons quand une destination n'en a pas
+const cours = new Set();
+let photos = {}; try { photos = JSON.parse(localStorage.getItem('rubrikhub-photos') || '{}'); } catch (e) {}
+async function cherche(x) {
+  if (cours.has(x.id) || !x.cherche) return; cours.add(x.id);
+  try {
+    const q = new URLSearchParams({ action: 'query', format: 'json', origin: '*', generator: 'search', gsrnamespace: 6, gsrlimit: 12, gsrsearch: x.cherche + ' filetype:bitmap', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: 1280 });
+    const d = await (await fetch('https://commons.wikimedia.org/w/api.php?' + q)).json();
+    const l = Object.values(d.query.pages).sort((a, b) => a.index - b.index).map(p => p.imageinfo[0]).filter(i => i.mime === 'image/jpeg' && i.width >= 1200 && i.width > i.height * 1.15 && i.width < i.height * 2.2);
+    if (!l.length) return;
+    const m = l[0].extmetadata || {}, txt = k => new DOMParser().parseFromString((m[k] || {}).value || '', 'text/html').body.textContent.trim().slice(0, 60);
+    photos[x.id] = { photo: l[0].thumburl, credit: [txt('Artist'), txt('LicenseShortName'), 'Wikimedia Commons'].filter(Boolean).join(', ') };
+    try { localStorage.setItem('rubrikhub-photos', JSON.stringify(photos)); } catch (e) {}
+    S.voy = S.voy.map(v => v.photo ? v : { ...v, ...photos[v.id] }); if (S.vue === 'swipe') { if (S.maj) S.maj(x.id); } else if (S.vue === 'home' || S.vue === 'fav' || S.vue === 'art' && S.id === x.id) rendre();
+  } catch (e) {}
+}
+
+const lire = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); };
+// Si une version plus récente de l'appli est en ligne, on la charge
+const VERSION = document.querySelector('meta[name=version]').content;
+async function maj() {
+  try {
+    const t = await (await fetch('./', { cache: 'reload' })).text(), v = (t.match(/name="version" content="(\d+)"/) || [])[1];
+    if (v && +v > +VERSION && S.vue === 'home' && sessionStorage.getItem('maj') !== v) { sessionStorage.setItem('maj', v); location.reload(); }
+  } catch (e) {}
+}
+let vu = 0;
+async function charge() {
+  vu = Date.now(); visite(); if (S.vue === 'home') maj();
+  try {
+    const [e, v, b, essais] = await Promise.all([lire(B + 'editions/derniere.json'), lire(B + 'voyages.json'), lire(B + 'blagues.json').catch(() => []), TEST ? lire('essais.json').catch(() => null) : null]);
+    if (essais) contenuTest(e, essais);
+    lire(B + 'serveur.json').then(x => { if (https(x.url)) SERVEUR = x.url.replace(/\/+$/, ''); }).catch(() => {});
+    S.auj = e; if (!S.arch) S.ed = e; S.bl = b.map(x => ({ ...x, k: 'blague' }));
+    S.voy = v.map(x => ({ ...x, k: 'carnet', ...(x.photo ? {} : photos[x.id]) })).sort((a, b) => a.id < b.id ? -1 : 1);
+    if (S.vue === 'home') rendre();
+  } catch (e) { if (!S.ed) { const n = app.querySelector('.note'); if (n) n.textContent = 'L’édition n’a pas pu être chargée. Vérifie ta connexion, puis rouvre l’appli.'; } }
+}
+rendre(); charge();
+try { garde(); } catch (e) {}
+if (S.app.vues <= 2 && !S.app.lu && !S.app.neuf) montre(evolue);
+// Quand on rouvre l'appli, elle va chercher la nouvelle édition
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - vu > 6e4) charge(); });
+if (!TEST && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+}
+</script>
+</body>
+</html>
