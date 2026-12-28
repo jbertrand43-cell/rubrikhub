@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="16">
-<meta name="numero" content="1.01">
+<meta name="version" content="17">
+<meta name="numero" content="1.02">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -164,7 +164,8 @@ const auj = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.
 const https = u => typeof u === 'string' && u.startsWith('https://');
 const blob = u => https(u) || /^photos\/[\w.-]+$/.test(u || '') ? u : null;
 
-const items = () => S.ed && Array.isArray(S.ed.items) ? S.ed.items.filter(x => x && x.id && x.titre) : [];
+const PAUSE = ['radar']; // rubriques en pause, cachées aussi dans les éditions passées
+const items = () => S.ed && Array.isArray(S.ed.items) ? S.ed.items.filter(x => x && x.id && x.titre && !PAUSE.includes(x.k)) : [];
 const pile = k => (k === 'carnet' ? S.voy : k === 'blague' ? [...items().filter(x => x.k === k), ...S.bl.filter(x => !S.vus.has(x.id))] : items().filter(x => x.k === k)).filter(x => !S.passes.has(x.id));
 // 5 lieux et 5 blagues par édition : le choix est fait une fois, puis gardé
 const PAR_JOUR = 5;

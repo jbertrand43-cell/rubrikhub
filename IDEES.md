@@ -165,3 +165,8 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 - Série en cours (2 jours ou plus), joker déjà utilisé : « Ta série de X jours s'arrête ce soir ! »
 - Série en cours, joker disponible : « Ta série de X jours t'attend »
 - Pas de série : « Tu te souviens de nous ? » après 3 jours d'absence, puis une semaine plus tard, puis plus rien
+
+## 10. Mon radar (en pause, pour une prochaine version)
+
+- Retiré avec la 1.02 (28 décembre 2026). Pour le remettre : vider `PAUSE` dans `index.html` et compléter les consignes du matin. Raison : ses thèmes suivaient les goûts d'une seule personne
+- À réfléchir : comment l'adapter à chaque lecteur, par exemple avec des thèmes à choisir dans Paramètres
