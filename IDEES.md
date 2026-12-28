@@ -147,3 +147,13 @@ Deux phrases, les six jours sans bon plan. Sources officielles pour les papiers,
 | A | #111111 | #F9D74F | #1E1E1E | #FFFFFF | #111111, texte jaune |
 | B | #151515 | #000000 | #2A2A2A | #F5F2E8 | #F9D74F |
 | C | #4A3C0A | #15120A | #2C2512 | #FBF0C4 | #E3BE3A |
+
+## 8. Page « Paramètres » (prévue pour la 1.2)
+
+- Accès à trancher : roue crantée en haut à droite de l'accueil (proposé), ou 5e onglet en bas
+- Apparence : Automatique, Clair ou Sombre, puis les trois styles sombres A, B et C en aperçu ; le changement s'applique tout de suite
+- Notifications du matin
+- Sauvegarder / restaurer
+- Partager l'appli, comment installer l'app
+- Nouveautés et numéro de version
+- Le bas de l'accueil est allégé : ces boutons n'y sont plus
