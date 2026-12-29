@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "2026-12-29-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "À vos marques",
+   "titre": "Le Cross de la Loire Sauvage revient à Brives-Charensac",
+   "texte": [
+    "Dimanche 3 janvier, Velay Athlétisme organise sa 5e édition à Audinet. Licencié ou non, tout le monde peut courir : environ 200 participants sont attendus.",
+    "Nouveautés : un parcours plus dynamique et un relais d’entreprise. De quoi motiver tes collègues !"
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/le-cross-loire-sauvage-revient-en-terres-brivoises"
+  },
+  {
+   "id": "2026-12-29-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1675",
+   "titre": "29 décembre 1675 : le roi d’Angleterre interdit les cafés",
+   "texte": [
+    "Charles II voit dans ces lieux de discussion des nids à fausses nouvelles contre son gouvernement.",
+    "Les cafetiers protestent et le roi recule quelques jours plus tard, avant même l’entrée en vigueur. On ne touche pas à la pause café !"
+   ],
+   "src": "Hérodote",
+   "url": "https://www.herodote.net/almanach-jour-1229.php"
+  },
+  {
+   "id": "2026-12-29-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "As du vol",
+   "titre": "La libellule chasse bien mieux que le tigre",
+   "texte": [
+    "Elle attrape sa proie jusqu’à 97 % du temps. Le tigre, lui, réussit environ une attaque sur dix.",
+    "Le vrai fauve de l’étang a donc quatre ailes."
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-29-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Quelle pompe",
+   "titre": "Ton cœur brasse environ 9 500 litres de sang par jour",
+   "texte": [
+    "C’est l’équivalent de plus de 60 baignoires de 150 litres.",
+    "Pour y arriver, il bat à peu près 100 000 fois en 24 heures. Sans jamais poser de RTT !"
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-29-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Que de lunes",
+   "titre": "Il y a plus de 900 lunes autour de nous",
+   "texte": [
+    "En mars 2025, on comptait 953 satellites naturels connus dans le Système solaire.",
+    "Le total dépend de ce qu’on accepte d’appeler une lune. La nôtre a en tout cas de la compagnie !"
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-29-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "En peluche",
+   "titre": "Pourquoi l’ours en peluche refuse-t-il le dessert ?",
+   "texte": [
+    "Parce qu’il est déjà rembourré."
+   ],
+   "dessin": [
+    "1f9f8",
+    "1f370"
+   ],
+   "surprise": "1f60b"
+  },
+  {
+   "id": "2026-12-29-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Tic-tac",
+   "titre": "Quel est le comble pour un horloger ?",
+   "texte": [
+    "Ne pas avoir une minute à lui."
+   ],
+   "dessin": [
+    "1f570-fe0f",
+    "1f527"
+   ],
+   "surprise": "1f62b"
+  },
+  {
+   "id": "2026-12-29-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Clap de fin",
+   "titre": "Que dit une puce à une autre en sortant du cinéma ?",
+   "texte": [
+    "« On rentre à pied ou on prend un chien ? »"
+   ],
+   "dessin": [
+    "1f3ac",
+    "1f319"
+   ],
+   "surprise": "1f415"
+  },
+  {
+   "id": "2026-12-29-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Sans danger",
+   "titre": "Qu’est-ce qui a plein de dents mais ne mord jamais ?",
+   "texte": [
+    "Un peigne."
+   ],
+   "dessin": [
+    "1f9b7",
+    "2753"
+   ],
+   "surprise": "1f487"
+  },
+  {
+   "id": "2026-12-29-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Mélomane",
+   "titre": "Quelle est la note de musique préférée du boulanger ?",
+   "texte": [
+    "Le « mi »… de pain."
+   ],
+   "dessin": [
+    "1f3b5",
+    "1f468-200d-1f373"
+   ],
+   "surprise": "1f35e"
+  },
+  {
+   "id": "2026-12-29-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "Message clair",
+   "titre": "Transforme un brouillon confus en message efficace",
+   "texte": [
+    "Copie ce prompt : « Réécris ce message en 5 lignes maximum, ton poli et naturel. Mets la demande au début et la date limite à la fin. Signale ce qui manque. Voici mon brouillon : … »",
+    "Retire les noms et les infos privées avant de coller."
+   ]
+  },
+  {
+   "id": "2026-12-29-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Ils sont là !",
+   "titre": "Deux marsupiaux qu’on croyait disparus sont bien vivants",
+   "texte": [
+    "On ne les connaissait que par des fossiles vieux d’environ 6 000 ans. Un planeur à queue annelée et un phalanger pygmée à longs doigts ont été retrouvés en Papouasie indonésienne.",
+    "On les surnomme les espèces « Lazare »."
+   ],
+   "src": "RFI, via Shango Media",
+   "url": "https://www.shango.media/rfi-du-tilcayo-aux-marsupiaux-ressuscites-ces-animaux-qui-ont-ete-decouverts-en-2026-12183808"
+  },
+  {
+   "id": "2026-12-29-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "Amendes",
+   "titre": "Amendes.gouv.fr en pause après une suspicion d’attaque",
+   "texte": [
+    "Le site de paiement est suspendu depuis le 24 décembre, par précaution. Une enquête est ouverte.",
+    "Tu peux payer par courrier, par téléphone ou chez un buraliste agréé. Aucun délai supplémentaire n’était annoncé lundi. Méfie-toi des faux SMS d’amende."
+   ],
+   "src": "Next",
+   "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/"
+  },
+  {
+   "id": "2026-12-29-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Encre et Japon",
+   "titre": "Tattoo 43 met le Japon à l’honneur à Blavozy",
+   "texte": [
+    "Tatoueurs, origami, calligraphie, battles de danse : du 8 au 10 janvier, au centre socio-culturel. Le rappeur Sinik chante dimanche à 17h.",
+    "Vendredi 18h-22h, samedi 10h-22h, dimanche 10h-18h30. Dès 7 €, gratuit avant 12 ans."
+   ],
+   "src": "Zoomdici",
+   "url": "https://www.zoomdici.fr/actualite/tattoo-43-sinik-attendu-blavozy-pour-une-edition-aux-couleurs-du-japon"
+  },
+  {
+   "id": "2026-12-29-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "C’est quoi ?",
+   "titre": "Seek met un nom sur les plantes et les animaux",
+   "texte": [
+    "Pointe ton iPhone vers une fleur, un champignon ou un insecte : l’app cherche l’espèce. Des badges et des défis pimentent la balade.",
+    "Gratuite, sans compte obligatoire. Ne mange jamais un champignon sur la foi d’une app !"
+   ],
+   "src": "App Store",
+   "url": "https://apps.apple.com/fr/app/seek-par-inaturalist/id1353224144"
+  },
+  {
+   "id": "2026-12-29-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "1er janvier",
+   "titre": "Gaz, timbres, soldes : ce qui t’attend en janvier",
+   "texte": [
+    "Le prix repère du gaz monte de 3,9 % et la lettre verte passe à 1,67 €.",
+    "Pour compenser : les soldes d’hiver durent cinq semaines, du 6 janvier au 9 février, et les chèques énergie partent dès le 14 janvier."
+   ],
+   "src": "Services de l’État en Isère",
+   "url": "https://www.isere.gouv.fr/Actualites/Actualites2/Ce-qui-change-en-janvier-2027"
+  },
+  {
+   "id": "2026-12-29-cine",
+   "k": "cine",
+   "rub": "Au Ciné Dyke cette semaine",
+   "court": "Popcorn !",
+   "titre": "Dune, Astérix, Jumanji : les séances de mardi et mercredi",
+   "texte": [
+    "Mardi 29 : Astérix 13h45, 16h15, 20h30 · Avengers 13h45, 17h15, 20h30 · Dune 13h45, 17h (VO), 20h15 · Jumanji 13h45, 18h, 20h30 · Changer l’eau des fleurs 15h45, 20h30.",
+    "Mercredi 30 : Astérix 14h, 16h15 · Avengers 13h45, 17h, 20h30 · Dune 14h, 17h15, 20h30 · Jumanji 13h45, 18h, 20h45 · Ernest et Célestine 16h15.",
+    "D’autres films sont à l’affiche : vérifie l’horaire avant de partir."
+   ],
+   "src": "Cinematin",
+   "url": "https://www.cinematin.com/cinema/cine-dyke-le-puy-en-velay"
+  }
+ ]
+}

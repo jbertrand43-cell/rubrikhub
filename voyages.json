@@ -687,5 +687,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-mont-saint-michel",
+  "k": "carnet",
+  "titre": "Le Mont-Saint-Michel, en France",
+  "court": "France",
+  "cherche": "Mont Saint-Michel abbey tide",
+  "texte": [
+   "Une abbaye posée sur un rocher, au milieu d’une immense baie que la mer recouvre à marée haute.",
+   "À faire aussi : traverser la baie à pied avec un guide."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-ljubljana",
+  "k": "carnet",
+  "titre": "Ljubljana, en Slovénie",
+  "court": "Slovénie",
+  "cherche": "Ljubljana Triple Bridge Ljubljanica",
+  "texte": [
+   "Une petite capitale verte, avec ses terrasses au bord de l’eau et ses ponts gardés par des dragons.",
+   "À faire aussi : monter au château pour la vue sur les toits."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-rugen",
+  "k": "carnet",
+  "titre": "Les falaises de Rügen, en Allemagne",
+  "court": "Allemagne",
+  "cherche": "Rügen Königsstuhl chalk cliffs",
+  "texte": [
+   "Sur la plus grande île allemande, des falaises de craie blanche plongent dans la mer Baltique.",
+   "À faire aussi : marcher dans la forêt de hêtres du parc de Jasmund."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-wadi-rum",
+  "k": "carnet",
+  "titre": "Le Wadi Rum, en Jordanie",
+  "court": "Jordanie",
+  "cherche": "Wadi Rum desert landscape",
+  "texte": [
+   "Un désert de sable rouge et de falaises géantes, décor de plusieurs films de science-fiction.",
+   "À faire aussi : dormir dans un camp sous les étoiles."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-budapest",
+  "k": "carnet",
+  "titre": "Budapest, en Hongrie",
+  "court": "Hongrie",
+  "cherche": "Budapest Parliament Danube",
+  "texte": [
+   "Une capitale coupée en deux par le Danube, célèbre pour son Parlement et ses bains thermaux.",
+   "À faire aussi : regarder la ville s’illuminer depuis le bastion des Pêcheurs."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
