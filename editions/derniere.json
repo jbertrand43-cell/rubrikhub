@@ -1,235 +1,240 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
-   "id": "2026-12-29-hl",
+   "id": "2026-12-30-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "À vos marques",
-   "titre": "Le Cross de la Loire Sauvage revient à Brives-Charensac",
+   "court": "À toi de voter",
+   "titre": "La Bête du Gévaudan revient dans un court métrage",
    "texte": [
-    "Dimanche 3 janvier, Velay Athlétisme organise sa 5e édition à Audinet. Licencié ou non, tout le monde peut courir : environ 200 participants sont attendus.",
-    "Nouveautés : un parcours plus dynamique et un relais d’entreprise. De quoi motiver tes collègues !"
+    "Le réalisateur lozérien Florent Mouton consacre un film de cinq minutes, conçu avec l’IA, à la première victime recensée de la Bête, en 1764.",
+    "Il est en lice à l’Artefact AI Film Festival. Le public peut voter jusqu’au 13 janvier."
    ],
    "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/le-cross-loire-sauvage-revient-en-terres-brivoises"
+   "url": "https://www.zoomdici.fr/actualite/la-bete-du-gevaudan-en-competition-lartefact-ai-film-festival"
   },
   {
-   "id": "2026-12-29-date",
+   "id": "2026-12-30-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1675",
-   "titre": "29 décembre 1675 : le roi d’Angleterre interdit les cafés",
+   "court": "1905",
+   "titre": "30 décembre 1905 : « La Veuve joyeuse » fait valser Vienne",
    "texte": [
-    "Charles II voit dans ces lieux de discussion des nids à fausses nouvelles contre son gouvernement.",
-    "Les cafetiers protestent et le roi recule quelques jours plus tard, avant même l’entrée en vigueur. On ne touche pas à la pause café !"
+    "Ce soir-là, Vienne découvre une nouvelle opérette du compositeur Franz Lehár. C’est un triomphe.",
+    "L’œuvre donne un coup de jeune au genre. Plus de 120 ans après, elle est toujours jouée dans le monde entier."
    ],
    "src": "Hérodote",
-   "url": "https://www.herodote.net/almanach-jour-1229.php"
+   "url": "https://www.herodote.net/almanach-jour-1230.php"
   },
   {
-   "id": "2026-12-29-svs1",
+   "id": "2026-12-30-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "As du vol",
-   "titre": "La libellule chasse bien mieux que le tigre",
+   "court": "97 000 km",
+   "titre": "La sterne arctique fait plus de deux tours du monde par an",
    "texte": [
-    "Elle attrape sa proie jusqu’à 97 % du temps. Le tigre, lui, réussit environ une attaque sur dix.",
-    "Le vrai fauve de l’étang a donc quatre ailes."
+    "Ce petit oiseau file d’un pôle à l’autre, puis revient.",
+    "Un individu suivi par les scientifiques a parcouru près de 97 000 km aller-retour. Et toi, tu râles pour deux heures de route ?"
    ],
-   "src": "Live Science (en anglais)",
-   "url": "https://livescience.com/science-facts"
+   "src": "Discover Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
   },
   {
-   "id": "2026-12-29-svs2",
+   "id": "2026-12-30-svs2",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Quelle pompe",
-   "titre": "Ton cœur brasse environ 9 500 litres de sang par jour",
+   "court": "Fois quatre",
+   "titre": "Ce tatou donne naissance à des quadruplés identiques",
    "texte": [
-    "C’est l’équivalent de plus de 60 baignoires de 150 litres.",
-    "Pour y arriver, il bat à peu près 100 000 fois en 24 heures. Sans jamais poser de RTT !"
+    "Chez le tatou à neuf bandes, les petits arrivent par quatre, et ce sont de vrais jumeaux.",
+    "Une portée de copies conformes : bon courage aux parents pour les prénoms !"
    ],
-   "src": "Live Science (en anglais)",
-   "url": "https://livescience.com/science-facts"
+   "src": "Mental Floss (en anglais)",
+   "url": "https://www.mentalfloss.com/article/86578/50-incredible-animal-facts-youll-want-share"
   },
   {
-   "id": "2026-12-29-svs3",
+   "id": "2026-12-30-svs3",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Que de lunes",
-   "titre": "Il y a plus de 900 lunes autour de nous",
+   "court": "Œil d’expert",
+   "titre": "Un pigeon peut distinguer un Picasso d’un Monet",
    "texte": [
-    "En mars 2025, on comptait 953 satellites naturels connus dans le Système solaire.",
-    "Le total dépend de ce qu’on accepte d’appeler une lune. La nôtre a en tout cas de la compagnie !"
+    "Des chercheurs ont entraîné des pigeons à reconnaître les tableaux des deux peintres. Résultat : ils y arrivent.",
+    "La prochaine fois que l’un d’eux te fixe, il juge peut-être ta tenue."
    ],
-   "src": "Live Science (en anglais)",
-   "url": "https://livescience.com/science-facts"
+   "src": "Mental Floss (en anglais)",
+   "url": "https://www.mentalfloss.com/article/86578/50-incredible-animal-facts-youll-want-share"
   },
   {
-   "id": "2026-12-29-blague1",
+   "id": "2026-12-30-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "En peluche",
-   "titre": "Pourquoi l’ours en peluche refuse-t-il le dessert ?",
+   "court": "Tuyau percé",
+   "titre": "Quel est le comble pour un plombier ?",
    "texte": [
-    "Parce qu’il est déjà rembourré."
+    "Prendre la fuite."
    ],
    "dessin": [
-    "1f9f8",
-    "1f370"
+    "1f527",
+    "1f6b0"
    ],
-   "surprise": "1f60b"
+   "surprise": "1f3c3"
   },
   {
-   "id": "2026-12-29-blague2",
+   "id": "2026-12-30-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Tic-tac",
-   "titre": "Quel est le comble pour un horloger ?",
+   "court": "Allô maman",
+   "titre": "Que dit une maman allumette à ses enfants ?",
    "texte": [
-    "Ne pas avoir une minute à lui."
+    "« Surtout, ne vous grattez pas la tête ! »"
    ],
    "dessin": [
-    "1f570-fe0f",
-    "1f527"
+    "1f525",
+    "1f476"
    ],
-   "surprise": "1f62b"
+   "surprise": "1f631"
   },
   {
-   "id": "2026-12-29-blague3",
+   "id": "2026-12-30-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Clap de fin",
-   "titre": "Que dit une puce à une autre en sortant du cinéma ?",
+   "court": "Bouh !",
+   "titre": "Pourquoi les fantômes mentent-ils si mal ?",
    "texte": [
-    "« On rentre à pied ou on prend un chien ? »"
+    "Parce qu’on voit clair à travers eux."
    ],
    "dessin": [
-    "1f3ac",
-    "1f319"
+    "1f47b",
+    "1f925"
    ],
-   "surprise": "1f415"
+   "surprise": "1f440"
   },
   {
-   "id": "2026-12-29-blague4",
+   "id": "2026-12-30-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Sans danger",
-   "titre": "Qu’est-ce qui a plein de dents mais ne mord jamais ?",
+   "court": "Toin toin",
+   "titre": "Qu’est-ce qui fait « toin toin » ?",
    "texte": [
-    "Un peigne."
+    "Un tanard."
    ],
    "dessin": [
-    "1f9b7",
-    "2753"
+    "1f50a",
+    "1f914"
    ],
-   "surprise": "1f487"
+   "surprise": "1f986"
   },
   {
-   "id": "2026-12-29-blague5",
+   "id": "2026-12-30-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Mélomane",
-   "titre": "Quelle est la note de musique préférée du boulanger ?",
+   "court": "À table",
+   "titre": "Que grignotent les informaticiens à l’apéro ?",
    "texte": [
-    "Le « mi »… de pain."
+    "Des puces."
    ],
    "dessin": [
-    "1f3b5",
-    "1f468-200d-1f373"
+    "1f4bb",
+    "1f9c3"
    ],
-   "surprise": "1f35e"
+   "surprise": "1f35f"
   },
   {
-   "id": "2026-12-29-ia",
+   "id": "2026-12-30-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Message clair",
-   "titre": "Transforme un brouillon confus en message efficace",
+   "court": "Quiz maison",
+   "titre": "Un quiz sur mesure pour le réveillon",
    "texte": [
-    "Copie ce prompt : « Réécris ce message en 5 lignes maximum, ton poli et naturel. Mets la demande au début et la date limite à la fin. Signale ce qui manque. Voici mon brouillon : … »",
-    "Retire les noms et les infos privées avant de coller."
+    "Copie : « Crée un quiz de 15 questions pour [nombre] amis de [âges], sur [thèmes]. Mélange facile et difficile, ajoute 3 défis drôles et les réponses à la fin. »",
+    "Vérifie les réponses avant de jouer : l’IA peut se tromper."
    ]
   },
   {
-   "id": "2026-12-29-bonne",
+   "id": "2026-12-30-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "Ils sont là !",
-   "titre": "Deux marsupiaux qu’on croyait disparus sont bien vivants",
+   "court": "325 kakapos",
+   "titre": "Le perroquet qui ne vole pas bat un record",
    "texte": [
-    "On ne les connaissait que par des fossiles vieux d’environ 6 000 ans. Un planeur à queue annelée et un phalanger pygmée à longs doigts ont été retrouvés en Papouasie indonésienne.",
-    "On les surnomme les espèces « Lazare »."
+    "En Nouvelle-Zélande, on compte 325 kakapos en 2026, un record pour ce gros perroquet longtemps menacé de disparaître.",
+    "Derrière ce chiffre, un programme de conservation mené avec patience. Comme quoi, protéger une espèce, ça marche."
    ],
-   "src": "RFI, via Shango Media",
-   "url": "https://www.shango.media/rfi-du-tilcayo-aux-marsupiaux-ressuscites-ces-animaux-qui-ont-ete-decouverts-en-2026-12183808"
+   "src": "L’essentiel",
+   "url": "https://www.lessentiel.lu/fr/story/bilan-mondial-ces-animaux-presque-disparus-qui-ont-fait-leur-retour-en-2026-103693192"
   },
   {
-   "id": "2026-12-29-tech",
+   "id": "2026-12-30-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "Amendes",
-   "titre": "Amendes.gouv.fr en pause après une suspicion d’attaque",
+   "court": "Gmail change",
+   "titre": "Gmail n’ira plus chercher tes mails sur d’autres boîtes",
    "texte": [
-    "Le site de paiement est suspendu depuis le 24 décembre, par précaution. Une enquête est ouverte.",
-    "Tu peux payer par courrier, par téléphone ou chez un buraliste agréé. Aucun délai supplémentaire n’était annoncé lundi. Méfie-toi des faux SMS d’amende."
+    "En janvier, Gmail arrête Gmailify et la récupération des messages d’autres adresses par POP. Tes mails déjà importés restent là.",
+    "La parade : active le transfert automatique chez ton autre fournisseur, ou ajoute le compte dans l’appli mobile."
    ],
    "src": "Next",
-   "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/"
+   "url": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/"
   },
   {
-   "id": "2026-12-29-agenda",
+   "id": "2026-12-30-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Encre et Japon",
-   "titre": "Tattoo 43 met le Japon à l’honneur à Blavozy",
+   "court": "Faux ami",
+   "titre": "« L’Invitation », une comédie au théâtre du Puy",
    "texte": [
-    "Tatoueurs, origami, calligraphie, battles de danse : du 8 au 10 janvier, au centre socio-culturel. Le rappeur Sinik chante dimanche à 17h.",
-    "Vendredi 18h-22h, samedi 10h-22h, dimanche 10h-18h30. Dès 7 €, gratuit avant 12 ans."
+    "Un mari s’invente un ami, puis doit engager un inconnu pour jouer le rôle. Avec Frédéric Chau et Guy Lecluyse.",
+    "Samedi 30 janvier à 20h30, au Théâtre du Puy-en-Velay. À partir de 10 €."
    ],
-   "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/tattoo-43-sinik-attendu-blavozy-pour-une-edition-aux-couleurs-du-japon"
+   "src": "AgendaCulturel",
+   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/l-invitation.html"
   },
   {
-   "id": "2026-12-29-app",
-   "k": "app",
-   "rub": "L’app iOS du jour",
-   "court": "C’est quoi ?",
-   "titre": "Seek met un nom sur les plantes et les animaux",
+   "id": "2026-12-30-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Joël Dicker",
+   "titre": "« Crash », le nouveau Joël Dicker arrive en janvier",
    "texte": [
-    "Pointe ton iPhone vers une fleur, un champignon ou un insecte : l’app cherche l’espèce. Des badges et des défis pimentent la balade.",
-    "Gratuite, sans compte obligatoire. Ne mange jamais un champignon sur la foi d’une app !"
+    "Un petit avion s’écrase dans une forêt du Maine, avec deux couples d’amis à bord. Les secours découvrent qu’un meurtre a été commis.",
+    "Sortie annoncée le 19 janvier, chez Rosie & Wolfe. À réserver dans ta librairie."
    ],
-   "src": "App Store",
-   "url": "https://apps.apple.com/fr/app/seek-par-inaturalist/id1353224144"
+   "src": "Actu Littéraire",
+   "url": "https://actulitteraire.fr/rentree-litteraire-nouveautes-janvier-2027/"
   },
   {
-   "id": "2026-12-29-suivre",
+   "id": "2026-12-30-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "1er janvier",
-   "titre": "Gaz, timbres, soldes : ce qui t’attend en janvier",
+   "court": "Ton loyer",
+   "titre": "Loyer impayé : de nouvelles règles au 1er janvier",
    "texte": [
-    "Le prix repère du gaz monte de 3,9 % et la lettre verte passe à 1,67 €.",
-    "Pour compenser : les soldes d’hiver durent cinq semaines, du 6 janvier au 9 février, et les chèques énergie partent dès le 14 janvier."
+    "L’impayé sera reconnu dès 450 € de dette, charges comprises, ou trois mois sans payer. Les APL sont maintenues, sauf mauvaise foi avérée.",
+    "En difficulté ? Parles-en vite à ton propriétaire et à ta CAF."
    ],
-   "src": "Services de l’État en Isère",
-   "url": "https://www.isere.gouv.fr/Actualites/Actualites2/Ce-qui-change-en-janvier-2027"
+   "src": "info.gouv.fr",
+   "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
   },
   {
-   "id": "2026-12-29-cine",
-   "k": "cine",
-   "rub": "Au Ciné Dyke cette semaine",
-   "court": "Popcorn !",
-   "titre": "Dune, Astérix, Jumanji : les séances de mardi et mercredi",
+   "id": "2026-12-30-cold",
+   "k": "cold",
+   "rub": "Cold case",
+   "court": "Phare vide",
+   "titre": "Îles Flannan : où sont passés les gardiens du phare ?",
    "texte": [
-    "Mardi 29 : Astérix 13h45, 16h15, 20h30 · Avengers 13h45, 17h15, 20h30 · Dune 13h45, 17h (VO), 20h15 · Jumanji 13h45, 18h, 20h30 · Changer l’eau des fleurs 15h45, 20h30.",
-    "Mercredi 30 : Astérix 14h, 16h15 · Avengers 13h45, 17h, 20h30 · Dune 14h, 17h15, 20h30 · Jumanji 13h45, 18h, 20h45 · Ernest et Célestine 16h15.",
-    "D’autres films sont à l’affiche : vérifie l’horaire avant de partir."
+    "1. Le décor. Au large de l’Écosse, le phare des îles Flannan s’allume en décembre 1899. Trois gardiens y vivent, coupés de tout, en haut de falaises d’environ 45 mètres.",
+    "2. La lumière éteinte. Le 15 décembre 1900, un vapeur passe au large par mauvais temps. Son capitaine ne voit aucune lumière.",
+    "3. L’attente. Le navire de relève, l’Hesperus, est bloqué au port par la météo. Il n’atteint l’île que le 26 décembre. Personne ne vient l’accueillir.",
+    "4. La découverte. La porte est fermée, les lits sont défaits, l’horloge est arrêtée. Les lampes, elles, sont propres et remplies. Les trois hommes ont disparu.",
+    "5. Les indices. À l’est de l’île, le débarcadère est intact. À l’ouest, c’est le chaos : rampes de fer tordues, rocher de plus d’une tonne déplacé, caisse brisée à 33 mètres au-dessus de la mer.",
+    "6. L’enquête. Un responsable des phares arrive le 29 décembre. Selon lui, les gardiens sont descendus mettre du matériel à l’abri, et une vague énorme les a emportés.",
+    "7. Les légendes. Le repas abandonné et la chaise renversée viennent d’un poème de 1912. Les pages angoissantes du journal de bord sont jugées inventées. Serpent de mer et espions n’ont pas plus de preuves.",
+    "8. Aujourd’hui. Aucun corps n’a été retrouvé. La vague reste l’explication la plus solide, sans certitude. Le phare est automatisé depuis 1971 : il brille toujours, mais plus personne n’y habite."
    ],
-   "src": "Cinematin",
-   "url": "https://www.cinematin.com/cinema/cine-dyke-le-puy-en-velay"
+   "src": "Wikipédia (en anglais) et National Records of Scotland",
+   "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
   }
  ]
 }

@@ -752,5 +752,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-glendalough",
+  "k": "carnet",
+  "titre": "Glendalough, en Irlande",
+  "court": "Irlande",
+  "cherche": "Glendalough round tower lake",
+  "texte": [
+   "Une vallée glaciaire du Wicklow, avec deux lacs et les ruines d’un monastère fondé au VIe siècle.",
+   "À faire aussi : suivre le sentier de crête au-dessus du lac supérieur."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-spis",
+  "k": "carnet",
+  "titre": "Le château de Spiš, en Slovaquie",
+  "court": "Slovaquie",
+  "cherche": "Spiš Castle Slovakia",
+  "texte": [
+   "Une immense forteresse médiévale en ruine, posée sur une colline et classée à l’Unesco.",
+   "À faire aussi : visiter la vieille ville de Levoča, toute proche."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-etretat",
+  "k": "carnet",
+  "titre": "Étretat, en France",
+  "court": "France",
+  "cherche": "Étretat cliffs Aval arch",
+  "texte": [
+   "Des falaises de craie blanche percées d’arches géantes, au bord de la Manche, en Normandie.",
+   "À faire aussi : grimper jusqu’à la chapelle pour voir la baie d’en haut."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-cuenca",
+  "k": "carnet",
+  "titre": "Cuenca, en Espagne",
+  "court": "Espagne",
+  "cherche": "Casas Colgadas Cuenca",
+  "texte": [
+   "Une vieille ville perchée entre deux gorges, connue pour ses maisons suspendues au-dessus du vide.",
+   "À faire aussi : traverser la passerelle San Pablo, avec vue sur les maisons."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-vardzia",
+  "k": "carnet",
+  "titre": "Vardzia, en Géorgie",
+  "court": "Géorgie",
+  "cherche": "Vardzia cave monastery",
+  "texte": [
+   "Une cité-monastère du XIIe siècle creusée dans la falaise, avec des centaines de salles et des fresques.",
+   "À faire aussi : la forteresse de Khertvissi, sur la route."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]
