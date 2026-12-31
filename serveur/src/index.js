@@ -37,6 +37,8 @@ export class Hub extends DurableObject {
     this.sql.exec('CREATE TABLE IF NOT EXISTS abonnes (adresse TEXT PRIMARY KEY, cle TEXT, auth TEXT, fait TEXT, essai INTEGER DEFAULT 0)');
     // Suivi anonyme : seulement des totaux par jour
     this.sql.exec('CREATE TABLE IF NOT EXISTS suivi (jour TEXT, test INTEGER, ouvertures INTEGER DEFAULT 0, telephones INTEGER DEFAULT 0, PRIMARY KEY (jour, test))');
+    const ls = this.sql.exec('PRAGMA table_info(suivi)').toArray().map(c => c.name);
+    for (const c of ['secondes', 'mesures']) if (!ls.includes(c)) this.sql.exec(`ALTER TABLE suivi ADD COLUMN ${c} INTEGER DEFAULT 0`);
     const la = this.sql.exec('PRAGMA table_info(abonnes)').toArray().map(c => c.name);
     for (const c in AJOUTS) if (!la.includes(c)) this.sql.exec(`ALTER TABLE abonnes ADD COLUMN ${c} ${AJOUTS[c]}`);
   }
@@ -52,6 +54,12 @@ export class Hub extends DurableObject {
     if (p === '/compte') {
       const un = d && d.premier === true ? 1 : 0;
       this.sql.exec('INSERT INTO suivi (jour, test, ouvertures, telephones) VALUES (?, ?, 1, ?) ON CONFLICT(jour, test) DO UPDATE SET ouvertures = ouvertures + 1, telephones = telephones + excluded.telephones', aujourdhui(), d && d.test === true ? 1 : 0, un);
+      return json({ ok: true });
+    }
+    // Temps de lecture : ajouté au total du jour. « mesures » = téléphones dont le temps est connu ce jour-là.
+    if (p === '/temps') {
+      if (!d || !entier(d.s, 1, 3600)) return json({ erreur: 'temps' }, 400);
+      this.sql.exec('INSERT INTO suivi (jour, test, secondes, mesures) VALUES (?, ?, ?, ?) ON CONFLICT(jour, test) DO UPDATE SET secondes = secondes + excluded.secondes, mesures = mesures + excluded.mesures', aujourdhui(), d.test === true ? 1 : 0, d.s, d.premier === true ? 1 : 0);
       return json({ ok: true });
     }
     const s = d && d.sub, adresse = s && s.endpoint; let u;

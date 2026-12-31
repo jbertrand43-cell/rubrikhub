@@ -23,6 +23,7 @@ Dans `index.html`, `numero` est la version affichée. `version` est un compteur 
 - « Prévoir ce voyage » : choix des dates, programme calé dessus, page « Mes voyages » classée par date
 - « Copier le programme » d'un bon plan
 - Astuce voyage les six autres jours
+- Suivi anonyme : temps moyen de lecture par téléphone et par jour (page de suivi)
 - Fenêtre « Rubrik'Hub évolue ! » et page des nouveautés dans l'appli
 - Étiquette rouge « NOUVEAU » la première semaine
 - Page « Paramètres » (roue crantée en haut de l'accueil)
