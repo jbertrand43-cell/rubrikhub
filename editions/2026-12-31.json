@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "2026-12-31-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "Le couvent",
+   "titre": "Au Puy, le couvent de la Visitation va revivre",
+   "texte": [
+    "Vide depuis 2015, il doit accueillir deux hôtels, un restaurant et un lieu d’événements, avec une quarantaine d’emplois espérés.",
+    "L’aile centrale, trop abîmée, sera démontée puis rebâtie à l’identique. Début des travaux visé : fin 2027."
+   ],
+   "src": "Zoomdici",
+   "url": "https://zoomdici.fr/actualite/le-couvent-de-la-visitation-deconstruction-reconstruction-et-3-siecles-dhistoire"
+  },
+  {
+   "id": "2026-12-31-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1879",
+   "titre": "31 décembre 1879 : Edison allume la lumière",
+   "texte": [
+    "À Menlo Park, près de New York, Thomas Edison montre au public son ampoule à incandescence. Une rue entière s’éclaire à l’électricité.",
+    "La curiosité est telle que des trains spéciaux amènent les visiteurs. Pas mal, comme réveillon !"
+   ],
+   "src": "History.com (en anglais)",
+   "url": "https://www.history.com/this-day-in-history/December-31/edison-demonstrates-incandescent-light"
+  },
+  {
+   "id": "2026-12-31-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "42 plis",
+   "titre": "Une feuille pliée 42 fois dépasserait la Lune",
+   "texte": [
+    "À chaque pli, l’épaisseur double. Au 42e, la pile ferait plus de 439 000 km de haut !",
+    "Dans la vraie vie, le record est de 12 plis. Essaie ce soir avec une serviette : tu caleras bien avant."
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://www.livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-31-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "156 bébés",
+   "titre": "Une vipère a eu 156 petits d’un seul coup",
+   "texte": [
+    "Cette vipère heurtante, un serpent africain, détient le record des naissances en une seule portée chez les animaux qui mettent bas.",
+    "Imagine le faire-part. Et le budget cadeaux à Noël."
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://www.livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-31-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Hop !",
+   "titre": "Une puce saute 200 fois sa propre longueur",
+   "texte": [
+    "Ses muscles seuls n’y suffiraient pas. Elle charge son énergie dans une protéine élastique, puis relâche tout d’un coup.",
+    "À ton échelle, ça ferait un bond de plus de 300 mètres."
+   ],
+   "src": "Discover Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+  },
+  {
+   "id": "2026-12-31-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Bonne année",
+   "titre": "Que se disent les vaches le 31 décembre à minuit ?",
+   "texte": [
+    "« Meuh-illeurs vœux ! »"
+   ],
+   "dessin": [
+    "1f404",
+    "1f55b"
+   ],
+   "surprise": "1f389"
+  },
+  {
+   "id": "2026-12-31-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "La galette",
+   "titre": "Pourquoi les dentistes adorent-ils la galette des rois ?",
+   "texte": [
+    "Parce qu’on y gagne une couronne."
+   ],
+   "dessin": [
+    "1f9b7",
+    "1f967"
+   ],
+   "surprise": "1f451"
+  },
+  {
+   "id": "2026-12-31-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Pause café",
+   "titre": "Où les extraterrestres posent-ils leur tasse de café ?",
+   "texte": [
+    "Sur une soucoupe, évidemment."
+   ],
+   "dessin": [
+    "1f47d",
+    "2615"
+   ],
+   "surprise": "1f6f8"
+  },
+  {
+   "id": "2026-12-31-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Au lit",
+   "titre": "Pourquoi le vélo reste-t-il couché le 1er janvier ?",
+   "texte": [
+    "Parce qu’il est crevé."
+   ],
+   "dessin": [
+    "1f6b2",
+    "1f6cf-fe0f"
+   ],
+   "surprise": "1f634"
+  },
+  {
+   "id": "2026-12-31-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "En musique",
+   "titre": "Quel est le comble pour un professeur de musique ?",
+   "texte": [
+    "Avoir une mauvaise note."
+   ],
+   "dessin": [
+    "1f3b8",
+    "1f3a4"
+   ],
+   "surprise": "1f3bc"
+  },
+  {
+   "id": "2026-12-31-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "À toi l’IA",
+   "titre": "Laisse l’IA te poser les questions",
+   "texte": [
+    "Ajoute ceci à la fin de ta demande : « Avant de répondre, pose-moi 5 questions, une par une, pour bien comprendre mon besoin. »",
+    "Voyage, CV, cadeau : la réponse colle mieux à ta situation. Garde tes infos privées pour toi."
+   ]
+  },
+  {
+   "id": "2026-12-31-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Amazonie",
+   "titre": "L’Amazonie perd beaucoup moins d’arbres",
+   "texte": [
+    "Entre août 2025 et juillet 2026, les surfaces défrichées ont reculé de 24 %. C’est le niveau le plus bas depuis près de 40 ans, d’après les satellites.",
+    "Le Brésil vise maintenant la fin de la déforestation illégale d’ici 2030."
+   ],
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-29/tout-n-est-pas-noir-le-combat-contre-le-dereglement-climatique-a-remporte-des-victoires-importantes-en-2026-64db9ba4-b0b5-40bc-b506-4248e8e30b82"
+  },
+  {
+   "id": "2026-12-31-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "PC Asus",
+   "titre": "239 vieux PC Asus à vérifier, sans paniquer",
+   "texte": [
+    "Le pilote du pavé tactile a une faille. Elle ne s’exploite pas depuis Internet et aucune attaque n’est signalée.",
+    "Asus propose un outil qui retire les fichiers à risque. Un vieux portable Asus chez toi ? Cherche ton modèle sur son site."
+   ],
+   "src": "IT-Connect (en anglais)",
+   "url": "https://www.it-connect.tech/asus-touchpad-flaw-no-you-dont-need-to-ditch-239-laptops/"
+  },
+  {
+   "id": "2026-12-31-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Sur scène",
+   "titre": "« Tout contre la terre », du théâtre paysan au Puy",
+   "texte": [
+    "Camille et Augustin, un couple d’agriculteurs, se battent pour leur avenir. Une pièce entre combat et espoir, inspirée d’un témoignage réel.",
+    "Jeudi 21 janvier à 19h30, au Théâtre du Puy-en-Velay. Dès 10 €."
+   ],
+   "src": "AgendaCulturel",
+   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/tout-contre-la-terre.html"
+  },
+  {
+   "id": "2026-12-31-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Ciel étoilé",
+   "titre": "SkyView Lite met un nom sur les étoiles",
+   "texte": [
+    "Pointe ton iPhone vers le ciel : étoiles, planètes et station spatiale s’affichent. Ça marche même sans réseau.",
+    "Gratuite, avec deux petits extras facultatifs à 0,99 €. En anglais, mais facile à prendre en main."
+   ],
+   "src": "App Store",
+   "url": "https://apps.apple.com/fr/app/skyview-lite/id413936865"
+  },
+  {
+   "id": "2026-12-31-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Coup de pouce",
+   "titre": "Le chèque énergie arrive plus tôt en 2027",
+   "texte": [
+    "Les envois commencent dès le 14 janvier, contre avril en 2026. De quoi aider les foyers modestes en plein hiver.",
+    "Ça tombe bien : le prix repère du gaz monte de 3,9 % en janvier."
+   ],
+   "src": "La finance pour tous",
+   "url": "https://www.lafinancepourtous.com/2026/12/30/retraites-gaz-dpe-timbres-transports-immobilier-frais-de-sante-ce-qui-change-au-1er-janvier-2027/"
+  }
+ ]
+}

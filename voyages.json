@@ -817,5 +817,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-dinant",
+  "k": "carnet",
+  "titre": "Dinant, en Belgique",
+  "court": "Belgique",
+  "cherche": "Dinant citadel Meuse collegiate",
+  "texte": [
+   "Une ville serrée entre la Meuse et sa falaise, avec une citadelle perchée au-dessus de la collégiale.",
+   "À faire aussi : suivre les saxophones géants en hommage à Adolphe Sax, né ici."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-gruyeres",
+  "k": "carnet",
+  "titre": "Gruyères, en Suisse",
+  "court": "Suisse",
+  "cherche": "Gruyères castle village Switzerland",
+  "texte": [
+   "Un village médiéval sur sa colline, avec un château et les Préalpes tout autour.",
+   "À faire aussi : goûter une fondue, puis visiter une fromagerie."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-nauplie",
+  "k": "carnet",
+  "titre": "Nauplie, en Grèce",
+  "court": "Grèce",
+  "cherche": "Nafplio Palamidi Bourtzi",
+  "texte": [
+   "Une ville portuaire élégante, première capitale de la Grèce moderne, dominée par la forteresse de Palamède.",
+   "À faire aussi : le théâtre antique d’Épidaure, à une demi-heure environ."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-gavarnie",
+  "k": "carnet",
+  "titre": "Le cirque de Gavarnie, en France",
+  "court": "France",
+  "cherche": "Cirque de Gavarnie waterfall",
+  "texte": [
+   "Un immense amphithéâtre de roche dans les Pyrénées, avec une cascade de plus de 400 mètres.",
+   "À faire aussi : la randonnée jusqu’au pied de la grande cascade."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-banff",
+  "k": "carnet",
+  "titre": "Banff, au Canada",
+  "court": "Canada",
+  "cherche": "Moraine Lake Banff National Park",
+  "texte": [
+   "Un parc national des Rocheuses, avec des lacs turquoise, des glaciers et des forêts où vivent des ours.",
+   "À faire aussi : le lac Louise au lever du soleil."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]

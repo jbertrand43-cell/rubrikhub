@@ -1,240 +1,221 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
-   "id": "2026-12-30-hl",
+   "id": "2026-12-31-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "À toi de voter",
-   "titre": "La Bête du Gévaudan revient dans un court métrage",
+   "court": "Le couvent",
+   "titre": "Au Puy, le couvent de la Visitation va revivre",
    "texte": [
-    "Le réalisateur lozérien Florent Mouton consacre un film de cinq minutes, conçu avec l’IA, à la première victime recensée de la Bête, en 1764.",
-    "Il est en lice à l’Artefact AI Film Festival. Le public peut voter jusqu’au 13 janvier."
+    "Vide depuis 2015, il doit accueillir deux hôtels, un restaurant et un lieu d’événements, avec une quarantaine d’emplois espérés.",
+    "L’aile centrale, trop abîmée, sera démontée puis rebâtie à l’identique. Début des travaux visé : fin 2027."
    ],
    "src": "Zoomdici",
-   "url": "https://www.zoomdici.fr/actualite/la-bete-du-gevaudan-en-competition-lartefact-ai-film-festival"
+   "url": "https://zoomdici.fr/actualite/le-couvent-de-la-visitation-deconstruction-reconstruction-et-3-siecles-dhistoire"
   },
   {
-   "id": "2026-12-30-date",
+   "id": "2026-12-31-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1905",
-   "titre": "30 décembre 1905 : « La Veuve joyeuse » fait valser Vienne",
+   "court": "1879",
+   "titre": "31 décembre 1879 : Edison allume la lumière",
    "texte": [
-    "Ce soir-là, Vienne découvre une nouvelle opérette du compositeur Franz Lehár. C’est un triomphe.",
-    "L’œuvre donne un coup de jeune au genre. Plus de 120 ans après, elle est toujours jouée dans le monde entier."
+    "À Menlo Park, près de New York, Thomas Edison montre au public son ampoule à incandescence. Une rue entière s’éclaire à l’électricité.",
+    "La curiosité est telle que des trains spéciaux amènent les visiteurs. Pas mal, comme réveillon !"
    ],
-   "src": "Hérodote",
-   "url": "https://www.herodote.net/almanach-jour-1230.php"
+   "src": "History.com (en anglais)",
+   "url": "https://www.history.com/this-day-in-history/December-31/edison-demonstrates-incandescent-light"
   },
   {
-   "id": "2026-12-30-svs1",
+   "id": "2026-12-31-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "97 000 km",
-   "titre": "La sterne arctique fait plus de deux tours du monde par an",
+   "court": "42 plis",
+   "titre": "Une feuille pliée 42 fois dépasserait la Lune",
    "texte": [
-    "Ce petit oiseau file d’un pôle à l’autre, puis revient.",
-    "Un individu suivi par les scientifiques a parcouru près de 97 000 km aller-retour. Et toi, tu râles pour deux heures de route ?"
+    "À chaque pli, l’épaisseur double. Au 42e, la pile ferait plus de 439 000 km de haut !",
+    "Dans la vraie vie, le record est de 12 plis. Essaie ce soir avec une serviette : tu caleras bien avant."
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://www.livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-31-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "156 bébés",
+   "titre": "Une vipère a eu 156 petits d’un seul coup",
+   "texte": [
+    "Cette vipère heurtante, un serpent africain, détient le record des naissances en une seule portée chez les animaux qui mettent bas.",
+    "Imagine le faire-part. Et le budget cadeaux à Noël."
+   ],
+   "src": "Live Science (en anglais)",
+   "url": "https://www.livescience.com/science-facts"
+  },
+  {
+   "id": "2026-12-31-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Hop !",
+   "titre": "Une puce saute 200 fois sa propre longueur",
+   "texte": [
+    "Ses muscles seuls n’y suffiraient pas. Elle charge son énergie dans une protéine élastique, puis relâche tout d’un coup.",
+    "À ton échelle, ça ferait un bond de plus de 300 mètres."
    ],
    "src": "Discover Wildlife (en anglais)",
    "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
   },
   {
-   "id": "2026-12-30-svs2",
-   "k": "svs",
-   "rub": "Le saviez-vous ?",
-   "court": "Fois quatre",
-   "titre": "Ce tatou donne naissance à des quadruplés identiques",
-   "texte": [
-    "Chez le tatou à neuf bandes, les petits arrivent par quatre, et ce sont de vrais jumeaux.",
-    "Une portée de copies conformes : bon courage aux parents pour les prénoms !"
-   ],
-   "src": "Mental Floss (en anglais)",
-   "url": "https://www.mentalfloss.com/article/86578/50-incredible-animal-facts-youll-want-share"
-  },
-  {
-   "id": "2026-12-30-svs3",
-   "k": "svs",
-   "rub": "Le saviez-vous ?",
-   "court": "Œil d’expert",
-   "titre": "Un pigeon peut distinguer un Picasso d’un Monet",
-   "texte": [
-    "Des chercheurs ont entraîné des pigeons à reconnaître les tableaux des deux peintres. Résultat : ils y arrivent.",
-    "La prochaine fois que l’un d’eux te fixe, il juge peut-être ta tenue."
-   ],
-   "src": "Mental Floss (en anglais)",
-   "url": "https://www.mentalfloss.com/article/86578/50-incredible-animal-facts-youll-want-share"
-  },
-  {
-   "id": "2026-12-30-blague1",
+   "id": "2026-12-31-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Tuyau percé",
-   "titre": "Quel est le comble pour un plombier ?",
+   "court": "Bonne année",
+   "titre": "Que se disent les vaches le 31 décembre à minuit ?",
    "texte": [
-    "Prendre la fuite."
+    "« Meuh-illeurs vœux ! »"
    ],
    "dessin": [
-    "1f527",
-    "1f6b0"
+    "1f404",
+    "1f55b"
    ],
-   "surprise": "1f3c3"
+   "surprise": "1f389"
   },
   {
-   "id": "2026-12-30-blague2",
+   "id": "2026-12-31-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Allô maman",
-   "titre": "Que dit une maman allumette à ses enfants ?",
+   "court": "La galette",
+   "titre": "Pourquoi les dentistes adorent-ils la galette des rois ?",
    "texte": [
-    "« Surtout, ne vous grattez pas la tête ! »"
+    "Parce qu’on y gagne une couronne."
    ],
    "dessin": [
-    "1f525",
-    "1f476"
+    "1f9b7",
+    "1f967"
    ],
-   "surprise": "1f631"
+   "surprise": "1f451"
   },
   {
-   "id": "2026-12-30-blague3",
+   "id": "2026-12-31-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Bouh !",
-   "titre": "Pourquoi les fantômes mentent-ils si mal ?",
+   "court": "Pause café",
+   "titre": "Où les extraterrestres posent-ils leur tasse de café ?",
    "texte": [
-    "Parce qu’on voit clair à travers eux."
+    "Sur une soucoupe, évidemment."
    ],
    "dessin": [
-    "1f47b",
-    "1f925"
+    "1f47d",
+    "2615"
    ],
-   "surprise": "1f440"
+   "surprise": "1f6f8"
   },
   {
-   "id": "2026-12-30-blague4",
+   "id": "2026-12-31-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Toin toin",
-   "titre": "Qu’est-ce qui fait « toin toin » ?",
+   "court": "Au lit",
+   "titre": "Pourquoi le vélo reste-t-il couché le 1er janvier ?",
    "texte": [
-    "Un tanard."
+    "Parce qu’il est crevé."
    ],
    "dessin": [
-    "1f50a",
-    "1f914"
+    "1f6b2",
+    "1f6cf-fe0f"
    ],
-   "surprise": "1f986"
+   "surprise": "1f634"
   },
   {
-   "id": "2026-12-30-blague5",
+   "id": "2026-12-31-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "À table",
-   "titre": "Que grignotent les informaticiens à l’apéro ?",
+   "court": "En musique",
+   "titre": "Quel est le comble pour un professeur de musique ?",
    "texte": [
-    "Des puces."
+    "Avoir une mauvaise note."
    ],
    "dessin": [
-    "1f4bb",
-    "1f9c3"
+    "1f3b8",
+    "1f3a4"
    ],
-   "surprise": "1f35f"
+   "surprise": "1f3bc"
   },
   {
-   "id": "2026-12-30-ia",
+   "id": "2026-12-31-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Quiz maison",
-   "titre": "Un quiz sur mesure pour le réveillon",
+   "court": "À toi l’IA",
+   "titre": "Laisse l’IA te poser les questions",
    "texte": [
-    "Copie : « Crée un quiz de 15 questions pour [nombre] amis de [âges], sur [thèmes]. Mélange facile et difficile, ajoute 3 défis drôles et les réponses à la fin. »",
-    "Vérifie les réponses avant de jouer : l’IA peut se tromper."
+    "Ajoute ceci à la fin de ta demande : « Avant de répondre, pose-moi 5 questions, une par une, pour bien comprendre mon besoin. »",
+    "Voyage, CV, cadeau : la réponse colle mieux à ta situation. Garde tes infos privées pour toi."
    ]
   },
   {
-   "id": "2026-12-30-bonne",
+   "id": "2026-12-31-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "325 kakapos",
-   "titre": "Le perroquet qui ne vole pas bat un record",
+   "court": "Amazonie",
+   "titre": "L’Amazonie perd beaucoup moins d’arbres",
    "texte": [
-    "En Nouvelle-Zélande, on compte 325 kakapos en 2026, un record pour ce gros perroquet longtemps menacé de disparaître.",
-    "Derrière ce chiffre, un programme de conservation mené avec patience. Comme quoi, protéger une espèce, ça marche."
+    "Entre août 2025 et juillet 2026, les surfaces défrichées ont reculé de 24 %. C’est le niveau le plus bas depuis près de 40 ans, d’après les satellites.",
+    "Le Brésil vise maintenant la fin de la déforestation illégale d’ici 2030."
    ],
-   "src": "L’essentiel",
-   "url": "https://www.lessentiel.lu/fr/story/bilan-mondial-ces-animaux-presque-disparus-qui-ont-fait-leur-retour-en-2026-103693192"
+   "src": "Ouest-France",
+   "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-29/tout-n-est-pas-noir-le-combat-contre-le-dereglement-climatique-a-remporte-des-victoires-importantes-en-2026-64db9ba4-b0b5-40bc-b506-4248e8e30b82"
   },
   {
-   "id": "2026-12-30-tech",
+   "id": "2026-12-31-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "Gmail change",
-   "titre": "Gmail n’ira plus chercher tes mails sur d’autres boîtes",
+   "court": "PC Asus",
+   "titre": "239 vieux PC Asus à vérifier, sans paniquer",
    "texte": [
-    "En janvier, Gmail arrête Gmailify et la récupération des messages d’autres adresses par POP. Tes mails déjà importés restent là.",
-    "La parade : active le transfert automatique chez ton autre fournisseur, ou ajoute le compte dans l’appli mobile."
+    "Le pilote du pavé tactile a une faille. Elle ne s’exploite pas depuis Internet et aucune attaque n’est signalée.",
+    "Asus propose un outil qui retire les fichiers à risque. Un vieux portable Asus chez toi ? Cherche ton modèle sur son site."
    ],
-   "src": "Next",
-   "url": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/"
+   "src": "IT-Connect (en anglais)",
+   "url": "https://www.it-connect.tech/asus-touchpad-flaw-no-you-dont-need-to-ditch-239-laptops/"
   },
   {
-   "id": "2026-12-30-agenda",
+   "id": "2026-12-31-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Faux ami",
-   "titre": "« L’Invitation », une comédie au théâtre du Puy",
+   "court": "Sur scène",
+   "titre": "« Tout contre la terre », du théâtre paysan au Puy",
    "texte": [
-    "Un mari s’invente un ami, puis doit engager un inconnu pour jouer le rôle. Avec Frédéric Chau et Guy Lecluyse.",
-    "Samedi 30 janvier à 20h30, au Théâtre du Puy-en-Velay. À partir de 10 €."
+    "Camille et Augustin, un couple d’agriculteurs, se battent pour leur avenir. Une pièce entre combat et espoir, inspirée d’un témoignage réel.",
+    "Jeudi 21 janvier à 19h30, au Théâtre du Puy-en-Velay. Dès 10 €."
    ],
    "src": "AgendaCulturel",
-   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/l-invitation.html"
+   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/tout-contre-la-terre.html"
   },
   {
-   "id": "2026-12-30-culture",
-   "k": "culture",
-   "rub": "La découverte culturelle",
-   "court": "Joël Dicker",
-   "titre": "« Crash », le nouveau Joël Dicker arrive en janvier",
+   "id": "2026-12-31-app",
+   "k": "app",
+   "rub": "L’app iOS du jour",
+   "court": "Ciel étoilé",
+   "titre": "SkyView Lite met un nom sur les étoiles",
    "texte": [
-    "Un petit avion s’écrase dans une forêt du Maine, avec deux couples d’amis à bord. Les secours découvrent qu’un meurtre a été commis.",
-    "Sortie annoncée le 19 janvier, chez Rosie & Wolfe. À réserver dans ta librairie."
+    "Pointe ton iPhone vers le ciel : étoiles, planètes et station spatiale s’affichent. Ça marche même sans réseau.",
+    "Gratuite, avec deux petits extras facultatifs à 0,99 €. En anglais, mais facile à prendre en main."
    ],
-   "src": "Actu Littéraire",
-   "url": "https://actulitteraire.fr/rentree-litteraire-nouveautes-janvier-2027/"
+   "src": "App Store",
+   "url": "https://apps.apple.com/fr/app/skyview-lite/id413936865"
   },
   {
-   "id": "2026-12-30-suivre",
+   "id": "2026-12-31-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Ton loyer",
-   "titre": "Loyer impayé : de nouvelles règles au 1er janvier",
+   "court": "Coup de pouce",
+   "titre": "Le chèque énergie arrive plus tôt en 2027",
    "texte": [
-    "L’impayé sera reconnu dès 450 € de dette, charges comprises, ou trois mois sans payer. Les APL sont maintenues, sauf mauvaise foi avérée.",
-    "En difficulté ? Parles-en vite à ton propriétaire et à ta CAF."
+    "Les envois commencent dès le 14 janvier, contre avril en 2026. De quoi aider les foyers modestes en plein hiver.",
+    "Ça tombe bien : le prix repère du gaz monte de 3,9 % en janvier."
    ],
-   "src": "info.gouv.fr",
-   "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
-  },
-  {
-   "id": "2026-12-30-cold",
-   "k": "cold",
-   "rub": "Cold case",
-   "court": "Phare vide",
-   "titre": "Îles Flannan : où sont passés les gardiens du phare ?",
-   "texte": [
-    "1. Le décor. Au large de l’Écosse, le phare des îles Flannan s’allume en décembre 1899. Trois gardiens y vivent, coupés de tout, en haut de falaises d’environ 45 mètres.",
-    "2. La lumière éteinte. Le 15 décembre 1900, un vapeur passe au large par mauvais temps. Son capitaine ne voit aucune lumière.",
-    "3. L’attente. Le navire de relève, l’Hesperus, est bloqué au port par la météo. Il n’atteint l’île que le 26 décembre. Personne ne vient l’accueillir.",
-    "4. La découverte. La porte est fermée, les lits sont défaits, l’horloge est arrêtée. Les lampes, elles, sont propres et remplies. Les trois hommes ont disparu.",
-    "5. Les indices. À l’est de l’île, le débarcadère est intact. À l’ouest, c’est le chaos : rampes de fer tordues, rocher de plus d’une tonne déplacé, caisse brisée à 33 mètres au-dessus de la mer.",
-    "6. L’enquête. Un responsable des phares arrive le 29 décembre. Selon lui, les gardiens sont descendus mettre du matériel à l’abri, et une vague énorme les a emportés.",
-    "7. Les légendes. Le repas abandonné et la chaise renversée viennent d’un poème de 1912. Les pages angoissantes du journal de bord sont jugées inventées. Serpent de mer et espions n’ont pas plus de preuves.",
-    "8. Aujourd’hui. Aucun corps n’a été retrouvé. La vague reste l’explication la plus solide, sans certitude. Le phare est automatisé depuis 1971 : il brille toujours, mais plus personne n’y habite."
-   ],
-   "src": "Wikipédia (en anglais) et National Records of Scotland",
-   "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+   "src": "La finance pour tous",
+   "url": "https://www.lafinancepourtous.com/2026/12/30/retraites-gaz-dpe-timbres-transports-immobilier-frais-de-sante-ce-qui-change-au-1er-janvier-2027/"
   }
  ]
 }
