@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
-<meta name="version" content="18">
-<meta name="numero" content="1.03">
+<meta name="version" content="19">
+<meta name="numero" content="1.04">
 <title>Rubrik’Hub</title>
 <meta name="description" content="Rubrik’Hub, le journal du matin positif, à lire en 3 minutes.">
 <meta name="robots" content="noindex">
@@ -230,7 +230,7 @@ function accueil() {
   if (v && !v.photo) cherche(v);
   if (v) g.append(btn('t c3 v', () => ouvre(v), image(v) || $('div', 'pays', v.court || ''), $('div', '', $('span', 'l', `${TRI.carnet} : ${aTrier().length} à trier`), $('span', 'h', v.titre))));
   else if (S.voy.length && !S.arch) g.append(btn('t c3', () => vers('fav'), $('span', 'l', TRI.carnet), $('span', 'h', 'Tes lieux du jour sont triés. À demain !')));
-  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Rubrik’Hub propose des synthèses originales de l’actualité, préparées par une IA à partir des sources indiquées : une erreur est possible. L’appli compte le nombre d’ouvertures par jour, sans savoir qui l’ouvre. Version ' + document.querySelector('meta[name=numero]').content + '.', $('br'), confid('Confidentialité et mentions légales')));
+  out.push(g, $('p', 'fin', ...(S.arch ? ['C’est tout pour cette édition.'] : [manque().length ? 'C’est tout pour aujourd’hui.' : 'Merci pour ta lecture !', $('br'), 'À demain matin !'])), btn('gros cloche', () => vers('notif'), abonneOk() ? 'Notifications activées' : 'M’avertir chaque matin'), btn('gros clair partage', partage, 'Partager l’appli'), btn('gros clair partage', () => vers('installe'), 'Comment installer l’app'), $('p', 'version', 'Rubrik’Hub propose des synthèses originales de l’actualité, préparées par une IA à partir des sources indiquées : une erreur est possible. L’appli compte le nombre d’ouvertures et le temps de lecture par jour, sans savoir qui l’ouvre. Version ' + document.querySelector('meta[name=numero]').content + '.', $('br'), confid('Confidentialité et mentions légales')));
   return out;
 }
 
@@ -530,6 +530,16 @@ async function charge() {
     if (S.vue === 'home') rendre();
   } catch (e) { if (!S.ed) { const n = app.querySelector('.note'); if (n) n.textContent = 'L’édition n’a pas pu être chargée. Vérifie ta connexion, puis rouvre l’appli.'; } }
 }
+// Temps de lecture anonyme : compté appli à l'écran, 2 minutes au plus sans geste, envoyé en total quand on quitte
+let geste = Date.now(), lu = 0;
+const actif = () => { const t = Date.now(); lu += Math.min(Math.max(t - geste, 0), 12e4); geste = t; };
+function finTemps() {
+  actif(); const s = Math.min(Math.round(lu / 1000), 3600); if (!SERVEUR || s < 3) return;
+  let premier = false; try { premier = localStorage.getItem('rubrikhub-temps') !== auj(); } catch (e) {}
+  if (navigator.sendBeacon && navigator.sendBeacon(SERVEUR + '/temps', JSON.stringify({ s, premier, test: false }))) { lu = 0; if (premier) try { localStorage.setItem('rubrikhub-temps', auj()); } catch (e) {} }
+}
+for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, () => { if (!document.hidden) actif(); }, { passive: true, capture: true });
+document.addEventListener('visibilitychange', () => { if (document.hidden) finTemps(); else geste = Date.now(); });
 rendre(); charge();
 // Quand on rouvre l'appli, elle va chercher la nouvelle édition
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - vu > 6e4) charge(); });
