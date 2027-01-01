@@ -882,5 +882,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-locronan",
+  "k": "carnet",
+  "titre": "Locronan, en France",
+  "court": "France",
+  "cherche": "Locronan place de l'Église",
+  "texte": [
+   "Un village breton tout en granit, longtemps enrichi par le tissage des toiles à voile. Ses vieilles maisons entourent une place pavée.",
+   "À faire aussi : la plage de Sainte-Anne-la-Palud, à quelques kilomètres."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-ribe",
+  "k": "carnet",
+  "titre": "Ribe, au Danemark",
+  "court": "Danemark",
+  "cherche": "Ribe Denmark old town",
+  "texte": [
+   "La plus ancienne ville du Danemark, née à l’époque viking, avec ses ruelles pavées et ses maisons à colombages.",
+   "À faire aussi : le parc national de la mer des Wadden, tout proche."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-wieliczka",
+  "k": "carnet",
+  "titre": "La mine de sel de Wieliczka, en Pologne",
+  "court": "Pologne",
+  "cherche": "Wieliczka Salt Mine chapel",
+  "texte": [
+   "Près de Cracovie, une mine où tout est en sel : galeries, statues, et même une chapelle souterraine avec ses lustres.",
+   "À faire aussi : la vieille ville de Cracovie et sa grande place."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-veliko-tarnovo",
+  "k": "carnet",
+  "titre": "Veliko Tarnovo, en Bulgarie",
+  "court": "Bulgarie",
+  "cherche": "Veliko Tarnovo Tsarevets",
+  "texte": [
+   "Une ancienne capitale bulgare aux maisons accrochées au-dessus des méandres de la Yantra, dominée par la forteresse de Tsarevets.",
+   "À faire aussi : les ateliers d’artisans de la rue Samovodska Charshia."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-angkor",
+  "k": "carnet",
+  "titre": "Angkor, au Cambodge",
+  "court": "Cambodge",
+  "cherche": "Angkor Wat reflection",
+  "texte": [
+   "Les temples de l’ancien empire khmer, dispersés dans la forêt. Angkor Vat est l’un des plus grands monuments religieux du monde.",
+   "À faire aussi : le temple du Ta Prohm, pris dans les racines des arbres."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]

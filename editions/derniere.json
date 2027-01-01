@@ -1,221 +1,221 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "items": [
   {
-   "id": "2026-12-31-hl",
+   "id": "2027-01-01-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "Le couvent",
-   "titre": "Au Puy, le couvent de la Visitation va revivre",
+   "court": "5,8 kg !",
+   "titre": "Un champignon géant parmi les souvenirs de 2026",
    "texte": [
-    "Vide depuis 2015, il doit accueillir deux hôtels, un restaurant et un lieu d’événements, avec une quarantaine d’emplois espérés.",
-    "L’aile centrale, trop abîmée, sera démontée puis rebâtie à l’identique. Début des travaux visé : fin 2027."
+    "Zoomdici revient sur les histoires les plus lues de l’année. La plus savoureuse : une « morille des pins » de 5,8 kg, trouvée fin octobre près du Puy.",
+    "Elle a fini séchée, partagée entre amis et en risotto. Belle fin !"
    ],
    "src": "Zoomdici",
-   "url": "https://zoomdici.fr/actualite/le-couvent-de-la-visitation-deconstruction-reconstruction-et-3-siecles-dhistoire"
+   "url": "https://zoomdici.fr/actualite/disparition-morille-de-6-kg-et-inondation-ce-qui-vous-marque-en-2026"
   },
   {
-   "id": "2026-12-31-date",
+   "id": "2027-01-01-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1879",
-   "titre": "31 décembre 1879 : Edison allume la lumière",
+   "court": "1801",
+   "titre": "1er janvier 1801 : Cérès, premier astéroïde connu",
    "texte": [
-    "À Menlo Park, près de New York, Thomas Edison montre au public son ampoule à incandescence. Une rue entière s’éclaire à l’électricité.",
-    "La curiosité est telle que des trains spéciaux amènent les visiteurs. Pas mal, comme réveillon !"
+    "À Palerme, l’astronome Giuseppe Piazzi dresse un catalogue d’étoiles. Il tombe par hasard sur un point inconnu : Cérès, entre Mars et Jupiter.",
+    "Perdu de vue, l’astre est retrouvé à la fin de l’année grâce aux calculs du mathématicien Gauss."
    ],
-   "src": "History.com (en anglais)",
-   "url": "https://www.history.com/this-day-in-history/December-31/edison-demonstrates-incandescent-light"
+   "src": "Encyclopædia Universalis",
+   "url": "https://www.universalis.fr/encyclopedie/decouverte-du-premier-asteroide/"
   },
   {
-   "id": "2026-12-31-svs1",
+   "id": "2027-01-01-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "42 plis",
-   "titre": "Une feuille pliée 42 fois dépasserait la Lune",
+   "court": "Lait rouge",
+   "titre": "Les flamants nourrissent leurs petits au lait rouge vif",
    "texte": [
-    "À chaque pli, l’épaisseur double. Au 42e, la pile ferait plus de 439 000 km de haut !",
-    "Dans la vraie vie, le record est de 12 plis. Essaie ce soir avec une serviette : tu caleras bien avant."
+    "Le père et la mère en produisent tous les deux, dans une poche de leur gorge. Sa couleur vient des pigments de leur nourriture.",
+    "Le petit en boit tant que son drôle de bec n’est pas prêt."
    ],
-   "src": "Live Science (en anglais)",
-   "url": "https://www.livescience.com/science-facts"
+   "src": "Popular Science (en anglais)",
+   "url": "https://www.popsci.com/environment/why-flamingo-milk-is-pink/"
   },
   {
-   "id": "2026-12-31-svs2",
+   "id": "2027-01-01-svs2",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "156 bébés",
-   "titre": "Une vipère a eu 156 petits d’un seul coup",
+   "court": "Plouf !",
+   "titre": "Saturne est moins dense que l’eau",
    "texte": [
-    "Cette vipère heurtante, un serpent africain, détient le record des naissances en une seule portée chez les animaux qui mettent bas.",
-    "Imagine le faire-part. Et le budget cadeaux à Noël."
+    "Faite surtout d’hydrogène et d’hélium, elle est environ 30 % plus légère que l’eau à volume égal.",
+    "En théorie, elle flotterait donc dans une baignoire… de 120 000 km de large. Prévois du savon."
    ],
-   "src": "Live Science (en anglais)",
-   "url": "https://www.livescience.com/science-facts"
+   "src": "Sky at Night Magazine (en anglais)",
+   "url": "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
   },
   {
-   "id": "2026-12-31-svs3",
+   "id": "2027-01-01-svs3",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Hop !",
-   "titre": "Une puce saute 200 fois sa propre longueur",
+   "court": "2 tonnes",
+   "titre": "Le plus gros nid d’oiseau pesait plus de deux tonnes",
    "texte": [
-    "Ses muscles seuls n’y suffiraient pas. Elle charge son énergie dans une protéine élastique, puis relâche tout d’un coup.",
-    "À ton échelle, ça ferait un bond de plus de 300 mètres."
+    "Un couple de pygargues à tête blanche, l’aigle emblème des États-Unis, l’a bâti en Floride : 2,9 m de large et 6 m de profondeur.",
+    "Soit la hauteur d’une maison à étage. Et sans notice de montage."
    ],
    "src": "Discover Wildlife (en anglais)",
-   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+   "url": "https://discoverwildlife.com/animal-facts/birds/bird-facts"
   },
   {
-   "id": "2026-12-31-blague1",
+   "id": "2027-01-01-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Bonne année",
-   "titre": "Que se disent les vaches le 31 décembre à minuit ?",
+   "court": "Le facteur",
+   "titre": "Quel est le comble pour un facteur ?",
    "texte": [
-    "« Meuh-illeurs vœux ! »"
+    "Être complètement timbré."
    ],
    "dessin": [
-    "1f404",
-    "1f55b"
+    "1f4ee",
+    "1f6b2"
    ],
-   "surprise": "1f389"
+   "surprise": "1f92a"
   },
   {
-   "id": "2026-12-31-blague2",
+   "id": "2027-01-01-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "La galette",
-   "titre": "Pourquoi les dentistes adorent-ils la galette des rois ?",
+   "court": "Au dodo",
+   "titre": "Pourquoi les grenouilles sont-elles si fatiguées ?",
    "texte": [
-    "Parce qu’on y gagne une couronne."
+    "Parce qu’elles en ont mare."
    ],
    "dessin": [
-    "1f9b7",
-    "1f967"
+    "1f438",
+    "1f971"
    ],
-   "surprise": "1f451"
+   "surprise": "1f4a6"
   },
   {
-   "id": "2026-12-31-blague3",
+   "id": "2027-01-01-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Pause café",
-   "titre": "Où les extraterrestres posent-ils leur tasse de café ?",
+   "court": "Vitaminé",
+   "titre": "Quel est le sport le plus fruité ?",
    "texte": [
-    "Sur une soucoupe, évidemment."
+    "La boxe : tu prends des pêches et tu tombes dans les pommes."
    ],
    "dessin": [
-    "1f47d",
-    "2615"
+    "1f3c5",
+    "1f353"
    ],
-   "surprise": "1f6f8"
+   "surprise": "1f94a"
   },
   {
-   "id": "2026-12-31-blague4",
+   "id": "2027-01-01-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Au lit",
-   "titre": "Pourquoi le vélo reste-t-il couché le 1er janvier ?",
+   "court": "Là-haut",
+   "titre": "Que dit une souris en voyant passer une chauve-souris ?",
    "texte": [
-    "Parce qu’il est crevé."
+    "« Oh, un ange ! »"
    ],
    "dessin": [
-    "1f6b2",
-    "1f6cf-fe0f"
+    "1f42d",
+    "1f987"
    ],
-   "surprise": "1f634"
+   "surprise": "1f47c"
   },
   {
-   "id": "2026-12-31-blague5",
+   "id": "2027-01-01-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "En musique",
-   "titre": "Quel est le comble pour un professeur de musique ?",
+   "court": "Mystère",
+   "titre": "Qu’est-ce qui est invisible et qui sent la carotte ?",
    "texte": [
-    "Avoir une mauvaise note."
+    "Un pet de lapin."
    ],
    "dessin": [
-    "1f3b8",
-    "1f3a4"
+    "1f440",
+    "1f955"
    ],
-   "surprise": "1f3bc"
+   "surprise": "1f430"
   },
   {
-   "id": "2026-12-31-ia",
+   "id": "2027-01-01-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "À toi l’IA",
-   "titre": "Laisse l’IA te poser les questions",
+   "court": "Tes ponts",
+   "titre": "Repère les meilleurs ponts de 2027",
    "texte": [
-    "Ajoute ceci à la fin de ta demande : « Avant de répondre, pose-moi 5 questions, une par une, pour bien comprendre mon besoin. »",
-    "Voyage, CV, cadeau : la réponse colle mieux à ta situation. Garde tes infos privées pour toi."
+    "Copie ceci : « J’ai [25] jours de congés. Voici les jours fériés 2027 en France : [colle la liste]. Propose 3 plannings pour enchaîner le plus de jours de repos. »",
+    "Colle la liste officielle : l’IA se trompe parfois de dates."
    ]
   },
   {
-   "id": "2026-12-31-bonne",
+   "id": "2027-01-01-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "Amazonie",
-   "titre": "L’Amazonie perd beaucoup moins d’arbres",
+   "court": "De retour",
+   "titre": "Aux Galápagos, les tortues géantes retrouvent leur île",
    "texte": [
-    "Entre août 2025 et juillet 2026, les surfaces défrichées ont reculé de 24 %. C’est le niveau le plus bas depuis près de 40 ans, d’après les satellites.",
-    "Le Brésil vise maintenant la fin de la déforestation illégale d’ici 2030."
+    "C’est l’un des beaux retours de 2026 : 158 jeunes tortues ont été relâchées sur Floreana, d’où leur lignée avait disparu depuis plus de 180 ans.",
+    "En dispersant les graines, elles aident la nature à repousser. D’autres espèces doivent suivre."
    ],
-   "src": "Ouest-France",
-   "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-29/tout-n-est-pas-noir-le-combat-contre-le-dereglement-climatique-a-remporte-des-victoires-importantes-en-2026-64db9ba4-b0b5-40bc-b506-4248e8e30b82"
+   "src": "Fondation Charles Darwin (en anglais)",
+   "url": "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years"
   },
   {
-   "id": "2026-12-31-tech",
+   "id": "2027-01-01-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "PC Asus",
-   "titre": "239 vieux PC Asus à vérifier, sans paniquer",
+   "court": "Code volé",
+   "titre": "Google se fait voler du code de Gemini 4",
    "texte": [
-    "Le pilote du pavé tactile a une faille. Elle ne s’exploite pas depuis Internet et aucune attaque n’est signalée.",
-    "Asus propose un outil qui retire les fichiers à risque. Un vieux portable Asus chez toi ? Cherche ton modèle sur son site."
+    "Des pirates sont entrés dans un espace de test à Noël, avec les identifiants d’un employé. Le code de deux modèles d’IA a été copié.",
+    "Selon Google, les données des utilisateurs et les versions en service ne sont pas touchées."
    ],
-   "src": "IT-Connect (en anglais)",
-   "url": "https://www.it-connect.tech/asus-touchpad-flaw-no-you-dont-need-to-ditch-239-laptops/"
+   "src": "MacGeneration",
+   "url": "https://www.macg.co/intelligence-artificielle/2026/12/google-se-fait-voler-le-code-de-gemina-4-carbon-et-gemini-4-hydrogen-313387"
   },
   {
-   "id": "2026-12-31-agenda",
+   "id": "2027-01-01-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Sur scène",
-   "titre": "« Tout contre la terre », du théâtre paysan au Puy",
+   "court": "Live gratuit",
+   "titre": "Trois groupes amateurs en concert gratuit à Chadrac",
    "texte": [
-    "Camille et Augustin, un couple d’agriculteurs, se battent pour leur avenir. Une pièce entre combat et espoir, inspirée d’un témoignage réel.",
-    "Jeudi 21 janvier à 19h30, au Théâtre du Puy-en-Velay. Dès 10 €."
+    "Ils répètent à l’année dans les studios de La Couveuse. Le temps d’un soir, la salle devient café-concert et ils montent sur scène.",
+    "Vendredi 15 janvier à 20h, Maison Pour Tous de Chadrac. Gratuit."
    ],
-   "src": "AgendaCulturel",
-   "url": "https://43.agendaculturel.fr/theatre/le-puy-en-velay/tout-contre-la-terre.html"
+   "src": "Office de tourisme du Puy-en-Velay",
+   "url": "https://www.lepuyenvelay-tourisme.fr/fete-manifestation/concert-des-studios-de-la-couveuse/"
   },
   {
-   "id": "2026-12-31-app",
+   "id": "2027-01-01-app",
    "k": "app",
    "rub": "L’app iOS du jour",
-   "court": "Ciel étoilé",
-   "titre": "SkyView Lite met un nom sur les étoiles",
+   "court": "Sans toucher",
+   "titre": "Blackbox, le casse-tête qui se joue sans toucher l’écran",
    "texte": [
-    "Pointe ton iPhone vers le ciel : étoiles, planètes et station spatiale s’affichent. Ça marche même sans réseau.",
-    "Gratuite, avec deux petits extras facultatifs à 0,99 €. En anglais, mais facile à prendre en main."
+    "Pour résoudre les énigmes, sers-toi du reste de l’iPhone : micro, capteurs, réglages… À toi de trouver comment.",
+    "Gratuit, en français, sans abonnement. Indices et niveaux en plus sont payants, mais facultatifs."
    ],
    "src": "App Store",
-   "url": "https://apps.apple.com/fr/app/skyview-lite/id413936865"
+   "url": "https://apps.apple.com/fr/app/blackbox-puzzles-ing%C3%A9nieux/id962969578"
   },
   {
-   "id": "2026-12-31-suivre",
+   "id": "2027-01-01-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Coup de pouce",
-   "titre": "Le chèque énergie arrive plus tôt en 2027",
+   "court": "Titres-resto",
+   "titre": "Titres-resto : tes courses restent possibles",
    "texte": [
-    "Les envois commencent dès le 14 janvier, contre avril en 2026. De quoi aider les foyers modestes en plein hiver.",
-    "Ça tombe bien : le prix repère du gaz monte de 3,9 % en janvier."
+    "Payer des pâtes, du riz, de la farine ou de l’huile avec tes titres-restaurant devait s’arrêter le 31 décembre 2026. Finalement, cette possibilité devient permanente.",
+    "Une bonne nouvelle si tu débutes dans la vie active et que tu préfères cuisiner chez toi."
    ],
-   "src": "La finance pour tous",
-   "url": "https://www.lafinancepourtous.com/2026/12/30/retraites-gaz-dpe-timbres-transports-immobilier-frais-de-sante-ce-qui-change-au-1er-janvier-2027/"
+   "src": "Var Actu",
+   "url": "https://www.varactu.fr/retraites-impots-sante-gaz-assurances-tout-ce-qui-change-au-1er-janvier-2027/"
   }
  ]
 }
