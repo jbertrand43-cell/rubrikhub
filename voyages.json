@@ -947,5 +947,70 @@
   ],
   "photo": null,
   "credit": null
+ },
+ {
+  "id": "v-albarracin",
+  "k": "carnet",
+  "titre": "Albarracín, en Espagne",
+  "court": "Espagne",
+  "cherche": "Albarracin Teruel village",
+  "texte": [
+   "Un village d’Aragon aux maisons ocre et roses, serrées sur un éperon rocheux et protégées par de longs remparts.",
+   "À faire aussi : une balade dans les pins de Rodeno, connus pour leurs peintures rupestres."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-turku",
+  "k": "carnet",
+  "titre": "L’archipel de Turku, en Finlande",
+  "court": "Finlande",
+  "cherche": "Turku archipelago Finland",
+  "texte": [
+   "Des milliers d’îles et d’îlots de la Baltique, reliés par des ponts et des bacs, parfaits à découvrir lentement.",
+   "À faire aussi : la route de l’archipel à vélo, en été."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-monsaraz",
+  "k": "carnet",
+  "titre": "Monsaraz, au Portugal",
+  "court": "Portugal",
+  "cherche": "Monsaraz Portugal village",
+  "texte": [
+   "Un village blanc fortifié perché au-dessus des plaines de l’Alentejo et du grand lac d’Alqueva.",
+   "À faire aussi : observer les étoiles, le ciel y est réputé très sombre."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-quedlinburg",
+  "k": "carnet",
+  "titre": "Quedlinbourg, en Allemagne",
+  "court": "Allemagne",
+  "cherche": "Quedlinburg half-timbered houses",
+  "texte": [
+   "Une ville au pied du Harz, avec plus d’un millier de maisons à colombages, classée au patrimoine mondial de l’Unesco.",
+   "À faire aussi : le petit train à vapeur du Harz."
+  ],
+  "photo": null,
+  "credit": null
+ },
+ {
+  "id": "v-bonifacio",
+  "k": "carnet",
+  "titre": "Bonifacio, en France",
+  "court": "France",
+  "cherche": "Bonifacio cliffs Corsica",
+  "texte": [
+   "Une vieille ville corse posée au bord de falaises de calcaire blanc, face à la Sardaigne.",
+   "À faire aussi : l’escalier du Roi d’Aragon, taillé dans la falaise."
+  ],
+  "photo": null,
+  "credit": null
  }
 ]

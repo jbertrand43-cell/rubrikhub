@@ -1,0 +1,240 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "2027-01-02-hl",
+   "k": "hl",
+   "rub": "Ça bouge en Haute-Loire",
+   "court": "Vu à la télé",
+   "titre": "La Haute-Loire est passée à la télé, en trois reportages",
+   "texte": [
+    "L’émission « Météo à la carte » (France Télévisions) a posé ses caméras chez nous fin novembre, pour trois sujets.",
+    "Au menu : l’ambiance de Noël à Saint-Geneys-près-Saint-Paulien, le château de Rochebaron et ses rapaces, puis les bûches glacées de Malrevers."
+   ],
+   "src": "Zoomdici",
+   "url": "https://zoomdici.fr/actualite/la-haute-loire-lhonneur-sur-france-television"
+  },
+  {
+   "id": "2027-01-02-date",
+   "k": "date",
+   "rub": "À la même date",
+   "court": "1959",
+   "titre": "2 janvier 1959 : Luna 1 file vers la Lune",
+   "texte": [
+    "L’Union soviétique lance Luna 1, premier engin à échapper à l’attraction de la Terre.",
+    "Une petite erreur de guidage lui fait rater la Lune de plusieurs milliers de kilomètres. Elle finit en orbite autour du Soleil : un raté devenu une première !"
+   ],
+   "src": "Astronomy",
+   "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/"
+  },
+  {
+   "id": "2027-01-02-svs1",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "14 000 dents",
+   "titre": "Un escargot peut avoir environ 14 000 dents",
+   "texte": [
+    "Elles sont minuscules et alignées sur une sorte de langue râpeuse, la radula.",
+    "Il s’en sert pour râper sa nourriture. Ta salade n’avait aucune chance."
+   ],
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+  },
+  {
+   "id": "2027-01-02-svs2",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "Grand bec",
+   "titre": "Le bec de ce colibri est plus long que son corps",
+   "texte": [
+    "Chez le colibri porte-épée, le bec peut atteindre environ 12 cm.",
+    "Pratique pour boire au fond des fleurs très longues. Moins pour se gratter !"
+   ],
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+  },
+  {
+   "id": "2027-01-02-svs3",
+   "k": "svs",
+   "rub": "Le saviez-vous ?",
+   "court": "En un clin",
+   "titre": "La seiche change de couleur en 200 millisecondes",
+   "texte": [
+    "Un cinquième de seconde lui suffit pour changer de tenue.",
+    "C’est à peu près le temps d’un clignement d’œil. Et toi, combien de temps devant ton armoire ?"
+   ],
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
+  },
+  {
+   "id": "2027-01-02-blague1",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Ça caille",
+   "titre": "Pourquoi les pingouins n’ont-ils jamais de dispute ?",
+   "texte": [
+    "Parce qu’ils savent briser la glace."
+   ],
+   "dessin": [
+    "1f427",
+    "2744-fe0f"
+   ],
+   "surprise": "1f9ca"
+  },
+  {
+   "id": "2027-01-02-blague2",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Au potager",
+   "titre": "Que dit une tomate à une autre qui traîne derrière elle ?",
+   "texte": [
+    "« Allez, ketchup ! »"
+   ],
+   "dessin": [
+    "1f345",
+    "1f6b6"
+   ],
+   "surprise": "1f96b"
+  },
+  {
+   "id": "2027-01-02-blague3",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "Sur le green",
+   "titre": "Pourquoi le golfeur emporte-t-il deux pantalons ?",
+   "texte": [
+    "Au cas où il ferait un trou en un."
+   ],
+   "dessin": [
+    "26f3",
+    "1f456"
+   ],
+   "surprise": "1f573-fe0f"
+  },
+  {
+   "id": "2027-01-02-blague4",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "La bougie",
+   "titre": "Que dit une bougie à une autre bougie ?",
+   "texte": [
+    "« Tu sors, ce soir ? » « Non, je suis déjà éteinte. »"
+   ],
+   "dessin": [
+    "1f56f-fe0f",
+    "1f319"
+   ],
+   "surprise": "1f634"
+  },
+  {
+   "id": "2027-01-02-blague5",
+   "k": "blague",
+   "rub": "La blague du jour",
+   "court": "En forêt",
+   "titre": "Que dit un arbre en hiver devant son armoire ?",
+   "texte": [
+    "« Je n’ai plus rien à me mettre ! »"
+   ],
+   "dessin": [
+    "1f333",
+    "2744-fe0f"
+   ],
+   "surprise": "1f342"
+  },
+  {
+   "id": "2027-01-02-ia",
+   "k": "ia",
+   "rub": "L’astuce IA",
+   "court": "J’ai compris !",
+   "titre": "Fais expliquer un sujet à ton niveau",
+   "texte": [
+    "Copie ceci : « Explique-moi [sujet] en 5 phrases simples, avec un exemple du quotidien. Puis pose-moi 3 questions, une par une, et corrige mes réponses. »",
+    "Tu retiens mieux en répondant qu’en lisant. Vérifie les points importants ailleurs."
+   ]
+  },
+  {
+   "id": "2027-01-02-bonne",
+   "k": "bonne",
+   "rub": "La bonne nouvelle",
+   "court": "Pont à pumas",
+   "titre": "Un pont géant pour les animaux près de Los Angeles",
+   "texte": [
+    "Depuis le 2 décembre, pumas, lynx et coyotes peuvent franchir une autoroute où passent environ 300 000 voitures par jour.",
+    "Le pont est planté de milliers de végétaux locaux. Un coyote l’avait testé dès octobre !"
+   ],
+   "src": "LAist (en anglais)",
+   "url": "https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills"
+  },
+  {
+   "id": "2027-01-02-tech",
+   "k": "tech",
+   "rub": "La grande actu tech",
+   "court": "Le CES arrive",
+   "titre": "Robots, écrans géants : le CES ouvre mercredi",
+   "texte": [
+    "Le grand salon tech de Las Vegas se tient du 6 au 9 janvier. LG y montre un téléviseur de 116 pouces et un robot sur deux jambes.",
+    "Les premières conférences démarrent dès le 5 janvier, heure de Paris. À suivre en ligne !"
+   ],
+   "src": "BlogNT",
+   "url": "https://www.blog-nouvelles-technologies.fr/399966/ces-2027-dates-conferences-annonces/"
+  },
+  {
+   "id": "2027-01-02-agenda",
+   "k": "agenda",
+   "rub": "L’agenda",
+   "court": "Brassens",
+   "titre": "Brassens repris en concert gratuit à Allègre",
+   "texte": [
+    "Nicolas Paugam revisite Georges Brassens dans « Nom d’une pipe ». De quoi fredonner avec tes parents, ou les surprendre.",
+    "Samedi 16 janvier à 19h, à Allègre. Gratuit. Salle à vérifier sur le site de l’office de tourisme."
+   ],
+   "src": "Office de tourisme du Puy-en-Velay",
+   "url": "https://www.lepuyenvelay-tourisme.fr/agenda/spectacles-concerts-theatre/"
+  },
+  {
+   "id": "2027-01-02-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Peau d’homme",
+   "titre": "« Peau d’homme » : la BD devient un film musical",
+   "texte": [
+    "Une jeune fille hérite d’une peau qui lui donne l’apparence d’un homme. Elle découvre alors le monde autrement.",
+    "Léa Domenach adapte la BD d’Hubert et Zanzim. Sortie prévue le 27 janvier : juste le temps de lire l’album !"
+   ],
+   "src": "Trois Couleurs",
+   "url": "https://www.troiscouleurs.fr/cinema/les-64-films-quon-attend-le-plus-en-2027/"
+  },
+  {
+   "id": "2027-01-02-suivre",
+   "k": "suivre",
+   "rub": "L’actualité à suivre",
+   "court": "Haute mer",
+   "titre": "Haute mer : plus de cent pays passent à l’action",
+   "texte": [
+    "Du 11 au 22 janvier, l’ONU accueille à New York la première grande réunion du traité qui protège la haute mer, près des deux tiers de l’océan.",
+    "Au programme : budget et conseil scientifique. Les premières réserves marines viendront plus tard."
+   ],
+   "src": "Mer & Océan",
+   "url": "https://www.mer-ocean.com/traite-haute-mer-bbnj-cop1-new-york-janvier-2027/"
+  },
+  {
+   "id": "2027-01-02-cold",
+   "k": "cold",
+   "rub": "Cold case",
+   "court": "La Joconde",
+   "titre": "1911 : qui a volé la Joconde ?",
+   "texte": [
+    "1. Le décor. Paris, août 1911. La Joconde est déjà admirée, mais ce n’est pas encore la star mondiale d’aujourd’hui. Au Louvre, la surveillance est légère et des ouvriers circulent partout.",
+    "2. Le vol. Un homme se cache dans le musée, attend que les salles soient vides et décroche le tableau. Il l’ôte de son cadre vitré, puis sort avec l’œuvre cachée sous ses vêtements.",
+    "3. La découverte. Un peintre venu travailler devant le tableau trouve un mur nu. Les gardiens pensent d’abord que la Joconde est partie chez le photographe. Non : elle a disparu.",
+    "4. Les indices. Il ne reste que le cadre et sa vitre, abandonnés dans le musée. Le personnel est interrogé, la ville placardée d’affiches.",
+    "5. Les fausses pistes. Le poète Guillaume Apollinaire est soupçonné, et Pablo Picasso interrogé. Tous deux sont mis hors de cause. On imagine même un complot allemand.",
+    "6. La lettre. Fin 1913, un antiquaire de Florence reçoit un courrier signé « Leonardo ». L’auteur propose la Joconde. Avec le directeur du musée des Offices, l’antiquaire examine le tableau : c’est le vrai.",
+    "7. Le voleur. Il s’appelle Vincenzo Peruggia. Il avait travaillé au Louvre et participé au montage de la vitrine du tableau. Il l’avait gardé plus de deux ans dans son logement parisien. Il dit avoir voulu le rendre à l’Italie.",
+    "8. Aujourd’hui. Jugé à Florence en 1914, il a été condamné à une peine de prison. Son argument ne tenait pas : Léonard avait lui-même apporté l’œuvre en France. Revenue au Louvre, elle doit une bonne part de sa célébrité à cette affaire. L’idée d’un commanditaire n’a jamais été prouvée."
+   ],
+   "src": "History (en anglais) et Finestre sull’Arte",
+   "url": "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous"
+  }
+ ]
+}

@@ -1,221 +1,240 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "id": "2027-01-01-hl",
+   "id": "2027-01-02-hl",
    "k": "hl",
    "rub": "Ça bouge en Haute-Loire",
-   "court": "5,8 kg !",
-   "titre": "Un champignon géant parmi les souvenirs de 2026",
+   "court": "Vu à la télé",
+   "titre": "La Haute-Loire est passée à la télé, en trois reportages",
    "texte": [
-    "Zoomdici revient sur les histoires les plus lues de l’année. La plus savoureuse : une « morille des pins » de 5,8 kg, trouvée fin octobre près du Puy.",
-    "Elle a fini séchée, partagée entre amis et en risotto. Belle fin !"
+    "L’émission « Météo à la carte » (France Télévisions) a posé ses caméras chez nous fin novembre, pour trois sujets.",
+    "Au menu : l’ambiance de Noël à Saint-Geneys-près-Saint-Paulien, le château de Rochebaron et ses rapaces, puis les bûches glacées de Malrevers."
    ],
    "src": "Zoomdici",
-   "url": "https://zoomdici.fr/actualite/disparition-morille-de-6-kg-et-inondation-ce-qui-vous-marque-en-2026"
+   "url": "https://zoomdici.fr/actualite/la-haute-loire-lhonneur-sur-france-television"
   },
   {
-   "id": "2027-01-01-date",
+   "id": "2027-01-02-date",
    "k": "date",
    "rub": "À la même date",
-   "court": "1801",
-   "titre": "1er janvier 1801 : Cérès, premier astéroïde connu",
+   "court": "1959",
+   "titre": "2 janvier 1959 : Luna 1 file vers la Lune",
    "texte": [
-    "À Palerme, l’astronome Giuseppe Piazzi dresse un catalogue d’étoiles. Il tombe par hasard sur un point inconnu : Cérès, entre Mars et Jupiter.",
-    "Perdu de vue, l’astre est retrouvé à la fin de l’année grâce aux calculs du mathématicien Gauss."
+    "L’Union soviétique lance Luna 1, premier engin à échapper à l’attraction de la Terre.",
+    "Une petite erreur de guidage lui fait rater la Lune de plusieurs milliers de kilomètres. Elle finit en orbite autour du Soleil : un raté devenu une première !"
    ],
-   "src": "Encyclopædia Universalis",
-   "url": "https://www.universalis.fr/encyclopedie/decouverte-du-premier-asteroide/"
+   "src": "Astronomy",
+   "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/"
   },
   {
-   "id": "2027-01-01-svs1",
+   "id": "2027-01-02-svs1",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Lait rouge",
-   "titre": "Les flamants nourrissent leurs petits au lait rouge vif",
+   "court": "14 000 dents",
+   "titre": "Un escargot peut avoir environ 14 000 dents",
    "texte": [
-    "Le père et la mère en produisent tous les deux, dans une poche de leur gorge. Sa couleur vient des pigments de leur nourriture.",
-    "Le petit en boit tant que son drôle de bec n’est pas prêt."
+    "Elles sont minuscules et alignées sur une sorte de langue râpeuse, la radula.",
+    "Il s’en sert pour râper sa nourriture. Ta salade n’avait aucune chance."
    ],
-   "src": "Popular Science (en anglais)",
-   "url": "https://www.popsci.com/environment/why-flamingo-milk-is-pink/"
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
   },
   {
-   "id": "2027-01-01-svs2",
+   "id": "2027-01-02-svs2",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "Plouf !",
-   "titre": "Saturne est moins dense que l’eau",
+   "court": "Grand bec",
+   "titre": "Le bec de ce colibri est plus long que son corps",
    "texte": [
-    "Faite surtout d’hydrogène et d’hélium, elle est environ 30 % plus légère que l’eau à volume égal.",
-    "En théorie, elle flotterait donc dans une baignoire… de 120 000 km de large. Prévois du savon."
+    "Chez le colibri porte-épée, le bec peut atteindre environ 12 cm.",
+    "Pratique pour boire au fond des fleurs très longues. Moins pour se gratter !"
    ],
-   "src": "Sky at Night Magazine (en anglais)",
-   "url": "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
   },
   {
-   "id": "2027-01-01-svs3",
+   "id": "2027-01-02-svs3",
    "k": "svs",
    "rub": "Le saviez-vous ?",
-   "court": "2 tonnes",
-   "titre": "Le plus gros nid d’oiseau pesait plus de deux tonnes",
+   "court": "En un clin",
+   "titre": "La seiche change de couleur en 200 millisecondes",
    "texte": [
-    "Un couple de pygargues à tête blanche, l’aigle emblème des États-Unis, l’a bâti en Floride : 2,9 m de large et 6 m de profondeur.",
-    "Soit la hauteur d’une maison à étage. Et sans notice de montage."
+    "Un cinquième de seconde lui suffit pour changer de tenue.",
+    "C’est à peu près le temps d’un clignement d’œil. Et toi, combien de temps devant ton armoire ?"
    ],
-   "src": "Discover Wildlife (en anglais)",
-   "url": "https://discoverwildlife.com/animal-facts/birds/bird-facts"
+   "src": "BBC Wildlife (en anglais)",
+   "url": "https://www.discoverwildlife.com/animal-facts/facts-about-animals"
   },
   {
-   "id": "2027-01-01-blague1",
+   "id": "2027-01-02-blague1",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Le facteur",
-   "titre": "Quel est le comble pour un facteur ?",
+   "court": "Ça caille",
+   "titre": "Pourquoi les pingouins n’ont-ils jamais de dispute ?",
    "texte": [
-    "Être complètement timbré."
+    "Parce qu’ils savent briser la glace."
    ],
    "dessin": [
-    "1f4ee",
-    "1f6b2"
+    "1f427",
+    "2744-fe0f"
    ],
-   "surprise": "1f92a"
+   "surprise": "1f9ca"
   },
   {
-   "id": "2027-01-01-blague2",
+   "id": "2027-01-02-blague2",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Au dodo",
-   "titre": "Pourquoi les grenouilles sont-elles si fatiguées ?",
+   "court": "Au potager",
+   "titre": "Que dit une tomate à une autre qui traîne derrière elle ?",
    "texte": [
-    "Parce qu’elles en ont mare."
+    "« Allez, ketchup ! »"
    ],
    "dessin": [
-    "1f438",
-    "1f971"
+    "1f345",
+    "1f6b6"
    ],
-   "surprise": "1f4a6"
+   "surprise": "1f96b"
   },
   {
-   "id": "2027-01-01-blague3",
+   "id": "2027-01-02-blague3",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Vitaminé",
-   "titre": "Quel est le sport le plus fruité ?",
+   "court": "Sur le green",
+   "titre": "Pourquoi le golfeur emporte-t-il deux pantalons ?",
    "texte": [
-    "La boxe : tu prends des pêches et tu tombes dans les pommes."
+    "Au cas où il ferait un trou en un."
    ],
    "dessin": [
-    "1f3c5",
-    "1f353"
+    "26f3",
+    "1f456"
    ],
-   "surprise": "1f94a"
+   "surprise": "1f573-fe0f"
   },
   {
-   "id": "2027-01-01-blague4",
+   "id": "2027-01-02-blague4",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Là-haut",
-   "titre": "Que dit une souris en voyant passer une chauve-souris ?",
+   "court": "La bougie",
+   "titre": "Que dit une bougie à une autre bougie ?",
    "texte": [
-    "« Oh, un ange ! »"
+    "« Tu sors, ce soir ? » « Non, je suis déjà éteinte. »"
    ],
    "dessin": [
-    "1f42d",
-    "1f987"
+    "1f56f-fe0f",
+    "1f319"
    ],
-   "surprise": "1f47c"
+   "surprise": "1f634"
   },
   {
-   "id": "2027-01-01-blague5",
+   "id": "2027-01-02-blague5",
    "k": "blague",
    "rub": "La blague du jour",
-   "court": "Mystère",
-   "titre": "Qu’est-ce qui est invisible et qui sent la carotte ?",
+   "court": "En forêt",
+   "titre": "Que dit un arbre en hiver devant son armoire ?",
    "texte": [
-    "Un pet de lapin."
+    "« Je n’ai plus rien à me mettre ! »"
    ],
    "dessin": [
-    "1f440",
-    "1f955"
+    "1f333",
+    "2744-fe0f"
    ],
-   "surprise": "1f430"
+   "surprise": "1f342"
   },
   {
-   "id": "2027-01-01-ia",
+   "id": "2027-01-02-ia",
    "k": "ia",
    "rub": "L’astuce IA",
-   "court": "Tes ponts",
-   "titre": "Repère les meilleurs ponts de 2027",
+   "court": "J’ai compris !",
+   "titre": "Fais expliquer un sujet à ton niveau",
    "texte": [
-    "Copie ceci : « J’ai [25] jours de congés. Voici les jours fériés 2027 en France : [colle la liste]. Propose 3 plannings pour enchaîner le plus de jours de repos. »",
-    "Colle la liste officielle : l’IA se trompe parfois de dates."
+    "Copie ceci : « Explique-moi [sujet] en 5 phrases simples, avec un exemple du quotidien. Puis pose-moi 3 questions, une par une, et corrige mes réponses. »",
+    "Tu retiens mieux en répondant qu’en lisant. Vérifie les points importants ailleurs."
    ]
   },
   {
-   "id": "2027-01-01-bonne",
+   "id": "2027-01-02-bonne",
    "k": "bonne",
    "rub": "La bonne nouvelle",
-   "court": "De retour",
-   "titre": "Aux Galápagos, les tortues géantes retrouvent leur île",
+   "court": "Pont à pumas",
+   "titre": "Un pont géant pour les animaux près de Los Angeles",
    "texte": [
-    "C’est l’un des beaux retours de 2026 : 158 jeunes tortues ont été relâchées sur Floreana, d’où leur lignée avait disparu depuis plus de 180 ans.",
-    "En dispersant les graines, elles aident la nature à repousser. D’autres espèces doivent suivre."
+    "Depuis le 2 décembre, pumas, lynx et coyotes peuvent franchir une autoroute où passent environ 300 000 voitures par jour.",
+    "Le pont est planté de milliers de végétaux locaux. Un coyote l’avait testé dès octobre !"
    ],
-   "src": "Fondation Charles Darwin (en anglais)",
-   "url": "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years"
+   "src": "LAist (en anglais)",
+   "url": "https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills"
   },
   {
-   "id": "2027-01-01-tech",
+   "id": "2027-01-02-tech",
    "k": "tech",
    "rub": "La grande actu tech",
-   "court": "Code volé",
-   "titre": "Google se fait voler du code de Gemini 4",
+   "court": "Le CES arrive",
+   "titre": "Robots, écrans géants : le CES ouvre mercredi",
    "texte": [
-    "Des pirates sont entrés dans un espace de test à Noël, avec les identifiants d’un employé. Le code de deux modèles d’IA a été copié.",
-    "Selon Google, les données des utilisateurs et les versions en service ne sont pas touchées."
+    "Le grand salon tech de Las Vegas se tient du 6 au 9 janvier. LG y montre un téléviseur de 116 pouces et un robot sur deux jambes.",
+    "Les premières conférences démarrent dès le 5 janvier, heure de Paris. À suivre en ligne !"
    ],
-   "src": "MacGeneration",
-   "url": "https://www.macg.co/intelligence-artificielle/2026/12/google-se-fait-voler-le-code-de-gemina-4-carbon-et-gemini-4-hydrogen-313387"
+   "src": "BlogNT",
+   "url": "https://www.blog-nouvelles-technologies.fr/399966/ces-2027-dates-conferences-annonces/"
   },
   {
-   "id": "2027-01-01-agenda",
+   "id": "2027-01-02-agenda",
    "k": "agenda",
    "rub": "L’agenda",
-   "court": "Live gratuit",
-   "titre": "Trois groupes amateurs en concert gratuit à Chadrac",
+   "court": "Brassens",
+   "titre": "Brassens repris en concert gratuit à Allègre",
    "texte": [
-    "Ils répètent à l’année dans les studios de La Couveuse. Le temps d’un soir, la salle devient café-concert et ils montent sur scène.",
-    "Vendredi 15 janvier à 20h, Maison Pour Tous de Chadrac. Gratuit."
+    "Nicolas Paugam revisite Georges Brassens dans « Nom d’une pipe ». De quoi fredonner avec tes parents, ou les surprendre.",
+    "Samedi 16 janvier à 19h, à Allègre. Gratuit. Salle à vérifier sur le site de l’office de tourisme."
    ],
    "src": "Office de tourisme du Puy-en-Velay",
-   "url": "https://www.lepuyenvelay-tourisme.fr/fete-manifestation/concert-des-studios-de-la-couveuse/"
+   "url": "https://www.lepuyenvelay-tourisme.fr/agenda/spectacles-concerts-theatre/"
   },
   {
-   "id": "2027-01-01-app",
-   "k": "app",
-   "rub": "L’app iOS du jour",
-   "court": "Sans toucher",
-   "titre": "Blackbox, le casse-tête qui se joue sans toucher l’écran",
+   "id": "2027-01-02-culture",
+   "k": "culture",
+   "rub": "La découverte culturelle",
+   "court": "Peau d’homme",
+   "titre": "« Peau d’homme » : la BD devient un film musical",
    "texte": [
-    "Pour résoudre les énigmes, sers-toi du reste de l’iPhone : micro, capteurs, réglages… À toi de trouver comment.",
-    "Gratuit, en français, sans abonnement. Indices et niveaux en plus sont payants, mais facultatifs."
+    "Une jeune fille hérite d’une peau qui lui donne l’apparence d’un homme. Elle découvre alors le monde autrement.",
+    "Léa Domenach adapte la BD d’Hubert et Zanzim. Sortie prévue le 27 janvier : juste le temps de lire l’album !"
    ],
-   "src": "App Store",
-   "url": "https://apps.apple.com/fr/app/blackbox-puzzles-ing%C3%A9nieux/id962969578"
+   "src": "Trois Couleurs",
+   "url": "https://www.troiscouleurs.fr/cinema/les-64-films-quon-attend-le-plus-en-2027/"
   },
   {
-   "id": "2027-01-01-suivre",
+   "id": "2027-01-02-suivre",
    "k": "suivre",
    "rub": "L’actualité à suivre",
-   "court": "Titres-resto",
-   "titre": "Titres-resto : tes courses restent possibles",
+   "court": "Haute mer",
+   "titre": "Haute mer : plus de cent pays passent à l’action",
    "texte": [
-    "Payer des pâtes, du riz, de la farine ou de l’huile avec tes titres-restaurant devait s’arrêter le 31 décembre 2026. Finalement, cette possibilité devient permanente.",
-    "Une bonne nouvelle si tu débutes dans la vie active et que tu préfères cuisiner chez toi."
+    "Du 11 au 22 janvier, l’ONU accueille à New York la première grande réunion du traité qui protège la haute mer, près des deux tiers de l’océan.",
+    "Au programme : budget et conseil scientifique. Les premières réserves marines viendront plus tard."
    ],
-   "src": "Var Actu",
-   "url": "https://www.varactu.fr/retraites-impots-sante-gaz-assurances-tout-ce-qui-change-au-1er-janvier-2027/"
+   "src": "Mer & Océan",
+   "url": "https://www.mer-ocean.com/traite-haute-mer-bbnj-cop1-new-york-janvier-2027/"
+  },
+  {
+   "id": "2027-01-02-cold",
+   "k": "cold",
+   "rub": "Cold case",
+   "court": "La Joconde",
+   "titre": "1911 : qui a volé la Joconde ?",
+   "texte": [
+    "1. Le décor. Paris, août 1911. La Joconde est déjà admirée, mais ce n’est pas encore la star mondiale d’aujourd’hui. Au Louvre, la surveillance est légère et des ouvriers circulent partout.",
+    "2. Le vol. Un homme se cache dans le musée, attend que les salles soient vides et décroche le tableau. Il l’ôte de son cadre vitré, puis sort avec l’œuvre cachée sous ses vêtements.",
+    "3. La découverte. Un peintre venu travailler devant le tableau trouve un mur nu. Les gardiens pensent d’abord que la Joconde est partie chez le photographe. Non : elle a disparu.",
+    "4. Les indices. Il ne reste que le cadre et sa vitre, abandonnés dans le musée. Le personnel est interrogé, la ville placardée d’affiches.",
+    "5. Les fausses pistes. Le poète Guillaume Apollinaire est soupçonné, et Pablo Picasso interrogé. Tous deux sont mis hors de cause. On imagine même un complot allemand.",
+    "6. La lettre. Fin 1913, un antiquaire de Florence reçoit un courrier signé « Leonardo ». L’auteur propose la Joconde. Avec le directeur du musée des Offices, l’antiquaire examine le tableau : c’est le vrai.",
+    "7. Le voleur. Il s’appelle Vincenzo Peruggia. Il avait travaillé au Louvre et participé au montage de la vitrine du tableau. Il l’avait gardé plus de deux ans dans son logement parisien. Il dit avoir voulu le rendre à l’Italie.",
+    "8. Aujourd’hui. Jugé à Florence en 1914, il a été condamné à une peine de prison. Son argument ne tenait pas : Léonard avait lui-même apporté l’œuvre en France. Revenue au Louvre, elle doit une bonne part de sa célébrité à cette affaire. L’idée d’un commanditaire n’a jamais été prouvée."
+   ],
+   "src": "History (en anglais) et Finestre sull’Arte",
+   "url": "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous"
   }
  ]
 }
